@@ -9,7 +9,11 @@ W, H = 1080, 1350
 M = 90
 PAPER, INK, DARK = "#F8F7F4", "#1E2226", "#212428"
 IVORY, GOLD, DEEP, PALE, RULE = "#F2F0EC", "#AE9562", "#81632F", "#E2D3AF", "#CBBC9A"
-FONT = Path(__file__).resolve().parents[1] / "assets" / "Italiana-Regular.ttf"
+# Cormorant Garamond Bold, the spilotrosrealty.com heading font (the site's own self-hosted
+# variable file, weight axis 300-700). Every word on every slide uses it.
+FONT = Path(__file__).resolve().parents[1] / "assets" / "CormorantGaramond-latin.woff2"
+WEIGHT = 700
+_FONTS = {}
 SCENES = Path(__file__).resolve().parents[1] / "assets" / "idaho-covers"
 PHOTO_TYPES = {".jpg", ".jpeg", ".png", ".webp"}
 
@@ -32,7 +36,48 @@ def cover_image(s, base, manifest):
     return library[int(manifest.get("scene_index", 0)) % len(library)]
 
 def font(px):
-    return ImageFont.truetype(str(FONT), px)
+    if px not in _FONTS:
+        face = ImageFont.truetype(str(FONT), px)
+        face.set_variation_by_axes([WEIGHT])
+        _FONTS[px] = face
+    return _FONTS[px]
+
+# The site's logo: "JS" monogram under a roofline, with a ground line (40x40 viewBox,
+# from the header SVG on spilotrosrealty.com). Strokes as (points, width, gold?).
+def _cubic(p0, p1, p2, p3, n=24):
+    return [tuple((1-t)**3*a + 3*(1-t)**2*t*b + 3*(1-t)*t**2*c + t**3*d
+                  for a, b, c, d in zip(p0, p1, p2, p3)) for t in (i/n for i in range(n+1))]
+
+def _logo_strokes():
+    import math
+    roof = [(6, 17.5), (20, 6), (34, 17.5)]
+    j = [(17, 15.5), (17, 27)] + [(12.5 + 4.5*math.cos(a), 27 + 4.5*math.sin(a))
+                                  for a in (math.pi*i/24 for i in range(25))]
+    s, pt = [], (31, 17.5)
+    for c1, c2, end in [((-1, -1.6), (-2.6, -2.4), (-4.4, -2.4)), ((-2.3, 0), (-4, 1.3), (-4, 3.2)),
+                        ((0, 4.6), (8.8, 2.8), (8.8, 7.8)), ((0, 2.1), (-1.9, 3.6), (-4.5, 3.6)),
+                        ((-2, 0), (-3.8, -0.9), (-4.8, -2.6))]:
+        a = lambda d: (pt[0] + d[0], pt[1] + d[1])
+        seg = _cubic(pt, a(c1), a(c2), a(end))
+        s += seg if not s else seg[1:]
+        pt = a(end)
+    return [(roof, 1.6, False), (j, 1.9, False), (s, 1.9, True), ([(6, 35), (34, 35)], 1.2, False)]
+
+def logo(im, x, y, size, color, gold):
+    """Draw the monogram with its top-left at (x, y), size px square, antialiased."""
+    k = 4
+    big = size * k / 40
+    mask_ink = Image.new("L", (size*k, size*k)); mask_gold = Image.new("L", (size*k, size*k))
+    for pts, width, is_gold in _logo_strokes():
+        d = ImageDraw.Draw(mask_gold if is_gold else mask_ink)
+        xy = [(px*big, py*big) for px, py in pts]
+        w = max(1, round(width*big*1.35))  # a touch heavier than the web header so it holds at feed size
+        d.line(xy, fill=255, width=w, joint="curve")
+        for px, py in (xy[0], xy[-1]):
+            d.ellipse((px - w/2, py - w/2, px + w/2, py + w/2), fill=255)
+    for mask, fill in ((mask_ink, color), (mask_gold, gold)):
+        m = mask.resize((size, size), Image.Resampling.LANCZOS)
+        im.paste(Image.new("RGB", (size, size), fill), (int(x), int(y)), m)
 
 def wrap(draw, value, face, width):
     lines = []
@@ -59,7 +104,7 @@ def block(draw, xy, value, px, width, limit, fill, leading, align="left"):
     x, y = xy
     for line in lines:
         left = x if align == "left" else (W - draw.textlength(line, font=face)) / 2
-        draw.text((left, y), line, font=face, fill=fill, anchor="lt", stroke_width=0)
+        draw.text((left, y + face.getmetrics()[0]), line, font=face, fill=fill, anchor="ls", stroke_width=0)
         y += leading
     return y
 
@@ -72,19 +117,17 @@ def eyebrow(draw, label, x, y, color, center=False):
         raise ValueError("Shorten the section label")
     x = (W-width)/2 if center else x
     for c in label:
-        draw.text((x,y),c,fill=color,font=face,anchor="lt")
+        draw.text((x,y+face.getmetrics()[0]),c,fill=color,font=face,anchor="ls")
         x += draw.textlength(c,font=face) + track
 
-def footer(draw, dark):
+def footer(im, draw, dark):
     color = IVORY if dark else INK
     line = GOLD if dark else RULE
     draw.line((M,1150,W-M,1150),fill=line,width=2)
-    x,y=M,1190
-    draw.rounded_rectangle((x,y,x+52,y+52),radius=5,outline=color,width=2)
-    draw.line([(x+14,y+36),(x+26,y+17),(x+38,y+36)],fill=color,width=2)
-    draw.line((x+26,y+21,x+26,y+36),fill=line,width=2)
-    draw.text((x+70,y+8),"John Spilotros",font=font(39),fill=color,anchor="lt")
-    draw.text((W-M,y+15),"Keller Williams Realty Boise",font=font(30),fill=color,anchor="rt")
+    x,y=M,1184
+    logo(im, x, y, 64, color, GOLD)
+    draw.text((x+80,y+14),"John Spilotros",font=font(39),fill=color,anchor="lt")
+    draw.text((W-M,y+21),"Keller Williams Realty Boise",font=font(30),fill=color,anchor="rt")
 
 def photo(slide, base, size, path=None):
     focus = tuple(slide.get("focus", [0.5,0.5]))
@@ -140,7 +183,7 @@ def render(s, base, manifest=None):
         end=block(d,(M,y+38),body,46,W-2*M,3,IVORY,60,"center")
         if end>1080:raise ValueError("Shorten the closing slide")
         d.line((W/2-48,end+34,W/2+48,end+34),fill=GOLD,width=3)
-    footer(d,dark)
+    footer(im,d,dark)
     return im
 
 def main():

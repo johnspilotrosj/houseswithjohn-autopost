@@ -16,7 +16,9 @@ Make the first slide recognizable as John's at thumbnail size. Change the proper
 
 ## Fixed visual system
 
-The website uses Italiana for its large headings and Archivo for supporting copy. For John's single-font feed, use **the bundled Italiana Regular for every word and number** including prices, page labels, captions burned into a video, and credits. Use size and spacing for hierarchy. Never synthesize a bold/italic face or substitute a system font.
+Since 2026-12-14 the website's headings and logo name use **Cormorant Garamond Bold** (John's pick). For John's single-font feed, use **the bundled Cormorant Garamond Bold for every word and number** including prices, page labels, captions burned into a video, and credits. The bundled file is the site's own self-hosted variable font (`assets/CormorantGaramond-latin.woff2`, weight set to 700 by the renderer). Use size and spacing for hierarchy. Never synthesize an italic, use another weight, or substitute a system font. Italiana is retired; its file stays only for older posts.
+
+The logo is the website's: the "JS" monogram under a roofline with a ground line, J and roof in the slide's ink color, S in gold. The renderer draws it in every footer beside "John Spilotros". Don't use the old boxed-roof mark.
 
 | Website color in sRGB | Use on Instagram |
 |---|---|
@@ -30,7 +32,7 @@ The color values are the website's CSS tokens converted to sRGB, plus its litera
 
 ## Carousel production
 
-Use [scripts/render.py](scripts/render.py) and the bundled font. Use a new output directory for each carousel. Default to 1080 × 1350 PNGs. For every first slide keep the same 90 px left inset, short gold rule, single uppercase label, 98 px headline and low signature. Every cover is a scenic Idaho landscape photo with a focal point: mountains, rivers, foothills, lakes, farmland or skylines from the Treasure Valley and the rest of Idaho. This applies to listing, guide and market posts alike. Never use a plain charcoal cover, a listing photo or a non-Idaho scene on a cover. Match the scene to the post's city when the library has one (Boise foothills for a Boise post, Payette Lake for McCall). Do not repeat the previous post's scene. Keep the hook within three lines. Use the label for a city or topic. Put a long address, price breakdown, detail and credits on subsequent slides as needed. Make slide two deliver something the cover promises.
+Use [scripts/render.py](scripts/render.py) and the bundled Cormorant Garamond Bold. Use a new output directory for each carousel. Default to 1080 × 1350 PNGs. For every first slide keep the same 90 px left inset, short gold rule, single uppercase label, 98 px headline and low signature. Every cover is a scenic Idaho landscape photo with a focal point: mountains, rivers, foothills, lakes, farmland or skylines from the Treasure Valley and the rest of Idaho. This applies to listing, guide and market posts alike. Never use a plain charcoal cover, a listing photo or a non-Idaho scene on a cover. Match the scene to the post's city when the library has one (Boise foothills for a Boise post, Payette Lake for McCall). Do not repeat the previous post's scene. Keep the hook within three lines. Use the label for a city or topic. Put a long address, price breakdown, detail and credits on subsequent slides as needed. Make slide two deliver something the cover promises.
 
 | Slide kind | Use |
 |---|---|
@@ -53,7 +55,7 @@ Write a UTF-8 JSON manifest with a slides list. For the cover, set image to a sc
 python /path/to/spilotros-instagram/scripts/render.py /path/to/post.json /path/to/new-slides
 ```
 
-The renderer requires Python and Pillow. If unavailable, rebuild these layouts in a supported design tool with the bundled TTF and the renderer's coordinates. Preserve the same type and color roles. For multiple posts, inspect a three-column cover sheet at approximately 125 px per tile, plus full-size PNGs for factual text and credits. Check a centered 3:4 and square crop for the title. Check for clipped descenders, awkward wrapping, unintended duplicate photos and mismatches between claims and images. Do not deliver a cover whose title needs zooming. Return ordered images grouped by post; include a contact sheet for a batch. Keep externally sourced benchmark examples out of exports.
+The renderer requires Python and Pillow. If unavailable, rebuild these layouts in a supported design tool with the bundled Cormorant Garamond Bold (weight 700) and the renderer's coordinates. Preserve the same type and color roles. For multiple posts, inspect a three-column cover sheet at approximately 125 px per tile, plus full-size PNGs for factual text and credits. Check a centered 3:4 and square crop for the title. Check for clipped descenders, awkward wrapping, unintended duplicate photos and mismatches between claims and images. Do not deliver a cover whose title needs zooming. Return ordered images grouped by post; include a contact sheet for a batch. Keep externally sourced benchmark examples out of exports.
 
 ## Reels
 
