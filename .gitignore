@@ -4,3 +4,4 @@ __pycache__/
 !skill/**/*.png
 .venv/
 queue/*/urls.txt
+launchd/*.disabled-original
