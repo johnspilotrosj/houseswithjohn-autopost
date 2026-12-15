@@ -1,10 +1,10 @@
 # Autopilot: make the week's posts
 
-This runs every evening at 6 pm Boise time but only makes posts when the queue is down to its last two days. Then it makes a full week at once. Work without asking questions. The publisher posts 9 a day (one an hour, 9 am-5 pm), so a week is 63 carousels.
+This runs every 3 hours, every day of the week. Whenever less than a full week (63) is waiting, it makes the next week (63 more) at once, so the following week is always uploaded ahead of time. Work without asking questions. The publisher posts 9 a day (one an hour, 9 am-5 pm), so a week is 63 carousels.
 
 0. Run `git pull --rebase` in this folder first. Publishing happens on GitHub, so `published.json` and `autopost.log` here are only current after a pull.
-1. Count the unpublished folders in `queue/`, meaning any folder not listed in `published.json` and without a `HOLD` file. If 18 or more are waiting (two days or more), add a line to `autopilot-log.md` saying how many are waiting and stop.
-2. Take topics from the top of `backlog.md` until 63 are waiting. Remove each topic you use from `backlog.md`. If the backlog has fewer topics than you need, first add enough new evergreen topics in the same one-line style to cover the shortfall plus 20, varied across buyers, sellers and owners and across Treasure Valley towns.
+1. Count the unpublished folders in `queue/`, meaning any folder not listed in `published.json` and without a `HOLD` file. If 63 or more are waiting (a full week or more), stop without changing anything (no log line, no commit).
+2. Make 63 new carousels (the next week), taking topics from the top of `backlog.md`. Remove each topic you use from `backlog.md`. If the backlog has fewer topics than you need, first add enough new evergreen topics in the same one-line style to cover the shortfall plus 20, varied across buyers, sellers and owners and across Treasure Valley towns.
    Date the folders so each day gets 9: fill the latest day that is already in the queue up to 9, then start the next day, and so on. Never date a new folder earlier than tomorrow. Name them `queue/<YYYY-MM-DD>-<NN>-<slug>/`, numbering NN 01-09 within each day.
 3. For each topic, follow `skill/SKILL.md`:
    - one promise, a cover question or claim, 4 guide slides that each make one concrete point, and a close with one "Message me 'KEYWORD'" action;
