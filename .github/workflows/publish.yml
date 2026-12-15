@@ -4,8 +4,10 @@ on:
   schedule:
     # Every hour from 15:00 to 00:00 UTC, which covers 9 am-5 pm Boise time in both
     # winter (MST) and summer (MDT). The script itself only posts 9 am-5 pm Boise time.
-    # Minute 7, not 0: GitHub delays runs at the top of the hour the most.
-    - cron: "7 0,15-23 * * *"
+    # Three tries an hour (minutes 7, 27, 47; never 0, GitHub's busiest minute). GitHub
+    # delays or drops scheduled runs when it's busy; the script still posts only once per
+    # clock hour, so a later try just fills an hour the first one missed.
+    - cron: "7,27,47 0,15-23 * * *"
   workflow_dispatch:
     inputs:
       mode:
