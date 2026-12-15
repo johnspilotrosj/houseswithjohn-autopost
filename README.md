@@ -9,6 +9,8 @@ Instagram carousels that are made a week at a time and go out on their own, one 
 
 Results appear in `autopost.log` (the publisher; run `git pull` to see the latest) and `autopilot-log.md` (the post-maker). Each run's full output is also on the repo's Actions tab.
 
+**Backup trigger on this Mac:** GitHub's own schedule can be late or skip runs (it hadn't started at all on 2026-12-15), so the launchd job `com.houseswithjohn.trigger` (copy in `launchd/`) asks GitHub to run the workflow at 12 past each hour, 9 am-5 pm, whenever the Mac is awake. It only starts the cloud run; the one-post-per-hour rule stops doubles.
+
 The old Mac publisher (launchd job `com.houseswithjohn.autopost`) is turned off so posts can't go out twice. Its file is kept in `launchd/` in case you ever want to go back.
 
 ## The Instagram token (done)
