@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "What should your listing say?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Updates",
+   "title": "Highlight updates.",
+   "body": "New roof? Fresh paint? Say so clearly."
+  },
+  {
+   "kind": "guide",
+   "label": "Layout",
+   "title": "Describe the layout.",
+   "body": "Help buyers picture how the home flows."
+  },
+  {
+   "kind": "guide",
+   "label": "Light",
+   "title": "Mention the light.",
+   "body": "Bright rooms and views are worth a line."
+  },
+  {
+   "kind": "guide",
+   "label": "Location",
+   "title": "Name what's nearby.",
+   "body": "Parks, trails or paths buyers would love."
+  },
+  {
+   "kind": "close",
+   "label": "Listing soon?",
+   "title": "Want help with your write-up?",
+   "body": "Message me “WRITEUP” and we can draft it together."
+  }
+ ]
+}

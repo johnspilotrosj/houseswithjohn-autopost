@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Meridian buyer guide",
+   "title": "Walk the neighborhood before you offer.",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Neighbors",
+   "title": "Say hello.",
+   "body": "Neighbors will tell you what the street is really like."
+  },
+  {
+   "kind": "guide",
+   "label": "Sidewalks",
+   "title": "Walk the route.",
+   "body": "Try the walk to the park, the bus stop or the school."
+  },
+  {
+   "kind": "guide",
+   "label": "Traffic",
+   "title": "Watch the traffic.",
+   "body": "Is the street a shortcut? Visit at a busy time of day."
+  },
+  {
+   "kind": "guide",
+   "label": "Night",
+   "title": "Come back after dark.",
+   "body": "Check lighting, parking and how lively it gets at night."
+  },
+  {
+   "kind": "close",
+   "label": "Found one you like?",
+   "title": "Want a neighborhood checklist?",
+   "body": "Message me “STREET” and I will send it over."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise buyer guide",
+   "title": "Is a sewer scope worth it?",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Older homes",
+   "title": "Age matters.",
+   "body": "Older homes may have older sewer lines. A scope shows their condition."
+  },
+  {
+   "kind": "guide",
+   "label": "Trees",
+   "title": "Big trees, big roots.",
+   "body": "Roots can find their way into lines. Mature yards are worth checking."
+  },
+  {
+   "kind": "guide",
+   "label": "The camera",
+   "title": "What it finds.",
+   "body": "Cracks, roots, sags and blockages show up on video."
+  },
+  {
+   "kind": "guide",
+   "label": "Timing",
+   "title": "Schedule it early.",
+   "body": "Book it during your inspection period so you have time to respond."
+  },
+  {
+   "kind": "close",
+   "label": "Inspection coming up?",
+   "title": "Want an inspector list?",
+   "body": "Message me “SEWER” and I will send a few names."
+  }
+ ]
+}

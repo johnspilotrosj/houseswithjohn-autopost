@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Star and Middleton buyers",
+   "title": "Buying in a growing area? Ask this.",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Roads",
+   "title": "Ask about new roads.",
+   "body": "Check the city's plans for roads near the home."
+  },
+  {
+   "kind": "guide",
+   "label": "Schools",
+   "title": "Check school plans.",
+   "body": "Boundaries can change as areas grow. Check with the district."
+  },
+  {
+   "kind": "guide",
+   "label": "Services",
+   "title": "Find the nearest stores.",
+   "body": "Know how far groceries and services are today."
+  },
+  {
+   "kind": "guide",
+   "label": "Build-out",
+   "title": "Ask what's planned.",
+   "body": "Find out what's planned for the empty land nearby."
+  },
+  {
+   "kind": "close",
+   "label": "Looking in a growing area?",
+   "title": "Want help finding the plans?",
+   "body": "Message me “GROWTH” and I will help you look them up."
+  }
+ ]
+}

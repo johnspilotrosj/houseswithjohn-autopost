@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "Planning a remodel? Ask about resale first.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Permits",
+   "title": "Pull the permits.",
+   "body": "Permitted work is easier to explain when you sell. Keep the final sign-off in your home file."
+  },
+  {
+   "kind": "guide",
+   "label": "Neighborhood",
+   "title": "Fit the street.",
+   "body": "Look at nearby homes. A remodel far above the neighborhood can be hard to get back."
+  },
+  {
+   "kind": "guide",
+   "label": "Kitchens and baths",
+   "title": "Ask which rooms pay back.",
+   "body": "Ask an agent which updates buyers in your area notice most before you pick a project."
+  },
+  {
+   "kind": "guide",
+   "label": "Your timeline",
+   "title": "Know how long you'll stay.",
+   "body": "If you'll stay for years, build for you. If you may sell soon, think like a buyer."
+  },
+  {
+   "kind": "close",
+   "label": "Before you remodel",
+   "title": "Want a resale gut check?",
+   "body": "Message me “REMODEL” and I will look at your plans with you."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Nampa and Caldwell buyers",
+   "title": "Older home? Check these four things.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Electrical",
+   "title": "Look at the panel.",
+   "body": "Ask your inspector about the panel, wiring type and any updates."
+  },
+  {
+   "kind": "guide",
+   "label": "Sewer",
+   "title": "Scope the sewer line.",
+   "body": "Older lines and big trees can mean surprises. A camera shows what's there."
+  },
+  {
+   "kind": "guide",
+   "label": "Foundation",
+   "title": "Check the foundation.",
+   "body": "Look for cracks, sloping floors and doors that stick."
+  },
+  {
+   "kind": "guide",
+   "label": "Windows",
+   "title": "Check the windows.",
+   "body": "Old windows may be drafty or hard to open. Note what's original."
+  },
+  {
+   "kind": "close",
+   "label": "Love an older home?",
+   "title": "Want an older-home checklist?",
+   "body": "Message me “CHARACTER” and I will send it before your tour."
+  }
+ ]
+}

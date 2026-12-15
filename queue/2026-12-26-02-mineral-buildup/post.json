@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "Seeing white crust on your faucets?",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Faucets",
+   "title": "Clean the fixtures.",
+   "body": "Soak aerators and showerheads to clear mineral buildup."
+  },
+  {
+   "kind": "guide",
+   "label": "Water heater",
+   "title": "Flush the tank.",
+   "body": "Minerals settle in the tank. Flushing helps it last."
+  },
+  {
+   "kind": "guide",
+   "label": "Filters",
+   "title": "Change the filters.",
+   "body": "Fridge and faucet filters need changing on schedule."
+  },
+  {
+   "kind": "guide",
+   "label": "Softener",
+   "title": "Ask about a softener.",
+   "body": "A water pro can test your water and tell you if it would help."
+  },
+  {
+   "kind": "close",
+   "label": "Know your house",
+   "title": "Want my maintenance list?",
+   "body": "Message me “MINERAL” and I will send it over."
+  }
+ ]
+}

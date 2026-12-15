@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise homeowners",
+   "title": "Clean the gutters before winter.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Clean",
+   "title": "Clear the leaves.",
+   "body": "Scoop out leaves and debris once the trees drop, and flush with a hose."
+  },
+  {
+   "kind": "guide",
+   "label": "Slope",
+   "title": "Check the slope.",
+   "body": "Watch the water. It should run to the downspouts, not pool in the middle."
+  },
+  {
+   "kind": "guide",
+   "label": "Downspouts",
+   "title": "Extend the downspouts.",
+   "body": "Send water several feet away from the foundation with extensions or splash blocks."
+  },
+  {
+   "kind": "guide",
+   "label": "Drips",
+   "title": "Look for drips.",
+   "body": "On the next rain, walk around the house and look for leaks at seams and corners."
+  },
+  {
+   "kind": "close",
+   "label": "Before the snow",
+   "title": "Want my full winter list?",
+   "body": "Message me “GUTTERS” and I will send it over."
+  }
+ ]
+}

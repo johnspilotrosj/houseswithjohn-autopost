@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Offer depends on the buyer's home sale?",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "What it means",
+   "title": "Know what it means.",
+   "body": "The buyer needs to sell their home before they can buy yours."
+  },
+  {
+   "kind": "guide",
+   "label": "Their home",
+   "title": "Ask about their home.",
+   "body": "Is it listed? Under contract? That changes the risk."
+  },
+  {
+   "kind": "guide",
+   "label": "Timeline",
+   "title": "Set a clear timeline.",
+   "body": "Agree on deadlines in the contract."
+  },
+  {
+   "kind": "guide",
+   "label": "Options",
+   "title": "Ask about your options.",
+   "body": "Talk with your agent about keeping your home on the market."
+  },
+  {
+   "kind": "close",
+   "label": "Got an offer like this?",
+   "title": "Want help weighing it?",
+   "body": "Message me “CONTINGENT” and we can look at it together."
+  }
+ ]
+}

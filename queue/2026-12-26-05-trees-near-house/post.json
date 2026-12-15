@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise homeowners",
+   "title": "Trees too close to the house?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Roof",
+   "title": "Check branches over the roof.",
+   "body": "Branches can scrape shingles and drop debris in gutters."
+  },
+  {
+   "kind": "guide",
+   "label": "Roots",
+   "title": "Think about roots.",
+   "body": "Large trees near sewer lines can cause trouble underground."
+  },
+  {
+   "kind": "guide",
+   "label": "Storms",
+   "title": "Look for weak limbs.",
+   "body": "Dead or cracked limbs can fall in wind or snow."
+  },
+  {
+   "kind": "guide",
+   "label": "Arborist",
+   "title": "Call an arborist.",
+   "body": "A pro can tell you what to trim and what to leave."
+  },
+  {
+   "kind": "close",
+   "label": "Big trees in the yard?",
+   "title": "Want my yard checklist?",
+   "body": "Message me “TREES” and I will send it over."
+  }
+ ]
+}

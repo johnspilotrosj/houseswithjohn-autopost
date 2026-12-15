@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "House with a pool or hot tub?",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Inspection",
+   "title": "Inspect it separately.",
+   "body": "A specialist can check the equipment and surfaces."
+  },
+  {
+   "kind": "guide",
+   "label": "Upkeep",
+   "title": "Know the upkeep.",
+   "body": "Ask what the owners do each season and who does it."
+  },
+  {
+   "kind": "guide",
+   "label": "Insurance",
+   "title": "Call your insurer.",
+   "body": "Ask how a pool or hot tub affects your policy."
+  },
+  {
+   "kind": "guide",
+   "label": "Safety",
+   "title": "Check the fencing.",
+   "body": "Gates, covers and fencing matter, especially with kids."
+  },
+  {
+   "kind": "close",
+   "label": "Found a pool home?",
+   "title": "Want a pool-home checklist?",
+   "body": "Message me “SPLASH” and I will send it over."
+  }
+ ]
+}

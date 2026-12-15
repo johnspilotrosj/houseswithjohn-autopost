@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise homeowners",
+   "title": "Is your bathroom fan doing its job?",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Run it",
+   "title": "Run it every shower.",
+   "body": "Keep it on during and after showers."
+  },
+  {
+   "kind": "guide",
+   "label": "Vent",
+   "title": "Check where it vents.",
+   "body": "It should vent outside, not into the attic."
+  },
+  {
+   "kind": "guide",
+   "label": "Mold",
+   "title": "Look for mold.",
+   "body": "Spots on ceilings or grout mean moisture is building up."
+  },
+  {
+   "kind": "guide",
+   "label": "Test",
+   "title": "Try the tissue test.",
+   "body": "Hold a tissue near the fan. It should pull it up."
+  },
+  {
+   "kind": "close",
+   "label": "Know your house",
+   "title": "Want my maintenance list?",
+   "body": "Message me “FAN” and I will send it over."
+  }
+ ]
+}

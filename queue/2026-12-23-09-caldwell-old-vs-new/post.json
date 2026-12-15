@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Caldwell buyer guide",
+   "title": "Older neighborhood or new subdivision?",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Lot size",
+   "title": "Compare the lots.",
+   "body": "Older areas often have bigger lots. Newer areas often have smaller ones."
+  },
+  {
+   "kind": "guide",
+   "label": "Trees",
+   "title": "Mature trees or new ones?",
+   "body": "Older streets bring shade. New ones take years to grow in."
+  },
+  {
+   "kind": "guide",
+   "label": "Upkeep",
+   "title": "Weigh the upkeep.",
+   "body": "Older homes may need updates. New homes need less work early on."
+  },
+  {
+   "kind": "guide",
+   "label": "Character",
+   "title": "Pick your style.",
+   "body": "Walk both. Notice which one actually feels like home."
+  },
+  {
+   "kind": "close",
+   "label": "Shopping in Caldwell?",
+   "title": "Want to tour both?",
+   "body": "Message me “CALDWELL” and I will set up a mix of homes."
+  }
+ ]
+}

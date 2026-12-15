@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho sellers",
+   "title": "Inherited a home? First steps.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Secure",
+   "title": "Secure the house.",
+   "body": "Change locks if needed, keep utilities on and check on it regularly."
+  },
+  {
+   "kind": "guide",
+   "label": "Paperwork",
+   "title": "Gather the paperwork.",
+   "body": "Find the deed, mortgage statements, tax bills and insurance policy."
+  },
+  {
+   "kind": "guide",
+   "label": "Advice",
+   "title": "Get legal advice.",
+   "body": "An attorney can explain what has to happen before the home can be sold."
+  },
+  {
+   "kind": "guide",
+   "label": "Decide",
+   "title": "Then decide.",
+   "body": "Keep, rent or sell. Take your time and talk it through with family."
+  },
+  {
+   "kind": "close",
+   "label": "Handling a family home?",
+   "title": "Want a calm next-steps plan?",
+   "body": "Message me “ESTATE” and I will help you sort it out."
+  }
+ ]
+}

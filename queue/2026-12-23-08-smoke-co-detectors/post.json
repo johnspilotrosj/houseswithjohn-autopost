@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Test your smoke and CO alarms.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Test",
+   "title": "Test them monthly.",
+   "body": "Press the test button on each alarm. It takes a minute."
+  },
+  {
+   "kind": "guide",
+   "label": "Batteries",
+   "title": "Change the batteries.",
+   "body": "Swap batteries on a set day each year, or when they chirp."
+  },
+  {
+   "kind": "guide",
+   "label": "Age",
+   "title": "Check the date.",
+   "body": "Alarms wear out. Look for the date on the back and follow the maker's guidance."
+  },
+  {
+   "kind": "guide",
+   "label": "Placement",
+   "title": "Cover every level.",
+   "body": "Make sure each floor and sleeping area has the alarms it needs."
+  },
+  {
+   "kind": "close",
+   "label": "Home safety",
+   "title": "Want a safety checklist?",
+   "body": "Message me “ALARMS” and I will send it over."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Garden City buyer guide",
+   "title": "Buying on a mixed-use street?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Neighbors",
+   "title": "Know your neighbors.",
+   "body": "Homes, shops and workspaces may share the block."
+  },
+  {
+   "kind": "guide",
+   "label": "Zoning",
+   "title": "Check the zoning.",
+   "body": "Ask the city what can be built on nearby lots."
+  },
+  {
+   "kind": "guide",
+   "label": "Greenbelt",
+   "title": "Find the paths.",
+   "body": "Note how close you are to the river and the trails."
+  },
+  {
+   "kind": "guide",
+   "label": "Noise",
+   "title": "Visit at different times.",
+   "body": "Check weekday mornings and weekend nights."
+  },
+  {
+   "kind": "close",
+   "label": "Looking in Garden City?",
+   "title": "Want help checking the zoning?",
+   "body": "Message me “GARDENCITY” and I will help you look it up."
+  }
+ ]
+}

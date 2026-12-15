@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Meridian sellers",
+   "title": "Get the yard ready to sell.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Mow",
+   "title": "Mow and edge.",
+   "body": "A neat lawn makes the whole home look cared for."
+  },
+  {
+   "kind": "guide",
+   "label": "Mulch",
+   "title": "Refresh the beds.",
+   "body": "Pull weeds and add fresh mulch."
+  },
+  {
+   "kind": "guide",
+   "label": "Trim",
+   "title": "Trim back from the house.",
+   "body": "Cut shrubs and branches away from siding and windows."
+  },
+  {
+   "kind": "guide",
+   "label": "Entry",
+   "title": "Brighten the entry.",
+   "body": "A clean door, mat and pot of flowers go a long way."
+  },
+  {
+   "kind": "close",
+   "label": "Listing soon?",
+   "title": "Want a curb-to-door list?",
+   "body": "Message me “YARD” and I will send it over."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Meridian buyer guide",
+   "title": "Compare two neighborhoods side by side.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Commute",
+   "title": "Time the drive.",
+   "body": "Drive both to work at rush hour and note the difference."
+  },
+  {
+   "kind": "guide",
+   "label": "Parks",
+   "title": "Find the parks.",
+   "body": "Look for parks, paths and places to walk the dog."
+  },
+  {
+   "kind": "guide",
+   "label": "HOA",
+   "title": "Compare HOA rules.",
+   "body": "Read both sets of rules and what the dues cover."
+  },
+  {
+   "kind": "guide",
+   "label": "Lots",
+   "title": "Compare lot sizes.",
+   "body": "Similar homes can sit on very different lots."
+  },
+  {
+   "kind": "close",
+   "label": "Torn between two areas?",
+   "title": "Want a comparison sheet?",
+   "body": "Message me “COMPARE” and I will send you one."
+  }
+ ]
+}

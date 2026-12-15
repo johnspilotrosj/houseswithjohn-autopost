@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Eagle sellers",
+   "title": "Deep clean before photo day.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Windows",
+   "title": "Wash the windows.",
+   "body": "Clean glass lets in more light and looks better in photos."
+  },
+  {
+   "kind": "guide",
+   "label": "Baseboards",
+   "title": "Wipe baseboards.",
+   "body": "Buyers notice dusty trim, especially in bright rooms."
+  },
+  {
+   "kind": "guide",
+   "label": "Grout",
+   "title": "Scrub the grout.",
+   "body": "Clean grout makes kitchens and baths look newer."
+  },
+  {
+   "kind": "guide",
+   "label": "Fixtures",
+   "title": "Dust the light fixtures.",
+   "body": "Clean fixtures and fresh bulbs make every room brighter."
+  },
+  {
+   "kind": "close",
+   "label": "Photo day coming?",
+   "title": "Want my photo-day checklist?",
+   "body": "Message me “CLEAN” and I will send it over."
+  }
+ ]
+}

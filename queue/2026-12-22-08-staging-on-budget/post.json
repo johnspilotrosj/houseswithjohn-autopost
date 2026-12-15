@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "Staging on a budget.",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Furniture",
+   "title": "Take pieces out.",
+   "body": "Fewer pieces make rooms look bigger. Store the extras."
+  },
+  {
+   "kind": "guide",
+   "label": "Light",
+   "title": "Swap the bulbs.",
+   "body": "Bright, matching bulbs make every room feel cleaner."
+  },
+  {
+   "kind": "guide",
+   "label": "Bath",
+   "title": "Hang fresh towels.",
+   "body": "Clean white towels and a clear counter make a bathroom feel new."
+  },
+  {
+   "kind": "guide",
+   "label": "Life",
+   "title": "Add one plant.",
+   "body": "A healthy plant or fresh flowers bring a room to life."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to list?",
+   "title": "Want a staging walk-through?",
+   "body": "Message me “STAGE” and I will help you plan it."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "Keep it show-ready while you live there.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Reset",
+   "title": "Do a ten-minute reset.",
+   "body": "Every morning, put things away. It makes quick showings possible."
+  },
+  {
+   "kind": "guide",
+   "label": "Bins",
+   "title": "Use a grab bin.",
+   "body": "Keep a bin for last-minute clutter. Put it in the car on the way out."
+  },
+  {
+   "kind": "guide",
+   "label": "Laundry",
+   "title": "Stay ahead of laundry.",
+   "body": "Empty hampers and no piles make a big difference."
+  },
+  {
+   "kind": "guide",
+   "label": "Kitchen",
+   "title": "Clean as you cook.",
+   "body": "A clean sink and clear counters matter most."
+  },
+  {
+   "kind": "close",
+   "label": "Living in a listed home?",
+   "title": "Want my daily checklist?",
+   "body": "Message me “RESET” and I will send it over."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Rent or buy? Ask yourself this.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Time",
+   "title": "How long will you stay?",
+   "body": "Buying usually makes more sense the longer you plan to live there."
+  },
+  {
+   "kind": "guide",
+   "label": "Savings",
+   "title": "Do you have a cushion?",
+   "body": "Think beyond the down payment: closing costs, moving and repairs."
+  },
+  {
+   "kind": "guide",
+   "label": "Flexibility",
+   "title": "How much freedom do you need?",
+   "body": "Renting is easier to leave. Owning ties you to one place."
+  },
+  {
+   "kind": "guide",
+   "label": "Upkeep",
+   "title": "Ready to fix things?",
+   "body": "Owners handle repairs and yard work. Renters call the landlord."
+  },
+  {
+   "kind": "close",
+   "label": "Weighing your options?",
+   "title": "Want to talk it through?",
+   "body": "Message me “RENTBUY” and we can look at your situation."
+  }
+ ]
+}

@@ -1,22 +1,22 @@
 # Topic backlog (top = next)
 
-- Owner: "Planning a remodel? Ask about resale first." Permits, neighborhood fit, which rooms pay back.
-- Buyer: "Sizing up a fixer-upper." Cosmetic vs. structural, contractor bids, time and patience.
-- Seller: "Questions to ask any listing agent." Pricing plan, marketing, communication, contract terms.
-- Buyer: "Solar panels on the house: owned or leased?" Who owns them, transfer paperwork, roof age.
-- Owner: "Gutters and downspouts before winter." Clean, check slope, extend downspouts, watch for drips.
-- Buyer: "Eagle foothills homes: slopes and driveways." Steep driveways in snow, drainage, views and wind.
-- Seller: "Declutter three rooms first." Entry, kitchen, primary bedroom.
-- Buyer: "Wish list vs. must-have list." Separate the two, rank them, share with your agent.
-- Owner: "Review homeowner's insurance once a year." Coverage amount, deductible, updates you made.
-- Seller: "Selling an inherited home: first steps." Secure it, gather paperwork, get legal advice, then decide.
-- Buyer: "Rent or buy? Questions to ask yourself." How long you'll stay, savings, flexibility, upkeep.
-- Owner: "Water heater basics." Age on the label, flushing, the relief valve, signs it's failing.
-- Buyer: "Older homes in Nampa and Caldwell: what to check." Electrical panel, sewer line, foundation, windows.
-- Seller: "Staging on a budget." Fewer furniture pieces, light bulbs, fresh towels, one plant.
-- Buyer: "Is a sewer line scope worth it?" Older homes, big trees, what the camera finds.
-- Owner: "Fences and property lines." Find the survey, talk to neighbors, permits, HOA rules.
-- Seller: "What to do with showing feedback." Look for patterns, separate price from condition, adjust.
-- Buyer: "Small-town questions for Emmett or Mountain Home." Commute, services, internet, growth plans.
-- Buyer: "Check internet and cell service before you buy." Providers at the address, signal in each room.
-- Owner: "Spring walk-around outside the house." Roof, siding, grading, sprinklers, fence.
+- Owner: "Chimney and fireplace check." Sweep, damper, cap, clearances.
+- Buyer: "Manufactured home basics." Foundation, owned vs. leased land, financing questions, inspection.
+- Seller: "A spring listing prep timeline." What to do two months, one month and one week out.
+- Owner: "Garbage disposal and drain care." What not to put down, cleaning, slow drains.
+- Buyer: "Parma and Wilder: small-town and farm-life questions." Water rights, wells, commute, neighbors.
+- Seller: "Leaving appliances or taking them?" Decide early, put it in writing, match the listing.
+- Owner: "Roof check from the ground." Binoculars, missing shingles, flashing, moss.
+- Buyer: "What a survey tells you." Boundaries, easements, encroachments.
+- Seller: "Selling a rental with tenants in place." Notice, showings, lease terms, legal advice.
+- Owner: "Pest prevention around the house." Seal gaps, trim plants, store firewood away.
+- Buyer: "A duplex for a first home?" Live in one side, landlord duties, lender questions.
+- Seller: "Getting ready for the appraisal." Access, list of updates, clean and tidy.
+- Owner: "Window coverings for summer heat." Shades, film, west windows, awnings.
+- Buyer: "Boise North End older homes: what to check." Foundation, wiring, sewer line, permits.
+- Seller: "Staging a vacant home." Key rooms, rugs, lighting, scale.
+- Owner: "Electrical panel basics." Labels, tripped breakers, warm spots, when to call.
+- Buyer: "Eagle HOA amenities: which will you use?" Pools, paths, clubhouses, dues.
+- Owner: "Plan a big project in phases." Priorities, budget, permits, timing.
+- Seller: "Make the backyard a selling point." Clean patio, simple seating, lighting.
+- Buyer: "Single-level or two-story?" Stairs, layout, yard, future needs.

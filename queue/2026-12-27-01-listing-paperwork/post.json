@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Gather this paperwork before you list.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Warranties",
+   "title": "Warranties and manuals.",
+   "body": "Appliances, roof, HVAC. Buyers like to see them."
+  },
+  {
+   "kind": "guide",
+   "label": "Receipts",
+   "title": "Repair receipts.",
+   "body": "Proof of updates helps answer buyer questions."
+  },
+  {
+   "kind": "guide",
+   "label": "HOA",
+   "title": "HOA documents.",
+   "body": "Rules, contact info and dues details."
+  },
+  {
+   "kind": "guide",
+   "label": "Utilities",
+   "title": "Utility info.",
+   "body": "List providers so the next owner can set up service."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to list?",
+   "title": "Want a paperwork checklist?",
+   "body": "Message me “DOCS” and I will send it over."
+  }
+ ]
+}

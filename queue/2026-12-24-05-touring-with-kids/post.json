@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Touring homes with kids?",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Snacks",
+   "title": "Pack snacks.",
+   "body": "Hungry kids make for quick tours. Bring water and something easy."
+  },
+  {
+   "kind": "guide",
+   "label": "Jobs",
+   "title": "Give them a job.",
+   "body": "Let them rate each house or count bedrooms. It keeps them engaged."
+  },
+  {
+   "kind": "guide",
+   "label": "Bedrooms",
+   "title": "Let them see their room.",
+   "body": "Kids who weigh in feel better about the move."
+  },
+  {
+   "kind": "guide",
+   "label": "Notes",
+   "title": "Take notes after each one.",
+   "body": "With kids along, homes blur together. Snap photos and jot notes."
+  },
+  {
+   "kind": "close",
+   "label": "Family house hunt?",
+   "title": "Want a family tour plan?",
+   "body": "Message me “FAMILY” and I will plan a kid-friendly tour."
+  }
+ ]
+}

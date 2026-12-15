@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Train, freeway or flight path nearby?",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Roads",
+   "title": "Listen for traffic.",
+   "body": "Stand in the yard and listen. Busy roads carry sound."
+  },
+  {
+   "kind": "guide",
+   "label": "Trains",
+   "title": "Check for rail lines.",
+   "body": "Look at a map for tracks nearby."
+  },
+  {
+   "kind": "guide",
+   "label": "Planes",
+   "title": "Look up flight paths.",
+   "body": "Homes near airports may hear planes."
+  },
+  {
+   "kind": "guide",
+   "label": "Times",
+   "title": "Visit at different hours.",
+   "body": "Noise changes with the time of day."
+  },
+  {
+   "kind": "close",
+   "label": "Found one you like?",
+   "title": "Want a noise checklist?",
+   "body": "Message me “QUIET” and I will send it over."
+  }
+ ]
+}

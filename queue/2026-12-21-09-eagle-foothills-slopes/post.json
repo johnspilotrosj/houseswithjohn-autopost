@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Eagle buyer guide",
+   "title": "Foothills home? Check the driveway.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Snow",
+   "title": "Picture it in snow.",
+   "body": "A steep driveway is tricky on icy mornings. Ask how the owners handle it."
+  },
+  {
+   "kind": "guide",
+   "label": "Drainage",
+   "title": "Follow the water.",
+   "body": "On a slope, look for where runoff goes and whether it heads toward the house."
+  },
+  {
+   "kind": "guide",
+   "label": "Views",
+   "title": "Check every window.",
+   "body": "Note which views you'll keep and where homes could be built later."
+  },
+  {
+   "kind": "guide",
+   "label": "Wind",
+   "title": "Ask about wind.",
+   "body": "Hilltop lots can get more wind. Look at fences, trees and patio covers."
+  },
+  {
+   "kind": "close",
+   "label": "Touring in the foothills?",
+   "title": "Want a foothills checklist?",
+   "body": "Message me “FOOTHILLS” and I will send it before your tour."
+  }
+ ]
+}

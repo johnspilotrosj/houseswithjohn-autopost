@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Solar panels: owned or leased?",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Ownership",
+   "title": "Ask who owns them.",
+   "body": "Owned panels usually convey with the house. Leased or financed panels come with a contract."
+  },
+  {
+   "kind": "guide",
+   "label": "Paperwork",
+   "title": "Get the agreement early.",
+   "body": "Ask for the lease or loan papers during your inspection period and read the transfer terms."
+  },
+  {
+   "kind": "guide",
+   "label": "Transfer",
+   "title": "Plan the hand-off.",
+   "body": "A lease may need the company's approval to move to you. Start that step early."
+  },
+  {
+   "kind": "guide",
+   "label": "Roof",
+   "title": "Check the roof under them.",
+   "body": "Ask the roof's age. Panels may need to come off for a roof replacement later."
+  },
+  {
+   "kind": "close",
+   "label": "Found a home with solar?",
+   "title": "Want help with the solar papers?",
+   "body": "Message me “SOLAR” and I will help you sort the paperwork."
+  }
+ ]
+}

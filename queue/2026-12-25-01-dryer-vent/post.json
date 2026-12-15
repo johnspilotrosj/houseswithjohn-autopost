@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "Clean your dryer vent.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Lint",
+   "title": "Clean past the trap.",
+   "body": "Lint collects in the vent hose too, not just the screen."
+  },
+  {
+   "kind": "guide",
+   "label": "Drying time",
+   "title": "Watch drying time.",
+   "body": "If loads take longer than they used to, the vent may be clogged."
+  },
+  {
+   "kind": "guide",
+   "label": "Outside",
+   "title": "Check the outside flap.",
+   "body": "It should open when the dryer runs and close when it stops."
+  },
+  {
+   "kind": "guide",
+   "label": "Pro",
+   "title": "Call a pro for long runs.",
+   "body": "Long or hard-to-reach vents are worth a professional cleaning."
+  },
+  {
+   "kind": "close",
+   "label": "Home safety",
+   "title": "Want my yearly checklist?",
+   "body": "Message me “DRYER” and I will send it over."
+  }
+ ]
+}

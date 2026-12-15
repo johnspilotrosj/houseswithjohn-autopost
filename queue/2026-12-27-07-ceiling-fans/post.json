@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Flip your ceiling fan direction.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Summer",
+   "title": "Counterclockwise in summer.",
+   "body": "It pushes air down and helps rooms feel cooler."
+  },
+  {
+   "kind": "guide",
+   "label": "Winter",
+   "title": "Clockwise in winter.",
+   "body": "On low, it pulls air up and moves warm air around."
+  },
+  {
+   "kind": "guide",
+   "label": "Dust",
+   "title": "Dust the blades.",
+   "body": "Wipe blades before you switch to avoid a dust shower."
+  },
+  {
+   "kind": "guide",
+   "label": "Wobble",
+   "title": "Fix a wobble.",
+   "body": "Tighten loose screws or call a pro."
+  },
+  {
+   "kind": "close",
+   "label": "Seasonal tip",
+   "title": "Want my seasonal list?",
+   "body": "Message me “FANS” and I will send it over."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Review your home insurance once a year.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Coverage",
+   "title": "Check the rebuild amount.",
+   "body": "Ask your agent if your coverage would still rebuild the home today."
+  },
+  {
+   "kind": "guide",
+   "label": "Deductible",
+   "title": "Know your deductible.",
+   "body": "Make sure you could pay it from savings if something happened."
+  },
+  {
+   "kind": "guide",
+   "label": "Updates",
+   "title": "Report what you changed.",
+   "body": "A new roof, remodel or security system can change your policy."
+  },
+  {
+   "kind": "guide",
+   "label": "Belongings",
+   "title": "List what you own.",
+   "body": "Walk through with your phone and record each room. Save it off-site."
+  },
+  {
+   "kind": "close",
+   "label": "Once a year",
+   "title": "Want a yearly review reminder?",
+   "body": "Message me “POLICY” and I will send you a checklist."
+  }
+ ]
+}

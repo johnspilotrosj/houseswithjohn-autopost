@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Caldwell sellers",
+   "title": "What does your home smell like?",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Pets",
+   "title": "Clean pet areas.",
+   "body": "Wash beds, litter boxes and rugs before showings."
+  },
+  {
+   "kind": "guide",
+   "label": "Cooking",
+   "title": "Skip strong cooking.",
+   "body": "Avoid strong cooking smells on showing days."
+  },
+  {
+   "kind": "guide",
+   "label": "Air",
+   "title": "Open windows.",
+   "body": "Air out the house before buyers arrive."
+  },
+  {
+   "kind": "guide",
+   "label": "Candles",
+   "title": "Go easy on scents.",
+   "body": "Heavy candles can make buyers wonder what's being covered."
+  },
+  {
+   "kind": "close",
+   "label": "Showings coming up?",
+   "title": "Want a showing-prep list?",
+   "body": "Message me “FRESH” and I will send it over."
+  }
+ ]
+}

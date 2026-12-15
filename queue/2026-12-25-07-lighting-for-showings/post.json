@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "Light it up for showings.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Lights",
+   "title": "Turn on every light.",
+   "body": "Lamps, closets and under-cabinet lights all count."
+  },
+  {
+   "kind": "guide",
+   "label": "Bulbs",
+   "title": "Match the bulbs.",
+   "body": "Mixed colors look messy. Use the same warm tone throughout."
+  },
+  {
+   "kind": "guide",
+   "label": "Blinds",
+   "title": "Open the blinds.",
+   "body": "Let in as much daylight as you can."
+  },
+  {
+   "kind": "guide",
+   "label": "Dark corners",
+   "title": "Fix dark corners.",
+   "body": "Add a lamp to any room that feels dim."
+  },
+  {
+   "kind": "close",
+   "label": "Showings coming up?",
+   "title": "Want my showing-day list?",
+   "body": "Message me “BRIGHT” and I will send it over."
+  }
+ ]
+}

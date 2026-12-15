@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Read the HOA rules before you buy.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Parking",
+   "title": "Check parking rules.",
+   "body": "Some HOAs limit RVs, trailers or cars on the street."
+  },
+  {
+   "kind": "guide",
+   "label": "Fences",
+   "title": "Check fence rules.",
+   "body": "Style, height and color may already be decided for you."
+  },
+  {
+   "kind": "guide",
+   "label": "Rentals",
+   "title": "Check rental rules.",
+   "body": "Planning to rent it out later? Some HOAs limit that."
+  },
+  {
+   "kind": "guide",
+   "label": "Exterior",
+   "title": "Check paint and landscaping.",
+   "body": "Changes to the outside may need approval first."
+  },
+  {
+   "kind": "close",
+   "label": "Looking at HOA homes?",
+   "title": "Want help reading the rules?",
+   "body": "Message me “CCRS” and we can go through them together."
+  }
+ ]
+}

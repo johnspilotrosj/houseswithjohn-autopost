@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise homeowners",
+   "title": "Your spring walk-around.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Roof",
+   "title": "Scan the roof.",
+   "body": "From the ground, look for missing shingles or damage from winter."
+  },
+  {
+   "kind": "guide",
+   "label": "Siding",
+   "title": "Check the siding.",
+   "body": "Look for cracks, gaps and peeling paint where water can get in."
+  },
+  {
+   "kind": "guide",
+   "label": "Grading",
+   "title": "Check the grading.",
+   "body": "Soil should slope away from the house. Fill low spots."
+  },
+  {
+   "kind": "guide",
+   "label": "Yard",
+   "title": "Sprinklers and fence.",
+   "body": "Look for broken heads, leaks and loose fence boards."
+  },
+  {
+   "kind": "close",
+   "label": "After the thaw",
+   "title": "Want the full spring list?",
+   "body": "Message me “SPRING” and I will send it over."
+  }
+ ]
+}

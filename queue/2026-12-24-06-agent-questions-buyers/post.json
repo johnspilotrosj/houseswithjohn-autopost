@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise buyer guide",
+   "title": "Choosing a buyer's agent? Ask this.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Communication",
+   "title": "How do you communicate?",
+   "body": "Text, call or email? Find out how fast they respond."
+  },
+  {
+   "kind": "guide",
+   "label": "Availability",
+   "title": "When can you show homes?",
+   "body": "Make sure their schedule works with yours."
+  },
+  {
+   "kind": "guide",
+   "label": "Approach",
+   "title": "How do you write offers?",
+   "body": "Ask how they help you compete and protect you at the same time."
+  },
+  {
+   "kind": "guide",
+   "label": "Fit",
+   "title": "Do you know these areas?",
+   "body": "Ask what they know about the towns you're looking at."
+  },
+  {
+   "kind": "close",
+   "label": "Starting your search?",
+   "title": "Want my answers?",
+   "body": "Message me “BUYERAGENT” and I will walk you through how I work."
+  }
+ ]
+}

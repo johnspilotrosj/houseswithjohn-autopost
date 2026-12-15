@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho sellers",
+   "title": "Keep the utilities on until closing.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Inspection",
+   "title": "Inspectors need power.",
+   "body": "They test heat, water and appliances."
+  },
+  {
+   "kind": "guide",
+   "label": "Appraisal",
+   "title": "Appraisers need access.",
+   "body": "Lights and heat help them do their job."
+  },
+  {
+   "kind": "guide",
+   "label": "Walkthrough",
+   "title": "Buyers check everything.",
+   "body": "The final walkthrough needs working utilities."
+  },
+  {
+   "kind": "guide",
+   "label": "Transfer",
+   "title": "Set the transfer date.",
+   "body": "Schedule shutoff for the day after closing."
+  },
+  {
+   "kind": "close",
+   "label": "Selling soon?",
+   "title": "Want a closing checklist?",
+   "body": "Message me “UTILITIES” and I will send it over."
+  }
+ ]
+}

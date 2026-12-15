@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise homeowners",
+   "title": "Look in your attic once a year.",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Insulation",
+   "title": "Look for gaps.",
+   "body": "Thin or missing spots let heat escape in winter."
+  },
+  {
+   "kind": "guide",
+   "label": "Frost",
+   "title": "Check for frost or damp.",
+   "body": "On a cold day, look for frost on nails or damp spots."
+  },
+  {
+   "kind": "guide",
+   "label": "Vents",
+   "title": "Keep vents clear.",
+   "body": "Make sure insulation isn't blocking airflow at the eaves."
+  },
+  {
+   "kind": "guide",
+   "label": "Pests",
+   "title": "Look for visitors.",
+   "body": "Droppings or nesting material mean it's time to call a pro."
+  },
+  {
+   "kind": "close",
+   "label": "Know your house",
+   "title": "Want the full winter list?",
+   "body": "Message me “ATTIC” and I will send it over."
+  }
+ ]
+}

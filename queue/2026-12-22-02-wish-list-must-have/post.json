@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "First-time buyers",
+   "title": "Wish list or must-have list?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Separate",
+   "title": "Make two lists.",
+   "body": "Must-haves are deal-breakers. Wish-list items are nice but you can live without them."
+  },
+  {
+   "kind": "guide",
+   "label": "Rank",
+   "title": "Rank each list.",
+   "body": "Put them in order so trade-offs are easier when two homes compete."
+  },
+  {
+   "kind": "guide",
+   "label": "Agree",
+   "title": "Compare with your partner.",
+   "body": "Write lists separately, then compare. It saves arguments at showings."
+  },
+  {
+   "kind": "guide",
+   "label": "Share",
+   "title": "Share it with your agent.",
+   "body": "A clear list means fewer wasted tours and faster decisions."
+  },
+  {
+   "kind": "close",
+   "label": "Starting your search?",
+   "title": "Want my list template?",
+   "body": "Message me “WISHLIST” and I will send it over."
+  }
+ ]
+}

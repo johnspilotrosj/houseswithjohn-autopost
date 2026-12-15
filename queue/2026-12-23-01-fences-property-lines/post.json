@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "Building a fence? Find the line first.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Survey",
+   "title": "Find your survey.",
+   "body": "Check your closing papers. A survey shows where your lot really ends."
+  },
+  {
+   "kind": "guide",
+   "label": "Neighbors",
+   "title": "Talk to the neighbors.",
+   "body": "A quick chat before you build prevents disputes later."
+  },
+  {
+   "kind": "guide",
+   "label": "Permits",
+   "title": "Check the rules.",
+   "body": "Ask the city or county about permits and height limits."
+  },
+  {
+   "kind": "guide",
+   "label": "HOA",
+   "title": "Read the HOA rules.",
+   "body": "Many HOAs set fence style, color and height. Get approval first."
+  },
+  {
+   "kind": "close",
+   "label": "Planning a fence?",
+   "title": "Want a fence-planning checklist?",
+   "body": "Message me “FENCE” and I will send it over."
+  }
+ ]
+}

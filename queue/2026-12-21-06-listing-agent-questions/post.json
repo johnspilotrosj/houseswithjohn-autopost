@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "Questions to ask any listing agent.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Pricing",
+   "title": "How will you price it?",
+   "body": "Ask them to walk you through the homes they compared and why."
+  },
+  {
+   "kind": "guide",
+   "label": "Marketing",
+   "title": "What's the marketing plan?",
+   "body": "Photos, description, showings and online reach. Ask to see a past example."
+  },
+  {
+   "kind": "guide",
+   "label": "Communication",
+   "title": "How often will we talk?",
+   "body": "Agree on how you'll get updates, feedback and offers, and how fast."
+  },
+  {
+   "kind": "guide",
+   "label": "Contract terms",
+   "title": "What am I signing?",
+   "body": "Ask about the length of the agreement and what happens if plans change."
+  },
+  {
+   "kind": "close",
+   "label": "Interviewing agents?",
+   "title": "Want my answers to all four?",
+   "body": "Message me “INTERVIEW” and I will walk you through my plan."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Check the storage on every tour.",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Closets",
+   "title": "Open the closets.",
+   "body": "Look at size, shelving and how many there are."
+  },
+  {
+   "kind": "guide",
+   "label": "Pantry",
+   "title": "Find the pantry.",
+   "body": "Is there room for your kitchen gear?"
+  },
+  {
+   "kind": "guide",
+   "label": "Garage",
+   "title": "Check the garage.",
+   "body": "Room for cars plus bikes, tools and bins?"
+  },
+  {
+   "kind": "guide",
+   "label": "Attic",
+   "title": "Look for extra space.",
+   "body": "Attic, crawlspace or shed space adds up."
+  },
+  {
+   "kind": "close",
+   "label": "Touring this week?",
+   "title": "Want my touring checklist?",
+   "body": "Message me “STORAGE” and I will send it over."
+  }
+ ]
+}

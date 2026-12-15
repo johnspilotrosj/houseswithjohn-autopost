@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "What to do with showing feedback.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Patterns",
+   "title": "Look for patterns.",
+   "body": "One comment is an opinion. The same comment three times is a message."
+  },
+  {
+   "kind": "guide",
+   "label": "Price",
+   "title": "Separate price from condition.",
+   "body": "Is the feedback about the house, or about what it costs?"
+  },
+  {
+   "kind": "guide",
+   "label": "Fixable",
+   "title": "Fix the easy things.",
+   "body": "Smells, clutter and lighting are quick to change."
+  },
+  {
+   "kind": "guide",
+   "label": "Adjust",
+   "title": "Adjust with your agent.",
+   "body": "Decide together what to change and when to review again."
+  },
+  {
+   "kind": "close",
+   "label": "Getting feedback?",
+   "title": "Want help reading it?",
+   "body": "Message me “FEEDBACK” and we can review it together."
+  }
+ ]
+}

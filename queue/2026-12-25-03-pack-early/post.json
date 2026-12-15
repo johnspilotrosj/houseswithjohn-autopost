@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Pack early. Pack smart.",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Off-season",
+   "title": "Start with off-season items.",
+   "body": "Holiday decor and seasonal clothes can go first."
+  },
+  {
+   "kind": "guide",
+   "label": "Labels",
+   "title": "Label by room.",
+   "body": "Mark each box with the room and what's inside."
+  },
+  {
+   "kind": "guide",
+   "label": "Storage",
+   "title": "Use storage if needed.",
+   "body": "Boxes stacked in rooms make them look smaller."
+  },
+  {
+   "kind": "guide",
+   "label": "Essentials",
+   "title": "Pack a first-night box.",
+   "body": "Sheets, chargers, toiletries and tools in one box."
+  },
+  {
+   "kind": "close",
+   "label": "Moving soon?",
+   "title": "Want my packing timeline?",
+   "body": "Message me “PACK” and I will send it over."
+  }
+ ]
+}

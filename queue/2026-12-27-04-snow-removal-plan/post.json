@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "Make a snow removal plan.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Tools",
+   "title": "Have a shovel ready.",
+   "body": "Keep it where you can reach it, not behind summer gear."
+  },
+  {
+   "kind": "guide",
+   "label": "Ice melt",
+   "title": "Choose ice melt carefully.",
+   "body": "Some products are hard on concrete and pets. Read the label."
+  },
+  {
+   "kind": "guide",
+   "label": "Sidewalks",
+   "title": "Clear the sidewalks.",
+   "body": "Check your city's rules for clearing walks."
+  },
+  {
+   "kind": "guide",
+   "label": "Away",
+   "title": "Plan for when you travel.",
+   "body": "Ask a neighbor or hire help while you're away."
+  },
+  {
+   "kind": "close",
+   "label": "Snow on the way?",
+   "title": "Want my winter checklist?",
+   "body": "Message me “SHOVEL” and I will send it over."
+  }
+ ]
+}

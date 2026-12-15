@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Check your garage door.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Reverse",
+   "title": "Test auto-reverse.",
+   "body": "Lay a board under the door and close it. It should reverse."
+  },
+  {
+   "kind": "guide",
+   "label": "Sensors",
+   "title": "Clean the sensors.",
+   "body": "Wipe the eyes near the floor and make sure they line up."
+  },
+  {
+   "kind": "guide",
+   "label": "Springs",
+   "title": "Leave springs to a pro.",
+   "body": "Springs are under tension. Call a technician for any spring work."
+  },
+  {
+   "kind": "guide",
+   "label": "Noise",
+   "title": "Listen for trouble.",
+   "body": "Grinding or jerking means it's time for a tune-up."
+  },
+  {
+   "kind": "close",
+   "label": "Home safety",
+   "title": "Want the full safety list?",
+   "body": "Message me “OPENER” and I will send it over."
+  }
+ ]
+}

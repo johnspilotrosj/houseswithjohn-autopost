@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Small-town Idaho buyers",
+   "title": "Moving to Emmett or Mountain Home?",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Commute",
+   "title": "Drive the commute.",
+   "body": "Make the drive at rush hour, not on a quiet Sunday."
+  },
+  {
+   "kind": "guide",
+   "label": "Services",
+   "title": "Find the essentials.",
+   "body": "Locate groceries, doctors, schools and the nearest hospital."
+  },
+  {
+   "kind": "guide",
+   "label": "Internet",
+   "title": "Check internet options.",
+   "body": "Ask which providers serve the address before you offer."
+  },
+  {
+   "kind": "guide",
+   "label": "Growth",
+   "title": "Ask about growth plans.",
+   "body": "Check the city's plans for new roads, homes and businesses nearby."
+  },
+  {
+   "kind": "close",
+   "label": "Thinking small-town?",
+   "title": "Want a small-town checklist?",
+   "body": "Message me “SMALLTOWN” and I will send it over."
+  }
+ ]
+}

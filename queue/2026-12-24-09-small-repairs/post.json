@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Nampa sellers",
+   "title": "Small repairs buyers notice.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Faucets",
+   "title": "Fix the drip.",
+   "body": "A dripping faucet makes buyers wonder what else was ignored."
+  },
+  {
+   "kind": "guide",
+   "label": "Doors",
+   "title": "Fix sticky doors.",
+   "body": "Doors that stick or don't latch feel like bigger problems."
+  },
+  {
+   "kind": "guide",
+   "label": "Bulbs",
+   "title": "Replace dead bulbs.",
+   "body": "A dark fixture can look like an electrical issue."
+  },
+  {
+   "kind": "guide",
+   "label": "Covers",
+   "title": "Replace cracked covers.",
+   "body": "Outlet and switch covers are cheap and easy to swap."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to list?",
+   "title": "Want a pre-listing punch list?",
+   "body": "Message me “PUNCH” and I will help you make one."
+  }
+ ]
+}

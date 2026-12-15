@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Declutter these three rooms first.",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Entry",
+   "title": "Clear the entry.",
+   "body": "It's the first thing buyers see. Shoes, coats and mail go out of sight."
+  },
+  {
+   "kind": "guide",
+   "label": "Kitchen",
+   "title": "Clear the counters.",
+   "body": "Leave one or two items out. Bare counters make the kitchen look bigger."
+  },
+  {
+   "kind": "guide",
+   "label": "Primary bedroom",
+   "title": "Calm the bedroom.",
+   "body": "Fewer pieces of furniture, a made bed and clear nightstands."
+  },
+  {
+   "kind": "guide",
+   "label": "The rest",
+   "title": "Then work room by room.",
+   "body": "Box up what you won't need before moving. You'll be packing it anyway."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to list?",
+   "title": "Want a room-by-room list?",
+   "body": "Message me “DECLUTTER” and I will send it over."
+  }
+ ]
+}

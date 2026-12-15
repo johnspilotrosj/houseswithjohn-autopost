@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "New Idaho homeowners",
+   "title": "Know where your shutoffs are.",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Water",
+   "title": "Find the water main.",
+   "body": "If a pipe bursts, you need to turn off the water fast."
+  },
+  {
+   "kind": "guide",
+   "label": "Gas",
+   "title": "Find the gas shutoff.",
+   "body": "Know where it is. If you ever smell gas, leave and call for help."
+  },
+  {
+   "kind": "guide",
+   "label": "Electric",
+   "title": "Find the panel.",
+   "body": "Know where it is and how to reset a tripped breaker."
+  },
+  {
+   "kind": "guide",
+   "label": "Label",
+   "title": "Label everything.",
+   "body": "Tag each shutoff and show everyone in the house."
+  },
+  {
+   "kind": "close",
+   "label": "Just moved in?",
+   "title": "Want a move-in checklist?",
+   "body": "Message me “SHUTOFF” and I will send it over."
+  }
+ ]
+}

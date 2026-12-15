@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Seal the drafts this weekend.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Windows",
+   "title": "Caulk the windows.",
+   "body": "Look for cracked or missing caulk around the frames."
+  },
+  {
+   "kind": "guide",
+   "label": "Doors",
+   "title": "Replace weatherstripping.",
+   "body": "If you see daylight around a door, it's time."
+  },
+  {
+   "kind": "guide",
+   "label": "Tubs",
+   "title": "Check tubs and showers.",
+   "body": "Fresh caulk keeps water out of walls and floors."
+  },
+  {
+   "kind": "guide",
+   "label": "Test",
+   "title": "Find drafts.",
+   "body": "On a windy day, hold your hand near doors and windows."
+  },
+  {
+   "kind": "close",
+   "label": "Cold drafts?",
+   "title": "Want my winter checklist?",
+   "body": "Message me “DRAFTS” and I will send it over."
+  }
+ ]
+}

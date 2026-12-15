@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Sizing up a fixer-upper?",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Cosmetic",
+   "title": "Paint and floors are easy.",
+   "body": "Dated finishes look rough in photos but are often the simplest part of a fixer."
+  },
+  {
+   "kind": "guide",
+   "label": "Structural",
+   "title": "Foundation and roof aren't.",
+   "body": "Cracks, sagging lines and roof wear call for an inspector and maybe a specialist."
+  },
+  {
+   "kind": "guide",
+   "label": "Bids",
+   "title": "Get bids before you close.",
+   "body": "Walk contractors through during your inspection period so the numbers are real."
+  },
+  {
+   "kind": "guide",
+   "label": "Patience",
+   "title": "Plan for time, not just money.",
+   "body": "Projects take longer than expected. Decide where you'll live while the work happens."
+  },
+  {
+   "kind": "close",
+   "label": "Thinking about a fixer?",
+   "title": "Want a second set of eyes?",
+   "body": "Message me “FIXER” and I will tour it with you."
+  }
+ ]
+}

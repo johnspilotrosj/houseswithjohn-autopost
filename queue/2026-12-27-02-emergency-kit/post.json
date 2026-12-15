@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Build a home emergency kit.",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Light",
+   "title": "Flashlights.",
+   "body": "Keep one on each level and extra batteries nearby."
+  },
+  {
+   "kind": "guide",
+   "label": "Water",
+   "title": "Water and food.",
+   "body": "Store water and easy food for a few days."
+  },
+  {
+   "kind": "guide",
+   "label": "First aid",
+   "title": "First aid kit.",
+   "body": "Check it once a year and restock."
+  },
+  {
+   "kind": "guide",
+   "label": "Contacts",
+   "title": "A contact list.",
+   "body": "Write down numbers in case your phone dies."
+  },
+  {
+   "kind": "close",
+   "label": "Be ready",
+   "title": "Want my kit checklist?",
+   "body": "Message me “KIT” and I will send it over."
+  }
+ ]
+}

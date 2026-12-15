@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Eagle sellers",
+   "title": "Put these away before showings.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Photos",
+   "title": "Family photos.",
+   "body": "Buyers want to picture themselves in the home."
+  },
+  {
+   "kind": "guide",
+   "label": "Valuables",
+   "title": "Valuables.",
+   "body": "Jewelry, keys and small electronics should be locked away."
+  },
+  {
+   "kind": "guide",
+   "label": "Medications",
+   "title": "Medications.",
+   "body": "Put them out of sight and out of reach."
+  },
+  {
+   "kind": "guide",
+   "label": "Paperwork",
+   "title": "Mail and paperwork.",
+   "body": "Bills and documents have personal details. Put them away."
+  },
+  {
+   "kind": "close",
+   "label": "Listing soon?",
+   "title": "Want a showing-prep list?",
+   "body": "Message me “PRIVATE” and I will send it over."
+  }
+ ]
+}

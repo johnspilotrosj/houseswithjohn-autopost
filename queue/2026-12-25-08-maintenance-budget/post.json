@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "New Idaho homeowners",
+   "title": "Set up a home maintenance budget.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Monthly",
+   "title": "Set aside money monthly.",
+   "body": "A little each month keeps repairs from becoming emergencies."
+  },
+  {
+   "kind": "guide",
+   "label": "Track",
+   "title": "Track what you spend.",
+   "body": "Keep receipts in your home file. They help you plan."
+  },
+  {
+   "kind": "guide",
+   "label": "Big items",
+   "title": "List the big ones.",
+   "body": "Roof, HVAC, water heater. Note their ages and plan ahead."
+  },
+  {
+   "kind": "guide",
+   "label": "Separate",
+   "title": "Keep it separate.",
+   "body": "A separate account makes it easier to leave alone."
+  },
+  {
+   "kind": "close",
+   "label": "New homeowner?",
+   "title": "Want my budget template?",
+   "body": "Message me “BUDGET” and I will send it over."
+  }
+ ]
+}

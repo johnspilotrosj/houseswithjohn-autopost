@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Which way does the house face?",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Windows",
+   "title": "Note the window direction.",
+   "body": "Bring a compass app to see which way the main rooms face."
+  },
+  {
+   "kind": "guide",
+   "label": "Summer",
+   "title": "Think about summer heat.",
+   "body": "West-facing rooms can get hot in the afternoon."
+  },
+  {
+   "kind": "guide",
+   "label": "Winter",
+   "title": "Think about winter sun.",
+   "body": "Sunny driveways and walks may melt sooner."
+  },
+  {
+   "kind": "guide",
+   "label": "Yard",
+   "title": "Check the yard.",
+   "body": "Where's the shade? Think about gardens and patios."
+  },
+  {
+   "kind": "close",
+   "label": "Touring this week?",
+   "title": "Want my touring checklist?",
+   "body": "Message me “SUNLIGHT” and I will send it over."
+  }
+ ]
+}

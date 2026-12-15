@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise Bench buyer guide",
+   "title": "Looking at homes on the Boise Bench?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Age",
+   "title": "Ask about the age.",
+   "body": "Many Bench homes are older. Ask what's been updated."
+  },
+  {
+   "kind": "guide",
+   "label": "Trees",
+   "title": "Check the trees.",
+   "body": "Mature trees bring shade. Check roots near lines and foundations."
+  },
+  {
+   "kind": "guide",
+   "label": "Updates",
+   "title": "Look at updates.",
+   "body": "Ask about electrical, plumbing and windows."
+  },
+  {
+   "kind": "guide",
+   "label": "Lots",
+   "title": "Compare lot sizes.",
+   "body": "Lots vary. Note the yard size and the layout."
+  },
+  {
+   "kind": "close",
+   "label": "Shopping the Bench?",
+   "title": "Want to tour the Bench?",
+   "body": "Message me “BENCH” and I will set up a tour."
+  }
+ ]
+}

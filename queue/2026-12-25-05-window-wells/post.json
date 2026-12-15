@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise homeowners",
+   "title": "Window wells and basement moisture.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Debris",
+   "title": "Clear the wells.",
+   "body": "Leaves and trash in window wells can trap water."
+  },
+  {
+   "kind": "guide",
+   "label": "Covers",
+   "title": "Consider covers.",
+   "body": "Clear covers keep out snow and debris and let in light."
+  },
+  {
+   "kind": "guide",
+   "label": "Grading",
+   "title": "Check the soil slope.",
+   "body": "Ground around the wells should slope away from the house."
+  },
+  {
+   "kind": "guide",
+   "label": "Inside",
+   "title": "Look for signs inside.",
+   "body": "Stains, musty smells or damp walls mean it's time to investigate."
+  },
+  {
+   "kind": "close",
+   "label": "Have a basement?",
+   "title": "Want my basement checklist?",
+   "body": "Message me “WELLS” and I will send it over."
+  }
+ ]
+}

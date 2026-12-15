@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "McCall buyer guide",
+   "title": "Buying a second home in McCall?",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Use",
+   "title": "Decide how you'll use it.",
+   "body": "Weekends, summers or rentals? It changes what you look for."
+  },
+  {
+   "kind": "guide",
+   "label": "Rentals",
+   "title": "Check rental rules.",
+   "body": "Rules for short-term rentals vary. Check with the city or HOA."
+  },
+  {
+   "kind": "guide",
+   "label": "Upkeep",
+   "title": "Plan for upkeep from afar.",
+   "body": "Who checks the house, shovels snow and handles repairs?"
+  },
+  {
+   "kind": "guide",
+   "label": "Access",
+   "title": "Check winter access.",
+   "body": "Make sure you can get there when you want to go."
+  },
+  {
+   "kind": "close",
+   "label": "Dreaming of McCall?",
+   "title": "Want a second-home checklist?",
+   "body": "Message me “MCCALL” and I will send it over."
+  }
+ ]
+}
