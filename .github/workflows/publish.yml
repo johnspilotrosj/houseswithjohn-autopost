@@ -43,11 +43,20 @@ jobs:
           python3 publish_next.py $flag 2>&1 | tee -a autopost.log
       - name: Record what was published
         if: always()
+        # Merge this run's record into the newest main instead of rebasing, so two runs that
+        # finish close together can never conflict (a lost published.json entry would repost).
         run: |
           git config user.name "houseswithjohn-autopost"
           git config user.email "autopost@users.noreply.github.com"
-          git add published.json autopost.log
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -q -m "Autopost: $(tail -n 1 autopost.log | cut -c1-70)"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          cp published.json "$RUNNER_TEMP/pub.json"
+          git diff --no-color HEAD -- autopost.log | grep '^+[^+]' | cut -c2- > "$RUNNER_TEMP/newlog.txt" || true
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth=1 origin main && git reset -q --hard origin/main
+            python3 -c "import json,sys; a=json.load(open('published.json')); a.update(json.load(open(sys.argv[1]))); open('published.json','w').write(json.dumps(a, indent=2)+'\\n')" "$RUNNER_TEMP/pub.json"
+            cat "$RUNNER_TEMP/newlog.txt" >> autopost.log
+            git add published.json autopost.log
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -q -m "Autopost: $(tail -n 1 autopost.log | cut -c1-70)" && git push -q && exit 0
+            sleep $((i * 4))
+          done
           exit 1
