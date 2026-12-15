@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Meridian buyer guide",
+   "title": "Touring a new subdivision? Ask this.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Future phases",
+   "title": "What will be built next door?",
+   "body": "Ask for the plat and phase map. The empty field behind the house may be the next phase."
+  },
+  {
+   "kind": "guide",
+   "label": "Construction",
+   "title": "How long will crews be here?",
+   "body": "Ask when building is expected to wrap up and which roads construction traffic will use."
+  },
+  {
+   "kind": "guide",
+   "label": "Schools",
+   "title": "Confirm the school boundaries.",
+   "body": "Check the district's boundary map for the address. New subdivisions can be assigned to different schools than nearby ones."
+  },
+  {
+   "kind": "guide",
+   "label": "Amenities",
+   "title": "Is the pool built yet?",
+   "body": "Ask which amenities are finished and which are only planned, and when the HOA takes them over."
+  },
+  {
+   "kind": "close",
+   "label": "New construction",
+   "title": "Touring new subdivisions?",
+   "body": "Message me “SUBDIVISION” and I will come along on the first visit."
+  }
+ ]
+}

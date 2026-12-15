@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Buying while you still own a home?",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Contingent offer",
+   "title": "Make it contingent on your sale.",
+   "body": "A contingent offer protects you, but some sellers prefer offers without one."
+  },
+  {
+   "kind": "guide",
+   "label": "Timing",
+   "title": "Line up both closings.",
+   "body": "Coordinating your sale and purchase on the same day can mean one move."
+  },
+  {
+   "kind": "guide",
+   "label": "Two payments",
+   "title": "Can you carry both?",
+   "body": "Ask your lender whether you qualify with both mortgages, even for a short time."
+  },
+  {
+   "kind": "guide",
+   "label": "Rent back",
+   "title": "Ask about a rent-back.",
+   "body": "Selling first and renting back from your buyer can give you time to find the next home."
+  },
+  {
+   "kind": "close",
+   "label": "Moving up",
+   "title": "Buying and selling at once?",
+   "body": "Message me “MOVEUP” and we will plan your timing."
+  }
+ ]
+}

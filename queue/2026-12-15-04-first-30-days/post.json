@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "New Idaho homeowners",
+   "title": "Your first 30 days in a new home.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Security",
+   "title": "Change the locks.",
+   "body": "You do not know how many keys are out there. Rekey the exterior doors and reset the garage and gate codes."
+  },
+  {
+   "kind": "guide",
+   "label": "Water",
+   "title": "Find the main water shut-off.",
+   "body": "Locate it now, label it and make sure everyone in the house knows where it is before a leak ever happens."
+  },
+  {
+   "kind": "guide",
+   "label": "Safety",
+   "title": "Test every smoke alarm.",
+   "body": "Press the test button on each alarm, replace weak batteries and check the carbon monoxide alarms near bedrooms."
+  },
+  {
+   "kind": "guide",
+   "label": "Paperwork",
+   "title": "Ask about the homeowner's exemption.",
+   "body": "Call your county assessor's office and ask whether you need to apply for it on your new primary home."
+  },
+  {
+   "kind": "close",
+   "label": "Just moved in",
+   "title": "Just got the keys?",
+   "body": "Message me “MOVEIN” and I will send you the full first-month checklist."
+  }
+ ]
+}

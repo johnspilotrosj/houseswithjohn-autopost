@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Radon: test your home once.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "What it is",
+   "title": "A gas you cannot see or smell.",
+   "body": "Radon comes from the ground and can collect indoors. The only way to know your level is to test."
+  },
+  {
+   "kind": "guide",
+   "label": "Test kits",
+   "title": "Testing is simple.",
+   "body": "Short-term kits are sold at hardware stores. Follow the directions and place it on the lowest lived-in level."
+  },
+  {
+   "kind": "guide",
+   "label": "Results",
+   "title": "Know what to do with a high number.",
+   "body": "If the result is high, retest or hire a certified radon professional to confirm and advise you."
+  },
+  {
+   "kind": "guide",
+   "label": "Mitigation",
+   "title": "Systems can lower it.",
+   "body": "A mitigation system vents radon outside. Ask for a follow-up test after it is installed."
+  },
+  {
+   "kind": "close",
+   "label": "Homeowner to-do list",
+   "title": "Never tested your home?",
+   "body": "Message me “RADON” and I will send you a simple how-to."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Fix it, credit it or cut the price?",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Fix it",
+   "title": "Repairs can keep a sale clean.",
+   "body": "Doing the work yourself lets you choose the contractor, but you need receipts and time before closing."
+  },
+  {
+   "kind": "guide",
+   "label": "Credit",
+   "title": "A credit lets the buyer choose.",
+   "body": "A credit at closing hands the work to the buyer. Check that their lender allows it."
+  },
+  {
+   "kind": "guide",
+   "label": "Price cut",
+   "title": "A lower price changes the loan.",
+   "body": "Reducing the price lowers the buyer's loan and your proceeds. Compare it with a credit of the same amount."
+  },
+  {
+   "kind": "guide",
+   "label": "Pick your battles",
+   "title": "Separate must-fix from nice-to-fix.",
+   "body": "Safety and lender-required items come first. Cosmetic requests are often room to negotiate."
+  },
+  {
+   "kind": "close",
+   "label": "Under contract",
+   "title": "Got a repair request?",
+   "body": "Message me “REPAIRS” and we will decide how to answer it."
+  }
+ ]
+}

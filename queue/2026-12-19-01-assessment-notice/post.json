@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Ada County homeowners",
+   "title": "Read your property assessment notice.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Square footage",
+   "title": "Check the size on record.",
+   "body": "Compare the square footage on the notice with what you know about your home."
+  },
+  {
+   "kind": "guide",
+   "label": "Rooms",
+   "title": "Check bedrooms and baths.",
+   "body": "Make sure the room counts are right. Errors can carry forward year after year."
+  },
+  {
+   "kind": "guide",
+   "label": "Exemptions",
+   "title": "Look for exemptions on record.",
+   "body": "If you applied for an exemption, check that it shows. If it does not, call the assessor's office."
+  },
+  {
+   "kind": "guide",
+   "label": "Questions",
+   "title": "Ask the assessor about errors.",
+   "body": "The notice explains how to ask questions or appeal. Read the deadlines on it carefully."
+  },
+  {
+   "kind": "close",
+   "label": "Homeowner questions",
+   "title": "Got your notice?",
+   "body": "Message me “ASSESS” and I will help you read it."
+  }
+ ]
+}

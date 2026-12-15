@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "Selling in winter? These help.",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Warm house",
+   "title": "Keep the house warm.",
+   "body": "Buyers stay longer in a cozy home. Set the heat before every showing."
+  },
+  {
+   "kind": "guide",
+   "label": "Walkways",
+   "title": "Clear the walks and steps.",
+   "body": "Shovel and salt the driveway, walkway and front steps so buyers arrive safely."
+  },
+  {
+   "kind": "guide",
+   "label": "Lights",
+   "title": "Turn every light on.",
+   "body": "Short winter days mean showings after dark. Bright rooms and porch lights help."
+  },
+  {
+   "kind": "guide",
+   "label": "Summer photos",
+   "title": "Share summer yard photos.",
+   "body": "If you have photos of the yard in bloom, add them so buyers can see the full year."
+  },
+  {
+   "kind": "close",
+   "label": "Winter sellers",
+   "title": "Listing this winter?",
+   "body": "Message me “WINTERLIST” and we will plan your winter listing."
+  }
+ ]
+}

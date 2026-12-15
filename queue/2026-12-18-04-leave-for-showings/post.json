@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "Should you be home for showings?",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Buyers relax",
+   "title": "Buyers talk more when you are out.",
+   "body": "Buyers want to open closets and picture their own furniture. That is hard with the owner in the kitchen."
+  },
+  {
+   "kind": "guide",
+   "label": "Where to go",
+   "title": "Have a place to go.",
+   "body": "A coffee shop, a park or a drive. Plan a short outing for showing windows."
+  },
+  {
+   "kind": "guide",
+   "label": "What to leave",
+   "title": "Leave a short note.",
+   "body": "A list of recent updates or favorite features gives buyers what you would have told them."
+  },
+  {
+   "kind": "guide",
+   "label": "Security",
+   "title": "Lock up valuables.",
+   "body": "Put away jewelry, medications, mail and anything with personal information before every showing."
+  },
+  {
+   "kind": "close",
+   "label": "Listing soon",
+   "title": "Want a showing plan?",
+   "body": "Message me “AWAY” and I will help you set one up."
+  }
+ ]
+}

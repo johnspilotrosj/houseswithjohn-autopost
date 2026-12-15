@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Snow on the roof? Watch for ice dams.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Roof edges",
+   "title": "Look for icicles and ice ridges.",
+   "body": "Thick ice along the roof edge can trap melting snow and push water under the shingles."
+  },
+  {
+   "kind": "guide",
+   "label": "Attic",
+   "title": "Check attic insulation.",
+   "body": "Warm air escaping into the attic melts snow from below. Good insulation and ventilation help."
+  },
+  {
+   "kind": "guide",
+   "label": "Removal",
+   "title": "Clear snow safely.",
+   "body": "A roof rake from the ground is safer than climbing a ladder. Hire help for steep roofs."
+  },
+  {
+   "kind": "guide",
+   "label": "Gutters",
+   "title": "Keep gutters clear before winter.",
+   "body": "Clean gutters let meltwater drain off the roof instead of backing up into ice."
+  },
+  {
+   "kind": "close",
+   "label": "Winter homeowners",
+   "title": "Seeing icicles on your roof?",
+   "body": "Message me “ICE” and I will send you a winter roof checklist."
+  }
+ ]
+}

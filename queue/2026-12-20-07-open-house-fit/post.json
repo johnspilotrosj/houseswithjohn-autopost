@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Eagle sellers",
+   "title": "Is an open house right for your home?",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Security",
+   "title": "Put away valuables.",
+   "body": "Lock up jewelry, medications, keys and personal papers before the doors open."
+  },
+  {
+   "kind": "guide",
+   "label": "Neighbors",
+   "title": "Think about the neighbors.",
+   "body": "Open houses bring visitors and parked cars. A heads-up to neighbors helps."
+  },
+  {
+   "kind": "guide",
+   "label": "Traffic",
+   "title": "Plan for parking.",
+   "body": "On a busy street, think about where visitors will park and how they will find you."
+  },
+  {
+   "kind": "guide",
+   "label": "Your goal",
+   "title": "Decide what it is for.",
+   "body": "An open house can bring buyers who would not book a showing. Talk through whether that fits your home."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to list",
+   "title": "Open house or not?",
+   "body": "Message me “OPEN” and we will decide together."
+  }
+ ]
+}

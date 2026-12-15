@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "Sprinkler start-up questions for spring.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Who turns it on",
+   "title": "Find out who controls the water.",
+   "body": "Ask your HOA or irrigation provider when water returns in spring and whether you need to do anything first."
+  },
+  {
+   "kind": "guide",
+   "label": "Backflow",
+   "title": "Ask about a backflow test.",
+   "body": "Some systems require a backflow device check. Ask your water provider whether yours does and who can do it."
+  },
+  {
+   "kind": "guide",
+   "label": "Leaks",
+   "title": "Run each zone and watch.",
+   "body": "Turn on one zone at a time. Look for geysers, soggy spots and heads that spray the driveway instead of the lawn."
+  },
+  {
+   "kind": "guide",
+   "label": "Timer",
+   "title": "Reset the controller.",
+   "body": "Replace the backup battery, check the clock and set a schedule that fits the season, not last summer's."
+  },
+  {
+   "kind": "close",
+   "label": "Spring yard prep",
+   "title": "First spring in this house?",
+   "body": "Message me “SPRINKLER” and I will send you a start-up checklist."
+  }
+ ]
+}

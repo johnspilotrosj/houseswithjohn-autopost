@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Eagle sellers",
+   "title": "Moving out before you sell?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Vacant or lived-in",
+   "title": "Empty rooms can feel smaller.",
+   "body": "Without furniture, buyers struggle to judge room size. Light staging can help a vacant home show better."
+  },
+  {
+   "kind": "guide",
+   "label": "Showings",
+   "title": "Vacant means easier showings.",
+   "body": "No kids or pets to move out of the way. Buyers can visit on short notice."
+  },
+  {
+   "kind": "guide",
+   "label": "Insurance",
+   "title": "Call your insurance agent.",
+   "body": "Some policies treat a vacant home differently. Ask what your coverage requires while the home is empty."
+  },
+  {
+   "kind": "guide",
+   "label": "Utilities",
+   "title": "Keep the utilities on.",
+   "body": "Buyers, inspectors and appraisers need lights, heat and water. Keep everything running through closing."
+  },
+  {
+   "kind": "close",
+   "label": "Planning your move",
+   "title": "Moving before you list?",
+   "body": "Message me “VACANT” and we will plan how to show it."
+  }
+ ]
+}

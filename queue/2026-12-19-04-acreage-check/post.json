@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Kuna and Star buyers",
+   "title": "Buying acreage? Check these first.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Fencing",
+   "title": "Walk the fence line.",
+   "body": "Check the condition of the fencing and gates. Replacing fence on acreage can be a big project."
+  },
+  {
+   "kind": "guide",
+   "label": "Water rights",
+   "title": "Ask about irrigation water.",
+   "body": "Ask how the land gets water, who supplies it and whether water rights go with the property."
+  },
+  {
+   "kind": "guide",
+   "label": "Animals",
+   "title": "Check the animal rules.",
+   "body": "Zoning and any CC&Rs decide what animals you can keep. Confirm before you plan for horses or chickens."
+  },
+  {
+   "kind": "guide",
+   "label": "Outbuildings",
+   "title": "Were the outbuildings permitted?",
+   "body": "Shops, barns and sheds may need permits. Ask for records and look at their condition."
+  },
+  {
+   "kind": "close",
+   "label": "Land search",
+   "title": "Looking at land?",
+   "body": "Message me “ACREAGE” and I will go through these on the property."
+  }
+ ]
+}

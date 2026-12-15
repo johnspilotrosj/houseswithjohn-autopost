@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise buyer guide",
+   "title": "Competing with other buyers?",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Clean terms",
+   "title": "Keep the offer simple.",
+   "body": "Fewer special requests can make an offer easier to accept. Ask your agent which terms matter most to this seller."
+  },
+  {
+   "kind": "guide",
+   "label": "Flexibility",
+   "title": "Offer the date the seller needs.",
+   "body": "A closing or move-out date that fits the seller's plans can count as much as price."
+  },
+  {
+   "kind": "guide",
+   "label": "Escalation",
+   "title": "Know how escalation works.",
+   "body": "An escalation clause raises your offer up to a cap. Talk through how it reads before you use one."
+  },
+  {
+   "kind": "guide",
+   "label": "Your limit",
+   "title": "Decide your top number first.",
+   "body": "Set your walk-away price before you write. It keeps the decision yours, not the moment's."
+  },
+  {
+   "kind": "close",
+   "label": "Offer strategy",
+   "title": "Expecting competition?",
+   "body": "Message me “OFFER” and we will build your offer plan together."
+  }
+ ]
+}

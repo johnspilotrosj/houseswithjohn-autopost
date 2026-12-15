@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Star buyers",
+   "title": "Bigger lot or bigger house?",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Yard work",
+   "title": "More yard, more weekends.",
+   "body": "A big lot means more mowing, watering and weeding. Decide how much of that you want."
+  },
+  {
+   "kind": "guide",
+   "label": "Privacy",
+   "title": "Space between neighbors.",
+   "body": "Larger lots often put more room between houses. Walk the property line and look at sightlines."
+  },
+  {
+   "kind": "guide",
+   "label": "Additions",
+   "title": "Room to grow later.",
+   "body": "A big lot can leave space for a shop, pool or addition. Check zoning and HOA rules first."
+  },
+  {
+   "kind": "guide",
+   "label": "Living space",
+   "title": "Count how you use the house.",
+   "body": "If you spend most of your time inside, square footage may matter more than acreage."
+  },
+  {
+   "kind": "close",
+   "label": "House hunting",
+   "title": "Weighing yard against house?",
+   "body": "Message me “LOT” and we will sort out what matters most."
+  }
+ ]
+}

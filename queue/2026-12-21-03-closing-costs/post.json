@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "First-time buyers",
+   "title": "What is in your closing costs?",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Lender fees",
+   "title": "Loan fees.",
+   "body": "Origination, underwriting and appraisal fees come from your lender. Your loan estimate lists them."
+  },
+  {
+   "kind": "guide",
+   "label": "Title",
+   "title": "Title and escrow fees.",
+   "body": "The title company charges for its work and title insurance. Ask for an estimate early."
+  },
+  {
+   "kind": "guide",
+   "label": "Prepaids",
+   "title": "Prepaid items.",
+   "body": "Homeowner's insurance, property taxes and interest may be paid up front at closing."
+  },
+  {
+   "kind": "guide",
+   "label": "Cash to close",
+   "title": "Know your cash to close.",
+   "body": "Your closing disclosure shows the final amount. Review it before closing day."
+  },
+  {
+   "kind": "close",
+   "label": "Buying your first home",
+   "title": "Want closing costs explained?",
+   "body": "Message me “COSTS” and I will walk you through your estimate."
+  }
+ ]
+}

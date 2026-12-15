@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Corner lot: worth it?",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Light",
+   "title": "More windows, more light.",
+   "body": "Corner homes often have windows on more sides. Visit at different times to see how the light moves."
+  },
+  {
+   "kind": "guide",
+   "label": "Traffic",
+   "title": "Watch the cars turn.",
+   "body": "Headlights at night and cars cutting the corner are part of corner life. Stand outside at rush hour."
+  },
+  {
+   "kind": "guide",
+   "label": "Snow",
+   "title": "More sidewalk to shovel.",
+   "body": "A corner lot can mean twice the sidewalk. Ask who is responsible for clearing it in winter."
+  },
+  {
+   "kind": "guide",
+   "label": "Privacy",
+   "title": "Check the fence lines.",
+   "body": "Corner yards are more visible. Look at the fencing and any rules about height near the street."
+  },
+  {
+   "kind": "close",
+   "label": "House hunting",
+   "title": "Found a corner lot you like?",
+   "body": "Message me “CORNER” and I will help you weigh it."
+  }
+ ]
+}

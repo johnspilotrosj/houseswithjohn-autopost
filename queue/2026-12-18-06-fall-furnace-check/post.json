@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise homeowners",
+   "title": "Check the furnace before the first cold night.",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Filter",
+   "title": "Change the filter.",
+   "body": "A clean filter helps the furnace run efficiently. Write the date on the new one so you know when it went in."
+  },
+  {
+   "kind": "guide",
+   "label": "Thermostat",
+   "title": "Replace thermostat batteries.",
+   "body": "A dead thermostat battery on a cold night is an easy problem to avoid."
+  },
+  {
+   "kind": "guide",
+   "label": "Vents",
+   "title": "Clear every vent.",
+   "body": "Move furniture and rugs off floor registers so warm air can reach every room."
+  },
+  {
+   "kind": "guide",
+   "label": "Safety",
+   "title": "Test the carbon monoxide alarms.",
+   "body": "Press the test button on each one and replace any alarm past its expiration date."
+  },
+  {
+   "kind": "close",
+   "label": "Winter prep",
+   "title": "Want the full fall list?",
+   "body": "Message me “FURNACE” and I will send you my checklist."
+  }
+ ]
+}

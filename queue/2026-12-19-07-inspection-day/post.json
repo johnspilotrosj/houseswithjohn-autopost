@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Inspection day: what to bring and ask.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Bring",
+   "title": "Bring a notebook.",
+   "body": "Write down what the inspector says as you go. Photos on your phone help too."
+  },
+  {
+   "kind": "guide",
+   "label": "Ask",
+   "title": "Ask what matters most.",
+   "body": "Ask which items are safety issues, which are repairs and which are normal wear."
+  },
+  {
+   "kind": "guide",
+   "label": "Wrap-up",
+   "title": "Stay for the summary.",
+   "body": "The walk-through at the end is the best time for questions. Plan to be there for it."
+  },
+  {
+   "kind": "guide",
+   "label": "Report",
+   "title": "Read the full report.",
+   "body": "The written report has details you may not hear on the day. Read every page before your deadline."
+  },
+  {
+   "kind": "close",
+   "label": "Under contract",
+   "title": "Inspection coming up?",
+   "body": "Message me “INSPECTION” and I will send you a question list."
+  }
+ ]
+}

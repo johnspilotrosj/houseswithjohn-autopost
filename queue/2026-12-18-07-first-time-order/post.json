@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "First-time buyers",
+   "title": "Buying your first home: the order of steps.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Step one",
+   "title": "Set your budget.",
+   "body": "Decide the monthly payment you are comfortable with before you look at a single listing."
+  },
+  {
+   "kind": "guide",
+   "label": "Step two",
+   "title": "Talk to a lender.",
+   "body": "Get pre-approved so you know what you can borrow and sellers know you can close."
+  },
+  {
+   "kind": "guide",
+   "label": "Step three",
+   "title": "Tour and offer.",
+   "body": "Tour homes with your agent, then write an offer with dates and terms that protect you."
+  },
+  {
+   "kind": "guide",
+   "label": "Step four",
+   "title": "Inspect and close.",
+   "body": "Use the inspection period, review the closing documents and do a final walkthrough before you sign."
+  },
+  {
+   "kind": "close",
+   "label": "Starting out",
+   "title": "Ready to start?",
+   "body": "Message me “FIRSTHOME” and I will send you a first-home roadmap."
+  }
+ ]
+}

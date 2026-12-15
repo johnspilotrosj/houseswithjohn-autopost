@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "Thinking about an ADU or casita?",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Zoning",
+   "title": "Check what zoning allows.",
+   "body": "Your city or county decides whether an ADU is allowed on your lot. Check before you plan."
+  },
+  {
+   "kind": "guide",
+   "label": "Permits",
+   "title": "Plan for permits.",
+   "body": "A separate living unit usually needs permits and inspections. Talk to the building department early."
+  },
+  {
+   "kind": "guide",
+   "label": "Utilities",
+   "title": "Think about utilities.",
+   "body": "Water, sewer, power and heat all need a plan. Ask a contractor about the cost of each."
+  },
+  {
+   "kind": "guide",
+   "label": "HOA",
+   "title": "Read your HOA rules.",
+   "body": "Even if the city allows it, the HOA may not. Check the CC&Rs first."
+  },
+  {
+   "kind": "close",
+   "label": "Homeowners",
+   "title": "Want to explore an ADU?",
+   "body": "Message me “CASITA” and I will share the questions to start with."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Where will you live after closing?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Rent-back",
+   "title": "Ask the buyer for a rent-back.",
+   "body": "A short rent-back lets you stay after closing while you finish your move."
+  },
+  {
+   "kind": "guide",
+   "label": "Short-term rental",
+   "title": "Plan a short-term stay.",
+   "body": "A furnished rental can bridge the gap between selling and moving in."
+  },
+  {
+   "kind": "guide",
+   "label": "Storage",
+   "title": "Book storage early.",
+   "body": "If you move twice, a storage unit can hold what you do not need right away."
+  },
+  {
+   "kind": "guide",
+   "label": "Dates",
+   "title": "Match the closing dates.",
+   "body": "When you can, close on your sale and purchase close together so you move once."
+  },
+  {
+   "kind": "close",
+   "label": "Selling soon",
+   "title": "Need a timing plan?",
+   "body": "Message me “TIMING” and we will sort out your next move."
+  }
+ ]
+}

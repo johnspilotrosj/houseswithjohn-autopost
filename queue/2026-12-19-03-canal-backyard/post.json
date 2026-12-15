@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Does the yard back onto a canal?",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Easements",
+   "title": "Ask about access rights.",
+   "body": "Irrigation districts may need access along the canal. Check the title report for easements."
+  },
+  {
+   "kind": "guide",
+   "label": "Fencing",
+   "title": "What can you build near it?",
+   "body": "Rules may limit fences or structures near the bank. Ask before you plan a shed or pool."
+  },
+  {
+   "kind": "guide",
+   "label": "Safety",
+   "title": "Think about kids and pets.",
+   "body": "Moving water can be a hazard. Look at how the yard is fenced from the canal."
+  },
+  {
+   "kind": "guide",
+   "label": "Summer",
+   "title": "Visit in summer if you can.",
+   "body": "Canals run full in the warm months. Ask neighbors about mosquitoes and noise."
+  },
+  {
+   "kind": "close",
+   "label": "House hunting",
+   "title": "Found a home by the water?",
+   "body": "Message me “CANAL” and I will help you ask the right questions."
+  }
+ ]
+}

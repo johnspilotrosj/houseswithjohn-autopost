@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "What does your first listing photo say?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Lead photo",
+   "title": "Start with your strongest room.",
+   "body": "Buyers decide whether to keep scrolling in a second or two. Open with the room or view that sells the home best."
+  },
+  {
+   "kind": "guide",
+   "label": "Counters",
+   "title": "Clear every counter.",
+   "body": "Toasters, mail, soap bottles and chargers all show up in photos. Put them away for the shoot, then bring them back."
+  },
+  {
+   "kind": "guide",
+   "label": "Light",
+   "title": "Open every blind.",
+   "body": "Natural light makes rooms look bigger. Open the blinds, turn on every lamp and replace any dead bulbs before the photographer arrives."
+  },
+  {
+   "kind": "guide",
+   "label": "Timing",
+   "title": "Shoot at the right time of day.",
+   "body": "Ask your photographer when the front of the house gets the best light, and schedule the exterior shots for then."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to list",
+   "title": "Want a photo-day plan?",
+   "body": "Message me “PHOTOS” and I will walk your home with you room by room."
+  }
+ ]
+}

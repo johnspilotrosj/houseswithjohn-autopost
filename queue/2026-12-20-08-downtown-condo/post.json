@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Downtown Boise buyers",
+   "title": "Buying a downtown Boise condo?",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Parking",
+   "title": "Where do you park?",
+   "body": "Ask whether parking is deeded, assigned or extra, and where guests can park."
+  },
+  {
+   "kind": "guide",
+   "label": "Noise",
+   "title": "Visit on a Friday night.",
+   "body": "Downtown energy is part of the fun. Hear what the unit sounds like on a busy night."
+  },
+  {
+   "kind": "guide",
+   "label": "Rentals",
+   "title": "Read the rental rules.",
+   "body": "Some buildings limit rentals. Read the rules if you might rent the unit later."
+  },
+  {
+   "kind": "guide",
+   "label": "Reserves",
+   "title": "Ask about building reserves.",
+   "body": "Ask how much the HOA has saved for repairs like roofs and elevators."
+  },
+  {
+   "kind": "close",
+   "label": "Condo search",
+   "title": "Looking downtown?",
+   "body": "Message me “CONDO” and I will help you compare buildings."
+  }
+ ]
+}

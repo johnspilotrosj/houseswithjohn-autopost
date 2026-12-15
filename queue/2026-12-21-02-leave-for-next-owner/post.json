@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho sellers",
+   "title": "What to leave for the next owner.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Manuals",
+   "title": "Leave appliance manuals.",
+   "body": "Put manuals and warranties in a kitchen drawer or a labeled folder."
+  },
+  {
+   "kind": "guide",
+   "label": "Codes",
+   "title": "Write down the codes.",
+   "body": "Garage keypads, gates, alarms and wifi equipment. Leave a list for the buyer."
+  },
+  {
+   "kind": "guide",
+   "label": "Paint",
+   "title": "Label the paint.",
+   "body": "Leave leftover paint with the room names on the cans for easy touch-ups."
+  },
+  {
+   "kind": "guide",
+   "label": "Contacts",
+   "title": "Share your service contacts.",
+   "body": "The plumber, HVAC tech and lawn service you trust help the new owner start well."
+  },
+  {
+   "kind": "close",
+   "label": "Closing soon",
+   "title": "Want a hand-off checklist?",
+   "body": "Message me “HANDOFF” and I will send you one."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Check the school boundaries yourself.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "District map",
+   "title": "Use the district's own map.",
+   "body": "Look up the address on the school district's boundary tool, not a listing site."
+  },
+  {
+   "kind": "guide",
+   "label": "Changes",
+   "title": "Ask about boundary changes.",
+   "body": "Growing districts sometimes redraw boundaries. Ask whether any changes are being considered."
+  },
+  {
+   "kind": "guide",
+   "label": "Transport",
+   "title": "Check the bus routes.",
+   "body": "Ask how students get to school from that address and where the stop is."
+  },
+  {
+   "kind": "guide",
+   "label": "Call",
+   "title": "Call the school.",
+   "body": "A short call can confirm the boundary and answer enrollment questions."
+  },
+  {
+   "kind": "close",
+   "label": "Family home search",
+   "title": "School a priority?",
+   "body": "Message me “SCHOOL” and I will help you check the address."
+  }
+ ]
+}

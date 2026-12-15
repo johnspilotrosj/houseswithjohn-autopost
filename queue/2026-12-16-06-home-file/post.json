@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Start a home file on day one.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Closing",
+   "title": "Keep your closing papers.",
+   "body": "Your settlement statement, deed and title policy belong in one folder. You will want them when you refinance or sell."
+  },
+  {
+   "kind": "guide",
+   "label": "Warranties",
+   "title": "Save every warranty and manual.",
+   "body": "Appliances, roof, windows, water heater. Write the purchase date on each one."
+  },
+  {
+   "kind": "guide",
+   "label": "Receipts",
+   "title": "Keep receipts for improvements.",
+   "body": "A new deck or remodel may matter later. Ask a tax professional what to keep and for how long."
+  },
+  {
+   "kind": "guide",
+   "label": "Permits",
+   "title": "File copies of permits.",
+   "body": "Buyers and appraisers may ask about permitted work. A copy in the file saves a scramble later."
+  },
+  {
+   "kind": "close",
+   "label": "New homeowners",
+   "title": "Want a home file template?",
+   "body": "Message me “FILE” and I will send you one."
+  }
+ ]
+}

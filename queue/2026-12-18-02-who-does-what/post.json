@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Agent, lender, title: who does what?",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Your agent",
+   "title": "Finds and negotiates.",
+   "body": "Your agent helps you find homes, write the offer, negotiate and keep deadlines on track."
+  },
+  {
+   "kind": "guide",
+   "label": "Your lender",
+   "title": "Approves and funds the loan.",
+   "body": "The lender checks your finances, orders the appraisal and sends the loan funds at closing."
+  },
+  {
+   "kind": "guide",
+   "label": "Title company",
+   "title": "Clears and closes.",
+   "body": "The title company checks ownership, handles closing documents and records the sale."
+  },
+  {
+   "kind": "guide",
+   "label": "Your inspector",
+   "title": "Looks at the house.",
+   "body": "The inspector checks the home's condition and gives you a report to make decisions with."
+  },
+  {
+   "kind": "close",
+   "label": "First-time buyers",
+   "title": "Not sure who to call?",
+   "body": "Message me “TEAM” and I will introduce you to the whole process."
+  }
+ ]
+}

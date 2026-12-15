@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Showing-day checklist in ten minutes.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Lights",
+   "title": "Turn on every light.",
+   "body": "Lamps, overheads, under-cabinet lights and the porch light. Bright rooms feel bigger and more welcoming."
+  },
+  {
+   "kind": "guide",
+   "label": "Pets",
+   "title": "Take the pets with you.",
+   "body": "Buyers relax when there is no dog at the door. Put away bowls, beds and litter boxes too."
+  },
+  {
+   "kind": "guide",
+   "label": "Counters",
+   "title": "Clear the counters.",
+   "body": "Dishes in the dishwasher, mail in a drawer, toiletries in a basket under the sink. Ten minutes makes a big difference."
+  },
+  {
+   "kind": "guide",
+   "label": "Temperature",
+   "title": "Set the thermostat.",
+   "body": "A comfortable house keeps buyers lingering. Warm in winter, cool in summer, before they walk in."
+  },
+  {
+   "kind": "close",
+   "label": "Selling soon",
+   "title": "Want this as a printable?",
+   "body": "Message me “SHOWING” and I will send you the ten-minute checklist."
+  }
+ ]
+}

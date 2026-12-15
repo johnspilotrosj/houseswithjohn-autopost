@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Nampa sellers",
+   "title": "Paint before you list?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Scuffs",
+   "title": "Touch up high-traffic walls.",
+   "body": "Hallways, stair walls and kids' rooms show wear first. Touch-ups can make a big difference."
+  },
+  {
+   "kind": "guide",
+   "label": "Bold colors",
+   "title": "Tone down the boldest room.",
+   "body": "A deep accent wall you love may distract buyers. A neutral coat helps them picture their own style."
+  },
+  {
+   "kind": "guide",
+   "label": "Trim and doors",
+   "title": "Clean or paint the trim.",
+   "body": "Fresh trim and doors make a room look crisp, often for less than repainting the walls."
+  },
+  {
+   "kind": "guide",
+   "label": "Skip it",
+   "title": "When to leave the paint alone.",
+   "body": "If walls are clean and neutral, spend the time and money on cleaning and decluttering instead."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to sell",
+   "title": "Not sure what to paint?",
+   "body": "Message me “PAINT” and I will walk your home with you."
+  }
+ ]
+}

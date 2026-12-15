@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho buyer guide",
+   "title": "Contingencies in plain English.",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Inspection",
+   "title": "The inspection contingency.",
+   "body": "Gives you time to inspect the home and ask for repairs or back out, within the contract's deadline."
+  },
+  {
+   "kind": "guide",
+   "label": "Financing",
+   "title": "The financing contingency.",
+   "body": "Protects you if your loan does not come through, as long as you follow the contract's terms."
+  },
+  {
+   "kind": "guide",
+   "label": "Appraisal",
+   "title": "The appraisal contingency.",
+   "body": "Gives you options if the home appraises for less than your price."
+  },
+  {
+   "kind": "guide",
+   "label": "Your sale",
+   "title": "The home-sale contingency.",
+   "body": "Makes your purchase depend on selling your current home. It can make an offer less attractive."
+  },
+  {
+   "kind": "close",
+   "label": "Writing an offer",
+   "title": "Want these explained for your offer?",
+   "body": "Message me “CONTINGENCY” and I will walk you through them."
+  }
+ ]
+}

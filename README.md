@@ -1,0 +1,40 @@
+# @houseswithjohn autopost
+
+Instagram carousels that are made a week at a time and go out on their own, one an hour from 9 am to 5 pm Boise time.
+
+## What runs by itself
+
+- **Publishing (every hour, 9 am-5 pm), in the cloud.** Since 2026-12-14 this folder is also the private GitHub repo `johnspilotrosj/houseswithjohn-autopost`. Its GitHub Actions workflow (`.github/workflows/publish.yml`) runs `publish_next.py` a few minutes after each hour, so posts go out with the Mac closed or off. The script hosts the next carousel's slides at public image links (litterbox.catbox.moe, with freeimage.host as a backup), posts them through Instagram's official API, and the workflow commits `published.json` and `autopost.log` back to the repo. GitHub sometimes starts a scheduled run late; the script allows one post per clock hour, so a late run doesn't cost the next hour its post.
+- **New posts (a week at a time), on this Mac.** The Claude scheduled task "@houseswithjohn: make a week of Instagram posts" checks the queue every evening at 6 pm. It pulls the repo first, and when two days or less are left, it makes a full week (63 carousels, 9 a day) from `backlog.md` using the skill in `skill/`, then pushes them to GitHub. It needs the Mac awake and the Claude app open at some point that evening; if an evening is missed, the two days left in the queue cover it.
+
+Results appear in `autopost.log` (the publisher; run `git pull` to see the latest) and `autopilot-log.md` (the post-maker). Each run's full output is also on the repo's Actions tab.
+
+The old Mac publisher (launchd job `com.houseswithjohn.autopost`) is turned off so posts can't go out twice. Its file is kept in `launchd/` in case you ever want to go back.
+
+## The Instagram token (done)
+
+The Meta app is "Houses With John Autopost" (app ID 1848487949753251, business portfolio "Houses With John"). It uses Instagram API with "Unified login": a login configuration in step 1 and @houseswithjohn added as an Instagram Tester in step 2. That gives a system-user token (it starts with `EAA`) that **does not expire**. It is in your Mac's Keychain (item `houseswithjohn-instagram`, account `token`) and in the repo's Actions secret `IG_ACCESS_TOKEN`, never in a file. Posts go to Instagram account ID 17841423536374895 (@houseswithjohn) through graph.facebook.com.
+
+- **Post right away** instead of waiting for the next hour:
+
+  ```
+  gh workflow run publish.yml -R johnspilotrosj/houseswithjohn-autopost -f mode=force
+  ```
+
+- **Test without posting** (checks the token and the image hosting):
+
+  ```
+  gh workflow run publish.yml -R johnspilotrosj/houseswithjohn-autopost -f mode=check
+  ```
+
+- **Replace the token** (only if Meta revokes it, or you remove the app): on the app's Instagram API, "API setup with Unified login" page, click Generate token next to houseswithjohn and copy it. Then run `/usr/bin/python3 ~/houseswithjohn-autopost/save_token.py` and paste it into the box. It checks the token before saving it. Then copy it to GitHub: `security find-generic-password -s houseswithjohn-instagram -a token -w | gh secret set IG_ACCESS_TOKEN -R johnspilotrosj/houseswithjohn-autopost`
+- **Check the token:** `/usr/bin/python3 ~/houseswithjohn-autopost/check_token.py`
+
+## Controls (all optional)
+
+- **Skip a post:** put an empty file named `HOLD` in its folder.
+- **Cancel a post:** delete its folder from `queue/`.
+- **See what went out:** check `published.json`, which has a link to each post.
+- **Stop everything:** run `gh workflow disable publish.yml -R johnspilotrosj/houseswithjohn-autopost` and pause the scheduled task in the Claude app. (`gh workflow enable` starts it again.)
+
+The repo grows by about 50 MB a week of slides. Past a few GB, GitHub asks you to trim it; deleting old published folders and squashing history is the fix.

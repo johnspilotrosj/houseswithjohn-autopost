@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "Winterize your hose bibs tonight.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Hoses",
+   "title": "Disconnect every garden hose.",
+   "body": "A hose left on traps water in the spigot, where it can freeze and split the pipe inside the wall."
+  },
+  {
+   "kind": "guide",
+   "label": "Covers",
+   "title": "Add insulated faucet covers.",
+   "body": "Foam covers are inexpensive and help protect outdoor spigots on the coldest nights."
+  },
+  {
+   "kind": "guide",
+   "label": "Shut-off",
+   "title": "Know your interior shut-off.",
+   "body": "Some homes have a valve inside to shut off water to outside spigots. Find it and close it for winter."
+  },
+  {
+   "kind": "guide",
+   "label": "Check",
+   "title": "Look for drips in spring.",
+   "body": "When you turn the water back on, check inside walls and crawlspaces for leaks before summer."
+  },
+  {
+   "kind": "close",
+   "label": "Winter prep",
+   "title": "Want the full winter list?",
+   "body": "Message me “WINTER” and I will send you my home checklist."
+  }
+ ]
+}

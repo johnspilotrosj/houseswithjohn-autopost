@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho buyer guide",
+   "title": "What if the appraisal comes in low?",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "The gap",
+   "title": "The loan follows the appraisal.",
+   "body": "Your lender lends based on the appraised value. If it is lower than your price, someone has to cover the difference."
+  },
+  {
+   "kind": "guide",
+   "label": "Option one",
+   "title": "Ask the seller to lower the price.",
+   "body": "A low appraisal gives you a reason to renegotiate. Some sellers would rather adjust than start over."
+  },
+  {
+   "kind": "guide",
+   "label": "Option two",
+   "title": "Cover some of the gap yourself.",
+   "body": "If you love the home and have the cash, you can pay part or all of the difference at closing."
+  },
+  {
+   "kind": "guide",
+   "label": "Option three",
+   "title": "Know your contract's exit.",
+   "body": "An appraisal contingency may let you walk away with your earnest money. Read the deadlines before you sign."
+  },
+  {
+   "kind": "close",
+   "label": "Writing an offer",
+   "title": "Want a plan before you offer?",
+   "body": "Message me “APPRAISAL” and we will talk through your options."
+  }
+ ]
+}

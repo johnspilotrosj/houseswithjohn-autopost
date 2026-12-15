@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise homeowners",
+   "title": "Get ready for summer smoke days.",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Filters",
+   "title": "Stock up on furnace filters.",
+   "body": "Have spare high-quality filters on hand and change them more often during smoky weeks."
+  },
+  {
+   "kind": "guide",
+   "label": "Gaps",
+   "title": "Seal drafty spots.",
+   "body": "Weatherstrip doors and windows to keep more smoke outside."
+  },
+  {
+   "kind": "guide",
+   "label": "Clean-air room",
+   "title": "Set up one clean-air room.",
+   "body": "Pick a bedroom and run a portable air purifier sized for that room."
+  },
+  {
+   "kind": "guide",
+   "label": "Plan",
+   "title": "Know your local alerts.",
+   "body": "Sign up for air quality alerts so you know when to close up the house."
+  },
+  {
+   "kind": "close",
+   "label": "Homeowners",
+   "title": "Want a smoke-day checklist?",
+   "body": "Message me “SMOKE” and I will send you one."
+  }
+ ]
+}

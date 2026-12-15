@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "Refinance or not? Ask these first.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Break-even",
+   "title": "When do the savings pay off?",
+   "body": "Divide the closing costs by the monthly savings. That is how many months until refinancing pays for itself."
+  },
+  {
+   "kind": "guide",
+   "label": "Costs",
+   "title": "Get a full cost estimate.",
+   "body": "Ask the lender for every fee in writing, so you know the true cost before you decide."
+  },
+  {
+   "kind": "guide",
+   "label": "Your plans",
+   "title": "How long will you stay?",
+   "body": "If you might move before the break-even point, a refinance may not be worth it."
+  },
+  {
+   "kind": "guide",
+   "label": "Your goal",
+   "title": "Know why you are doing it.",
+   "body": "A lower payment, a shorter term and cash out are different goals. Be clear on yours first."
+  },
+  {
+   "kind": "close",
+   "label": "Homeowner questions",
+   "title": "Thinking about refinancing?",
+   "body": "Message me “REFI” and I will connect you with the right questions."
+  }
+ ]
+}

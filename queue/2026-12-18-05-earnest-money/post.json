@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "First-time buyers",
+   "title": "Earnest money in plain English.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "What it is",
+   "title": "A deposit that shows you are serious.",
+   "body": "Earnest money goes with your offer to show the seller you intend to close. It usually goes toward your costs."
+  },
+  {
+   "kind": "guide",
+   "label": "Where it goes",
+   "title": "It is held by a third party.",
+   "body": "The contract names who holds the deposit until closing. The seller does not keep it in their pocket."
+  },
+  {
+   "kind": "guide",
+   "label": "Deadlines",
+   "title": "Deadlines protect your deposit.",
+   "body": "Contingency dates set when you can back out and keep the money. Put every date on your calendar."
+  },
+  {
+   "kind": "guide",
+   "label": "Risk",
+   "title": "Missed dates can put it at risk.",
+   "body": "If a deadline passes without action, your deposit may be harder to recover. Ask your agent to explain each one."
+  },
+  {
+   "kind": "close",
+   "label": "Writing your first offer",
+   "title": "Questions about deposits?",
+   "body": "Message me “EARNEST” and I will walk you through it."
+  }
+ ]
+}

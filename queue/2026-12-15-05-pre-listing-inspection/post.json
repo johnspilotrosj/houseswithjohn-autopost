@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Does your home need a pre-listing inspection?",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "When it helps",
+   "title": "Older homes, fewer surprises.",
+   "body": "If the roof, furnace or plumbing has some years on it, an early inspection lets you learn about issues before a buyer does."
+  },
+  {
+   "kind": "guide",
+   "label": "When it may not",
+   "title": "Newer homes may not need one.",
+   "body": "If the home is only a few years old and well kept, an inspection before listing may add little. Talk it through first."
+  },
+  {
+   "kind": "guide",
+   "label": "What to fix",
+   "title": "Fix safety items and leaks.",
+   "body": "Small repairs that a buyer's inspector would flag, like a dripping trap or a missing outlet cover, are cheap to handle now."
+  },
+  {
+   "kind": "guide",
+   "label": "Disclosure",
+   "title": "What you learn, you disclose.",
+   "body": "Anything the report turns up should go on your disclosure. Plan to share the report or fix the issue."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to sell",
+   "title": "Not sure if you need one?",
+   "body": "Message me “INSPECT” and we will decide together for your home."
+  }
+ ]
+}

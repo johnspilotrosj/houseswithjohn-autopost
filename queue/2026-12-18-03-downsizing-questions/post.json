@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Downsizing? Ask these first.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Stairs",
+   "title": "Is everything on one level?",
+   "body": "A single-level home or a main-floor primary bedroom can make the home easier to live in for years."
+  },
+  {
+   "kind": "guide",
+   "label": "Storage",
+   "title": "Where will your things go?",
+   "body": "Measure what you plan to keep. Closets, garage and attic space all count."
+  },
+  {
+   "kind": "guide",
+   "label": "HOA",
+   "title": "What does the HOA handle?",
+   "body": "Some communities handle yard work and snow. Ask what is included and what the dues cover."
+  },
+  {
+   "kind": "guide",
+   "label": "Yard",
+   "title": "How much yard do you want?",
+   "body": "A smaller yard means less upkeep. Decide how much garden space you still want."
+  },
+  {
+   "kind": "close",
+   "label": "Planning your next move",
+   "title": "Thinking about downsizing?",
+   "body": "Message me “DOWNSIZE” and we will talk through your options."
+  }
+ ]
+}

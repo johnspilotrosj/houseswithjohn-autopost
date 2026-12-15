@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "How to answer a counteroffer.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Price",
+   "title": "Price is one term of many.",
+   "body": "Look at the full offer, not just the number on top. Terms can be worth as much as dollars."
+  },
+  {
+   "kind": "guide",
+   "label": "Dates",
+   "title": "Check the closing date.",
+   "body": "A date that fits your move can be worth more than a slightly higher price."
+  },
+  {
+   "kind": "guide",
+   "label": "Repairs and credits",
+   "title": "Read the repair and credit terms.",
+   "body": "Seller-paid costs and repair requests change your net. Add them up."
+  },
+  {
+   "kind": "guide",
+   "label": "Possession",
+   "title": "Decide when you hand over keys.",
+   "body": "If you need a few extra days, ask for it in your counter."
+  },
+  {
+   "kind": "close",
+   "label": "Offer in hand",
+   "title": "Got an offer to answer?",
+   "body": "Message me “COUNTER” and we will work through it together."
+  }
+ ]
+}

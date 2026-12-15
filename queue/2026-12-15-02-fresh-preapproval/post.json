@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyers",
+   "title": "How fresh is your pre-approval letter?",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Letters age",
+   "title": "Check the date on it.",
+   "body": "Lenders base the letter on your credit, income and debts at the time. Ask yours how long they consider it current."
+  },
+  {
+   "kind": "guide",
+   "label": "Life changes",
+   "title": "Update it after any big change.",
+   "body": "A new job, a new car loan or a large purchase can change what you qualify for. Tell your lender before you shop."
+  },
+  {
+   "kind": "guide",
+   "label": "The amount",
+   "title": "Match the letter to the offer.",
+   "body": "Ask your lender for a letter in the amount of your offer, so the seller does not see your full budget."
+  },
+  {
+   "kind": "guide",
+   "label": "Reachable",
+   "title": "Make sure your lender answers.",
+   "body": "Sellers' agents often call to confirm. A lender who picks up quickly makes your offer look stronger."
+  },
+  {
+   "kind": "close",
+   "label": "Shopping soon",
+   "title": "Ready to write an offer?",
+   "body": "Message me “LETTER” and I will help you get your paperwork in order."
+  }
+ ]
+}

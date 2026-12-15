@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley homeowners",
+   "title": "A simple four-season maintenance plan.",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Spring",
+   "title": "Check the roof and sprinklers.",
+   "body": "Look for missing shingles after winter and run each sprinkler zone."
+  },
+  {
+   "kind": "guide",
+   "label": "Summer",
+   "title": "Watch the yard and irrigation.",
+   "body": "Adjust watering for the heat and check for wet spots that mean a leak."
+  },
+  {
+   "kind": "guide",
+   "label": "Fall",
+   "title": "Clean the gutters.",
+   "body": "Clear leaves, check downspouts and change the furnace filter before cold weather."
+  },
+  {
+   "kind": "guide",
+   "label": "Winter",
+   "title": "Protect the pipes.",
+   "body": "Disconnect hoses, keep the heat on when you travel and know where the water shut-off is."
+  },
+  {
+   "kind": "close",
+   "label": "Homeowners",
+   "title": "Want it on one page?",
+   "body": "Message me “SEASONS” and I will send you the full calendar."
+  }
+ ]
+}

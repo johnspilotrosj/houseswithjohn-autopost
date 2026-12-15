@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho buyer guide",
+   "title": "What a home warranty does and doesn't cover.",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Systems",
+   "title": "Systems are usually covered.",
+   "body": "Many plans cover parts of the heating, cooling, plumbing and electrical systems. Read the list."
+  },
+  {
+   "kind": "guide",
+   "label": "Appliances",
+   "title": "Check the appliance list.",
+   "body": "Some plans cover kitchen appliances and laundry, others charge extra. See which ones your plan names."
+  },
+  {
+   "kind": "guide",
+   "label": "Fees",
+   "title": "Know the service fee.",
+   "body": "Most plans charge a fee each time a technician comes out. Ask the amount before you rely on it."
+  },
+  {
+   "kind": "guide",
+   "label": "Exclusions",
+   "title": "Read what is excluded.",
+   "body": "Pre-existing conditions, improper installation and some items are often left out. Read that page first."
+  },
+  {
+   "kind": "close",
+   "label": "Closing soon",
+   "title": "Offered a home warranty?",
+   "body": "Message me “WARRANTY” and I will help you read the plan."
+  }
+ ]
+}

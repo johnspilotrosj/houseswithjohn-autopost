@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Meridian sellers",
+   "title": "What buyers notice from the curb.",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Front door",
+   "title": "Refresh the front door.",
+   "body": "A clean or freshly painted door and working hardware set the tone before buyers step inside."
+  },
+  {
+   "kind": "guide",
+   "label": "Numbers",
+   "title": "Make the house numbers easy to read.",
+   "body": "Buyers drive by before they book a showing. Clear numbers help them find you."
+  },
+  {
+   "kind": "guide",
+   "label": "Lawn",
+   "title": "Edge the lawn and beds.",
+   "body": "Crisp edges and fresh bark make a yard look cared for, even in a slow growing season."
+  },
+  {
+   "kind": "guide",
+   "label": "Lighting",
+   "title": "Fix the porch lights.",
+   "body": "Many buyers drive by after work. Working exterior lights make the home look welcoming at dusk."
+  },
+  {
+   "kind": "close",
+   "label": "Getting ready to list",
+   "title": "Want a curb-appeal walk?",
+   "body": "Message me “CURB” and I will walk your front yard with you."
+  }
+ ]
+}

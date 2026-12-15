@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise sellers",
+   "title": "Price your home for the first two weeks.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Attention",
+   "title": "New listings get the most eyes.",
+   "body": "Buyers watching the market see your home the day it goes live. That is when interest is highest."
+  },
+  {
+   "kind": "guide",
+   "label": "Showings",
+   "title": "The right price brings showings.",
+   "body": "A price that feels fair to buyers fills the first weekend. More showings give you more chances at a good offer."
+  },
+  {
+   "kind": "guide",
+   "label": "Price cuts",
+   "title": "Cuts can cost more than they save.",
+   "body": "Buyers notice reductions and may wonder what is wrong. Starting right often beats chasing the market down."
+  },
+  {
+   "kind": "guide",
+   "label": "Feedback",
+   "title": "Listen in the first two weeks.",
+   "body": "If showings are slow, the market is telling you something. Review the plan with your agent early."
+  },
+  {
+   "kind": "close",
+   "label": "Thinking about selling",
+   "title": "Want a pricing plan?",
+   "body": "Message me “PRICE” and we will look at your home together."
+  }
+ ]
+}

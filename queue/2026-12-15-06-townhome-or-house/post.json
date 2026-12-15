@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise buyer guide",
+   "title": "Townhome or single-family home?",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Walls",
+   "title": "Shared walls mean shared sound.",
+   "body": "Visit a townhome in the evening and listen. Ask which walls are shared and where the bedrooms sit next to the neighbors."
+  },
+  {
+   "kind": "guide",
+   "label": "HOA",
+   "title": "Check what the HOA maintains.",
+   "body": "Some townhome HOAs cover roofs, exteriors and yards. Others cover only common areas. Read the documents to see which."
+  },
+  {
+   "kind": "guide",
+   "label": "Yard work",
+   "title": "How much yard do you want?",
+   "body": "A house usually means mowing, sprinklers and snow on your own. A townhome may hand some of that off."
+  },
+  {
+   "kind": "guide",
+   "label": "Parking",
+   "title": "Count the parking spots.",
+   "body": "Garage spaces, driveway length and guest parking matter more in a townhome community. Look on a busy evening."
+  },
+  {
+   "kind": "close",
+   "label": "Deciding what to buy",
+   "title": "Torn between the two?",
+   "body": "Message me “TOWNHOME” and I will set up a tour of both."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Kuna buyers",
+   "title": "Is the commute worth the square footage?",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Time",
+   "title": "Count the minutes, both ways.",
+   "body": "Twenty extra minutes each way adds up over a week. Decide how much drive time you are willing to trade."
+  },
+  {
+   "kind": "guide",
+   "label": "Costs",
+   "title": "Add fuel and wear to the budget.",
+   "body": "A longer drive means more gas and more miles on the car. Add that to the monthly cost of the bigger home."
+  },
+  {
+   "kind": "guide",
+   "label": "Growth",
+   "title": "Ask about road plans.",
+   "body": "Look up planned road projects near your route. Construction can slow a commute for a season or two."
+  },
+  {
+   "kind": "guide",
+   "label": "Try it",
+   "title": "Drive it at rush hour first.",
+   "body": "Make the trip on a weekday morning and evening before you write an offer. Then decide."
+  },
+  {
+   "kind": "close",
+   "label": "Weighing locations",
+   "title": "Comparing two areas?",
+   "body": "Message me “COMMUTE” and we will map your drive from each one."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Selling a home with pets.",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Showings",
+   "title": "Plan where pets go.",
+   "body": "Arrange a friend, daycare or a drive so pets are out of the house during showings."
+  },
+  {
+   "kind": "guide",
+   "label": "Smells",
+   "title": "Ask a friend to do a sniff test.",
+   "body": "We get used to our own home. A friend can tell you honestly if the house smells like pets."
+  },
+  {
+   "kind": "guide",
+   "label": "Yard",
+   "title": "Clean up the yard daily.",
+   "body": "Buyers walk the yard. Pick up after pets and fill any holes the dog dug."
+  },
+  {
+   "kind": "guide",
+   "label": "Photos",
+   "title": "Hide the bowls for photos.",
+   "body": "Pet beds, bowls and toys should be out of the listing photos so buyers see the room."
+  },
+  {
+   "kind": "close",
+   "label": "Listing soon",
+   "title": "Selling with a furry roommate?",
+   "body": "Message me “PETS” and I will help you plan showings."
+  }
+ ]
+}

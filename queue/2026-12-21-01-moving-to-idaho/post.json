@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Moving to Idaho",
+   "title": "Moving to Idaho from out of state?",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Seasons",
+   "title": "Visit in two seasons.",
+   "body": "See the area in summer and winter before you commit."
+  },
+  {
+   "kind": "guide",
+   "label": "Commute",
+   "title": "Test the commute.",
+   "body": "Drive from the neighborhood to work at rush hour before you buy."
+  },
+  {
+   "kind": "guide",
+   "label": "Rent first",
+   "title": "Consider renting first.",
+   "body": "Renting for a few months lets you learn the neighborhoods before you buy."
+  },
+  {
+   "kind": "guide",
+   "label": "Remote help",
+   "title": "Use video tours.",
+   "body": "Your agent can walk homes on video so you can narrow the list before you fly in."
+  },
+  {
+   "kind": "close",
+   "label": "Relocating",
+   "title": "Moving to the Treasure Valley?",
+   "body": "Message me “RELOCATE” and I will send you a relocation guide."
+  }
+ ]
+}

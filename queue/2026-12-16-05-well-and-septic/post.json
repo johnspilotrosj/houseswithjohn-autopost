@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Rural Idaho buyers",
+   "title": "Well and septic: what to inspect.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Water quality",
+   "title": "Test the well water.",
+   "body": "Ask for a lab test of the water. Your lender or local health district may have specific tests they want."
+  },
+  {
+   "kind": "guide",
+   "label": "Water flow",
+   "title": "Check how much the well gives.",
+   "body": "A flow test shows whether the well can keep up with showers, laundry and the garden at the same time."
+  },
+  {
+   "kind": "guide",
+   "label": "Septic",
+   "title": "Have the septic pumped and inspected.",
+   "body": "Pumping lets the inspector see the tank's condition. Ask the seller when it was last done."
+  },
+  {
+   "kind": "guide",
+   "label": "Records",
+   "title": "Ask for the septic permit.",
+   "body": "The permit shows the system's size and location. Check that it matches the number of bedrooms."
+  },
+  {
+   "kind": "close",
+   "label": "Buying outside town",
+   "title": "Looking at a rural home?",
+   "body": "Message me “WELL” and I will go through these with you."
+  }
+ ]
+}

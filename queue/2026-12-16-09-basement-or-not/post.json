@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley buyer guide",
+   "title": "Basement or no basement?",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Storage",
+   "title": "Count the storage you need.",
+   "body": "Without a basement, storage comes from the garage, closets and attic. Measure what you own before you decide."
+  },
+  {
+   "kind": "guide",
+   "label": "Moisture",
+   "title": "Look for signs of water.",
+   "body": "In a basement, check for stains, efflorescence and a musty smell. Ask about the sump pump if there is one."
+  },
+  {
+   "kind": "guide",
+   "label": "Radon",
+   "title": "Test for radon either way.",
+   "body": "Radon can show up in homes with or without basements. A test during the inspection period is simple."
+  },
+  {
+   "kind": "guide",
+   "label": "Living space",
+   "title": "Ask if it is finished to code.",
+   "body": "A finished basement bedroom needs proper egress. Ask whether the work was permitted."
+  },
+  {
+   "kind": "close",
+   "label": "Comparing homes",
+   "title": "Weighing a basement home?",
+   "body": "Message me “BASEMENT” and we will go through it together."
+  }
+ ]
+}

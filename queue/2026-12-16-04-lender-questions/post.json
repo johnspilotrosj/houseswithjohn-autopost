@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "First-time buyers",
+   "title": "Questions to ask your lender first.",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Rate lock",
+   "title": "How long can I lock the rate?",
+   "body": "Ask how long a rate lock lasts, what it costs to extend and when you can lock."
+  },
+  {
+   "kind": "guide",
+   "label": "Fees",
+   "title": "What fees will I pay?",
+   "body": "Ask for an itemized estimate of lender fees so you can compare lenders on the same terms."
+  },
+  {
+   "kind": "guide",
+   "label": "Timeline",
+   "title": "How long to close?",
+   "body": "Ask how many days the lender usually needs, so your offer sets a closing date they can meet."
+  },
+  {
+   "kind": "guide",
+   "label": "Communication",
+   "title": "Who do I call with questions?",
+   "body": "Get a name and a phone number, and ask how quickly they reply, especially near closing."
+  },
+  {
+   "kind": "close",
+   "label": "Getting pre-approved",
+   "title": "Shopping for a lender?",
+   "body": "Message me “LENDER” and I will send you the full question list."
+  }
+ ]
+}

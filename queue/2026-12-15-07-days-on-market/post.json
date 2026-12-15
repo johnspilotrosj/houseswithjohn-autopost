@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Nampa buyers",
+   "title": "What days on market tells you.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Fresh listing",
+   "title": "New listings move on first impressions.",
+   "body": "A home in its first week often gets the most attention. If you love it, plan to see it quickly."
+  },
+  {
+   "kind": "guide",
+   "label": "Longer listing",
+   "title": "Ask why it is still for sale.",
+   "body": "A home that has sat may have a price, condition or location question. Ask the agent, then decide if it matters to you."
+  },
+  {
+   "kind": "guide",
+   "label": "Price changes",
+   "title": "Look at the price history.",
+   "body": "One price cut can mean a seller is adjusting. Several can signal more room to negotiate. Ask your agent for the history."
+  },
+  {
+   "kind": "guide",
+   "label": "Relisting",
+   "title": "Watch for a reset clock.",
+   "body": "A home taken off the market and relisted may show a fresh count. Your agent can see the full listing history."
+  },
+  {
+   "kind": "close",
+   "label": "Watching listings",
+   "title": "Seen one sitting a while?",
+   "body": "Message me “DOM” and I will pull its listing history for you."
+  }
+ ]
+}
