@@ -24,3 +24,5 @@ Hosted 2026-12-14-02-mountain-home-winter/01.jpg
 Instagram fetched the hosted slide. CHECK OK (nothing was posted)
 2026-12-14 21:11 Next: 2026-12-14-02-mountain-home-winter (7 slides)
 Published 2026-12-14-02-mountain-home-winter: https://www.instagram.com/p/Dg9JP1cnKDK/
+2026-12-15 09:14 Next: 2026-12-14-03-kitchen-before-listing (6 slides)
+Instagram API error 400 on 17841423536374895/media: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"A2tCSKslBJSr-fARbogkxN7"}}
