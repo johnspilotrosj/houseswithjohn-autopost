@@ -168,6 +168,13 @@ def upload_catbox(path):
     raise SystemExit(f"Image host refused {path.name}: {last or 'empty reply'}")
 
 
+def host_one(slide):
+    base = os.environ.get("IMAGE_BASE_URL")
+    if base:
+        return f"{base.rstrip('/')}/{slide.relative_to(ROOT).as_posix()}"
+    return upload_catbox(slide)
+
+
 def slide_urls(folder, slides):
     """Public URLs for the slides, in order. Saved in urls.txt so each slide is hosted once."""
     saved = folder / "urls.txt"  # a record only: hosted copies expire, so each run uploads fresh
@@ -248,13 +255,13 @@ def check():
         log("Queue is empty, so there is no slide to test hosting with.")
         return
     folder, slides, _ = found
-    url = upload_catbox(slides[0])
+    url = host_one(slides[0])
     log(f"Hosted {folder.name}/{slides[0].name}")
     child = call("POST", f"{user}/media", image_url=url, is_carousel_item="true")["id"]
     wait_ready(child)
     log("Instagram fetched the hosted slide.")
     if COLLABORATORS and len(slides) > 1:  # an unpublished carousel container expires on its own in 24 hours
-        url2 = upload_catbox(slides[1])
+        url2 = host_one(slides[1])
         child2 = call("POST", f"{user}/media", image_url=url2, is_carousel_item="true")["id"]
         wait_ready(child2)
         call("POST", f"{user}/media", media_type="CAROUSEL", children=f"{child},{child2}",
