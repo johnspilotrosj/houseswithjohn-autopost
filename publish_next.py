@@ -111,7 +111,7 @@ def _upload(endpoint, fields, path):
     req = urllib.request.Request(endpoint, data=body, method="POST",
                                  headers={"Content-Type": f"multipart/form-data; boundary={boundary}",
                                           "User-Agent": "autopost/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode().strip()
 
 
@@ -125,7 +125,7 @@ def _freeimage(path):
     req = urllib.request.Request("https://freeimage.host/api/1/upload", data=body, method="POST",
                                  headers={"Content-Type": f"multipart/form-data; boundary={boundary}",
                                           "User-Agent": "autopost/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)["image"]["url"]
 
 
@@ -140,6 +140,7 @@ def upload_catbox(path):
                                 {"reqtype": "fileupload", "time": "72h"}, path)] * 3 + [lambda: _freeimage(path)] * 2
     last = ""
     for i, attempt in enumerate(attempts):
+        log(f"Hosting {path.name} (try {i + 1}/{len(attempts)})")
         try:
             url = attempt()
             if url.startswith("https://"):
@@ -147,6 +148,7 @@ def upload_catbox(path):
             last = url[:200]
         except (urllib.error.URLError, OSError, KeyError, ValueError) as e:
             last = str(e)[:200]
+        log(f"  failed: {last}")
         time.sleep(3 + 2 * i)
     raise SystemExit(f"Image host refused {path.name}: {last or 'empty reply'}")
 
