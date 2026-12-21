@@ -20,6 +20,9 @@ Environment:
                    IG) on graph.instagram.com. On a Mac it is read from the
                    Keychain item "houseswithjohn-instagram" (account "token").
   IG_USER_ID       Instagram account ID. Defaults to @houseswithjohn's.
+  COLLABORATORS    Comma-separated Instagram usernames invited as collaborators on
+                   every post (max 3). Defaults to theholtrealtygroup (Andrew
+                   Holt). Set it to an empty string to turn collaboration off.
   IMAGE_BASE_URL   Optional public URL of this folder. Without it (the repo is
                    private) slides are hosted on litterbox.catbox.moe
                    (freeimage.host as backup) right before publishing.
@@ -48,6 +51,8 @@ VERSION = os.environ.get("GRAPH_VERSION", "v21.0").strip("/")
 HOUSESWITHJOHN_IG_ID = "17841423536374895"
 MIN_GAP = dt.timedelta(minutes=10)  # stops two runs that start close together from both posting
 KEYCHAIN_SERVICE = "houseswithjohn-instagram"
+COLLABORATORS = [u.strip().lstrip("@") for u in
+                 os.environ.get("COLLABORATORS", "theholtrealtygroup").split(",") if u.strip()][:3]
 
 
 def log(msg):
@@ -166,6 +171,33 @@ def user_id():
     return str(me.get("user_id") or me["id"])
 
 
+def make_container(user, urls_or_children, caption, collaborators=None):
+    """Create the post container (single image or carousel) and wait for it.
+
+    Collaborators are invited with the post. If Instagram rejects the invite (a
+    private account, a typo, a blocked account), the post goes out without it
+    rather than missing its hour.
+    """
+    collaborators = COLLABORATORS if collaborators is None else collaborators
+    kind, items = urls_or_children
+    for collab in ([collaborators, []] if collaborators else [[]]):
+        extra = {"collaborators": json.dumps(collab)} if collab else {}
+        try:
+            if kind == "single":
+                container = call("POST", f"{user}/media", image_url=items[0], caption=caption, **extra)["id"]
+            else:
+                container = call("POST", f"{user}/media", media_type="CAROUSEL",
+                                 children=",".join(items), caption=caption, **extra)["id"]
+            wait_ready(container)
+            if collab:
+                log(f"Collaboration invite sent to {', '.join('@' + c for c in collab)}")
+            return container
+        except SystemExit as e:
+            if not collab:
+                raise
+            log(f"Collaborator invite failed ({str(e)[:300]}). Posting without it.")
+
+
 def next_post(state, today):
     for folder in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
         if folder.name in state or (folder / "HOLD").exists():
@@ -203,7 +235,16 @@ def check():
     log(f"Hosted {folder.name}/{slides[0].name}")
     child = call("POST", f"{user}/media", image_url=url, is_carousel_item="true")["id"]
     wait_ready(child)
-    log("Instagram fetched the hosted slide. CHECK OK (nothing was posted)")
+    log("Instagram fetched the hosted slide.")
+    if COLLABORATORS and len(slides) > 1:  # an unpublished carousel container expires on its own in 24 hours
+        url2 = upload_catbox(slides[1])
+        child2 = call("POST", f"{user}/media", image_url=url2, is_carousel_item="true")["id"]
+        wait_ready(child2)
+        call("POST", f"{user}/media", media_type="CAROUSEL", children=f"{child},{child2}",
+             caption="collab check (never published)",
+             collaborators=json.dumps(COLLABORATORS))
+        log(f"Instagram accepted collaborators {COLLABORATORS} on a test carousel.")
+    log("CHECK OK (nothing was posted)")
 
 
 def main():
@@ -235,16 +276,14 @@ def main():
     urls = slide_urls(folder, slides)
     user = user_id()
     if len(urls) == 1:
-        container = call("POST", f"{user}/media", image_url=urls[0], caption=caption)["id"]
+        container = make_container(user, ("single", urls), caption)
     else:
         children = []
         for u in urls:
             child = call("POST", f"{user}/media", image_url=u, is_carousel_item="true")["id"]
             wait_ready(child)
             children.append(child)
-        container = call("POST", f"{user}/media", media_type="CAROUSEL",
-                         children=",".join(children), caption=caption)["id"]
-    wait_ready(container)
+        container = make_container(user, ("carousel", children), caption)
     media = call("POST", f"{user}/media_publish", creation_id=container)["id"]
     link = call("GET", media, fields="permalink").get("permalink", "")
     state[folder.name] = {"media_id": media, "permalink": link,
