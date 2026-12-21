@@ -129,6 +129,19 @@ def _freeimage(path):
         return json.load(r)["image"]["url"]
 
 
+def _tmpfiles(path):
+    """tmpfiles.org keeps a file 60 minutes. Its /dl/ URL serves the raw image."""
+    boundary = "----autopost" + os.urandom(8).hex()
+    body = (f"--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{path.name}\"\r\n"
+            f"Content-Type: image/jpeg\r\n\r\n").encode() + path.read_bytes() + f"\r\n--{boundary}--\r\n".encode()
+    req = urllib.request.Request("https://tmpfiles.org/api/v1/upload", data=body, method="POST",
+                                 headers={"Content-Type": f"multipart/form-data; boundary={boundary}",
+                                          "User-Agent": "autopost/1.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        url = json.load(r)["data"]["url"]
+    return url.replace("http://", "https://", 1).replace("tmpfiles.org/", "tmpfiles.org/dl/", 1)
+
+
 def upload_catbox(path):
     """Host one slide publicly so Instagram can fetch it. Returns its URL.
 
@@ -136,8 +149,10 @@ def upload_catbox(path):
     the image at publish time. freeimage.host is the backup. (Instagram's
     servers fail to fetch from files.catbox.moe, so it is not used.)
     """
-    attempts = [lambda: _upload("https://litterbox.catbox.moe/resources/internals/api.php",
-                                {"reqtype": "fileupload", "time": "72h"}, path)] * 3 + [lambda: _freeimage(path)] * 2
+    # GitHub's servers are refused by catbox ("Invalid uploader", HTTP 412) since 2026-12-19, so
+    # tmpfiles.org goes first; the others stay as backups (and for runs from a Mac).
+    attempts = [lambda: _tmpfiles(path)] * 2 + [lambda: _upload("https://litterbox.catbox.moe/resources/internals/api.php",
+                                {"reqtype": "fileupload", "time": "72h"}, path)] * 2 + [lambda: _freeimage(path)]
     last = ""
     for i, attempt in enumerate(attempts):
         log(f"Hosting {path.name} (try {i + 1}/{len(attempts)})")
