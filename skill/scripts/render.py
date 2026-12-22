@@ -120,14 +120,42 @@ def eyebrow(draw, label, x, y, color, center=False):
         draw.text((x,y+face.getmetrics()[0]),c,fill=color,font=face,anchor="ls")
         x += draw.textlength(c,font=face) + track
 
+# Co-branding since 2026-12-22 (John's request): every footer pairs John's monogram and name
+# with Andrew Holt's mark and name, over the brokerage both work under. The Holt Realty Group
+# logo files come from the card Andrew emailed John; "dark" has the black parts turned ivory.
+COLLAB = Path(__file__).resolve().parents[1] / "assets" / "collab"
+
+def holt(kind, dark, height):
+    with Image.open(COLLAB / f"holt-{kind}-{'dark' if dark else 'light'}.png") as im:
+        return im.convert("RGBA").resize((round(im.width * height / im.height), height), Image.Resampling.LANCZOS)
+
+def cross(draw, cx, cy, r, color, width=2):
+    draw.line((cx - r, cy - r, cx + r, cy + r), fill=color, width=width)
+    draw.line((cx - r, cy + r, cx + r, cy - r), fill=color, width=width)
+
 def footer(im, draw, dark):
     color = IVORY if dark else INK
-    line = GOLD if dark else RULE
-    draw.line((M,1150,W-M,1150),fill=line,width=2)
-    x,y=M,1184
-    logo(im, x, y, 64, color, GOLD)
-    draw.text((x+80,y+14),"John Spilotros",font=font(39),fill=color,anchor="lt")
-    draw.text((W-M,y+21),"Keller Williams Realty Boise",font=font(30),fill=color,anchor="rt")
+    draw.line((M,1150,W-M,1150),fill=GOLD if dark else RULE,width=2)
+    y, face = 1178, font(39)
+    logo(im, M, y, 64, color, GOLD)
+    draw.text((M+80,y+14),"John Spilotros",font=face,fill=color,anchor="lt")
+    left_end = M + 80 + draw.textlength("John Spilotros", font=face)
+    nx = W - M - draw.textlength("Andrew Holt", font=face)
+    draw.text((nx,y+14),"Andrew Holt",font=face,fill=color,anchor="lt")
+    mark = holt("mark", dark, 62)
+    mx = round(nx - 18 - mark.width)
+    im.paste(mark, (mx, y+1), mark)
+    cross(draw, (left_end + mx) / 2, y + 33, 9, GOLD)
+    eyebrow(draw, "Keller Williams Realty Boise", 0, 1268, PALE if dark else DEEP, True)
+
+def close_marks(im, draw):
+    """Both logos as a sign-off above the closing question."""
+    lock = holt("lockup", True, 150)
+    js, gap, top = 120, 46, 118
+    x = round((W - (js + gap*2 + lock.width)) / 2)
+    logo(im, x, top + 15, js, IVORY, GOLD)
+    cross(draw, x + js + gap, top + 75, 11, GOLD)
+    im.paste(lock, (x + js + gap*2, top), lock)
 
 def photo(slide, base, size, path=None):
     focus = tuple(slide.get("focus", [0.5,0.5]))
@@ -183,6 +211,7 @@ def render(s, base, manifest=None):
         end=block(d,(M,y+38),body,46,W-2*M,3,IVORY,60,"center")
         if end>1080:raise ValueError("Shorten the closing slide")
         d.line((W/2-48,end+34,W/2+48,end+34),fill=GOLD,width=3)
+        close_marks(im,d)
     footer(im,d,dark)
     return im
 
