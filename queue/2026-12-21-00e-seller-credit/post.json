@@ -3,8 +3,8 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "The seller can pay this.",
-   "body": "How a seller credit toward your closing costs works.",
+   "title": "The seller can pay part of your closing costs.",
+   "body": "(4 things to know before you ask.)",
    "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
    "focus": [
     0.5,
@@ -12,32 +12,26 @@
    ]
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Who pays is negotiable.",
-   "body": "Closing costs come on top of your down payment. In many deals the seller agrees to cover part of them."
-  },
-  {
-   "kind": "guide",
-   "label": "What it is",
+   "kind": "step",
+   "num": "1",
    "title": "A credit at closing.",
    "body": "The seller agrees to pay a set amount of your closing costs. It shows on the closing statement. You don't get cash."
   },
   {
-   "kind": "guide",
-   "label": "How you get it",
+   "kind": "step",
+   "num": "2",
    "title": "You ask in the offer.",
    "body": "A seller credit is written into your offer or negotiated after the inspection. It has to be in the contract."
   },
   {
-   "kind": "guide",
-   "label": "Limits",
+   "kind": "step",
+   "num": "3",
    "title": "Lenders cap it.",
    "body": "Each loan type limits how much a seller can contribute. Ask your lender for your limit before you write the offer."
   },
   {
-   "kind": "guide",
-   "label": "Trade-off",
+   "kind": "step",
+   "num": "4",
    "title": "It comes out of their net.",
    "body": "A seller looks at price minus credits. A higher price with a credit can equal a lower price without one."
   },

@@ -3,7 +3,7 @@ import argparse
 import json
 import tempfile
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 W, H = 1080, 1350
 M = 90
@@ -204,14 +204,14 @@ def photo(slide, base, size, path=None):
 
 HANDLE = "@houseswithjohn"
 
-def corner(draw, index, total):
+def corner(draw, index, total, color=None):
     """Handle and slide number, top right of a text slide: screenshots travel without the
     profile, and a visible count ("3/8") shows the reader where the end is."""
     face_ = font(32)
     text = f"{HANDLE}   {index}/{total}" if index and total else HANDLE
-    draw.text((W - M, 118 + face_.getmetrics()[0]), text, font=face_, fill=DEEP, anchor="rs")
+    draw.text((W - M, 118 + face_.getmetrics()[0]), text, font=face_, fill=color or DEEP, anchor="rs")
 
-def recap(draw, y, items):
+def recap(draw, y, items, num=None, ink=None):
     """Numbered list for the screenshot slide: gold numeral, hanging indent, one item per row."""
     face_, lead, gap, indent = font(50), 60, 22, 70
     if not 2 <= len(items) <= 6:
@@ -220,25 +220,44 @@ def recap(draw, y, items):
         lines = wrap(draw, item.strip(), face_, W - 2*M - indent)
         if len(lines) > 2:
             raise ValueError("Shorten this recap item to two lines: " + item)
-        draw.text((M, y + face_.getmetrics()[0]), f"{n}.", font=face_, fill=DEEP, anchor="ls")
+        draw.text((M, y + face_.getmetrics()[0]), f"{n}.", font=face_, fill=num or DEEP, anchor="ls")
         for line in lines:
-            draw.text((M + indent, y + face_.getmetrics()[0]), line, font=face_, fill=INK, anchor="ls")
+            draw.text((M + indent, y + face_.getmetrics()[0]), line, font=face_, fill=ink or INK, anchor="ls")
             y += lead
         y += gap
     return y - gap
 
+def backdrop(base, manifest):
+    """The post's own cover photo, blurred and darkened, behind a numbered step. Added
+    2026-12-22 from Instagram carousel research: the posts beating their accounts' normal
+    numbers keep the cover photo behind every slide and put light type straight on it."""
+    cover = (manifest.get("slides") or [{}])[0]
+    im = photo(cover, base, (W, H), cover_image(cover, base, manifest))
+    im = im.filter(ImageFilter.GaussianBlur(26))
+    return Image.blend(im, Image.new("RGB", (W, H), "#16191C"), 0.66)
+
+def fit_title(draw, title, sizes, width):
+    """Largest (px, leading, lines) option whose line limit the title fits."""
+    for px, leading, limit in sizes:
+        if len(wrap(draw, title, font(px), width)) <= limit:
+            return px, leading, limit
+    raise ValueError("Shorten this title: " + title)
+
 def render(s, base, manifest=None, index=None, total=None):
     manifest=manifest or {}
     kind=s["kind"]
-    if kind not in {"cover","detail","guide","recap","close"}:
+    if kind not in {"cover","detail","guide","step","recap","close"}:
         raise ValueError("Unknown slide kind: "+kind)
     title=s["title"].strip()
     if not title:
         raise ValueError("A title is required")
     label=s.get("label","").strip()
     body=s.get("body","").strip()
-    dark=kind in {"cover","close"}
+    photo_set=any(x.get("kind")=="step" for x in manifest.get("slides",[]))
+    dark=kind in {"cover","close","step"} or (kind=="recap" and photo_set)
     im=Image.new("RGB",(W,H), DARK if dark else PAPER)
+    if kind=="step" or (kind=="recap" and photo_set):
+        im=backdrop(base,manifest)
     if kind=="cover":
         im=photo(s,base,(W,H),cover_image(s,base,manifest))
         # Retain the photo at the top. Darken the text area and footer for light type.
@@ -247,9 +266,11 @@ def render(s, base, manifest=None, index=None, total=None):
         im=Image.composite(Image.new("RGB",(W,H),"#16191C"),im,ramp.resize((W,H)))
     d=ImageDraw.Draw(im)
     if kind=="cover":
-        d.line((M,545,M+95,545),fill=GOLD,width=3)
-        eyebrow(d,label,M,581,PALE)
-        y=block(d,(M,668),title,98,W-2*M,3,IVORY,104)
+        px,lead,limit=fit_title(d,title,[(98,104,3),(84,90,4),(74,80,4)],W-2*M)
+        up=70 if len(wrap(d,title,font(px),W-2*M))>3 else 0
+        d.line((M,545-up,M+95,545-up),fill=GOLD,width=3)
+        eyebrow(d,label,M,581-up,PALE)
+        y=block(d,(M,668-up),title,px,W-2*M,limit,IVORY,lead)
         block(d,(M,y+22),body,43,W-2*M,2,IVORY,54)
         if y+22+len(wrap(d,body,font(43),W-2*M))*54>1130:
             raise ValueError("Shorten cover copy or move the supporting line to slide two")
@@ -268,14 +289,28 @@ def render(s, base, manifest=None, index=None, total=None):
         end=block(d,(M,y+83),body,54,W-2*M,7,INK,68)
         if end>1118:raise ValueError("Shorten this guide or split it across two slides")
         corner(d,index,total)
+    elif kind=="step":
+        # One numbered point per slide, light type on the blurred cover photo.
+        num=str(s.get("num") or "").strip()
+        nface=font(150)
+        px,lead,limit=fit_title(d,title,[(86,94,3),(76,84,3)],W-2*M)
+        # Centre the whole block between the handle line and the footer.
+        tall=202+len(wrap(d,title,font(px),W-2*M))*lead+72+len(wrap(d,body,font(54),W-2*M))*68
+        top=max(190,round(175+(945-tall)/2))
+        d.text((M-4,top+nface.getmetrics()[0]),num,font=nface,fill=GOLD,anchor="ls")
+        y=block(d,(M,top+202),title,px,W-2*M,limit,IVORY,lead)
+        d.line((M,y+30,M+95,y+30),fill=GOLD,width=3)
+        end=block(d,(M,y+72),body,54,W-2*M,7,IVORY,68)
+        if end>1118:raise ValueError("Shorten this step or split it across two slides")
+        corner(d,index,total,PALE)
     elif kind=="recap":
         d.line((M,213,M+95,213),fill=GOLD,width=3)
-        eyebrow(d,label,M,253,DEEP)
-        y=block(d,(M,358),title,86,W-2*M,2,INK,94)
-        d.line((M,y+34,W-M,y+34),fill=RULE,width=2)
-        end=recap(d,y+80,s.get("items") or [])
+        eyebrow(d,label,M,253,PALE if dark else DEEP)
+        y=block(d,(M,358),title,86,W-2*M,2,IVORY if dark else INK,94)
+        d.line((M,y+34,W-M,y+34),fill=GOLD if dark else RULE,width=2)
+        end=recap(d,y+80,s.get("items") or [],GOLD if dark else None,IVORY if dark else None)
         if end>1124:raise ValueError("Shorten the recap: fewer or shorter items")
-        corner(d,index,total)
+        corner(d,index,total,PALE if dark else None)
     else:
         eyebrow(d,label,0,332,PALE,True)
         y=block(d,(M,442),title,90,W-2*M,3,IVORY,98,"center")

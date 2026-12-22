@@ -3,8 +3,8 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Idaho keeps sale prices private.",
-   "body": "Why online home value estimates miss here.",
+   "title": "Why online estimates miss on Idaho homes.",
+   "body": "(Idaho doesn't make sale prices public.)",
    "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
    "focus": [
     0.5,
@@ -12,32 +12,26 @@
    ]
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Sold prices aren't public record.",
-   "body": "Idaho is a non-disclosure state. What a home sold for doesn't have to be reported to the county."
-  },
-  {
-   "kind": "guide",
-   "label": "Online estimates",
+   "kind": "step",
+   "num": "1",
    "title": "Websites are guessing.",
    "body": "Automated estimates lean on public sale data. Where that data is thin, the number can be well off in either direction."
   },
   {
-   "kind": "guide",
-   "label": "The real numbers",
+   "kind": "step",
+   "num": "2",
    "title": "Sold prices live in the MLS.",
    "body": "Agents report sold prices to the local listing service. That's where accurate comparable sales come from."
   },
   {
-   "kind": "guide",
-   "label": "Tax value",
+   "kind": "step",
+   "num": "3",
    "title": "Assessed isn't market value.",
    "body": "The county's assessed value is for taxes. It often trails what a buyer would pay today."
   },
   {
-   "kind": "guide",
-   "label": "What to do",
+   "kind": "step",
+   "num": "4",
    "title": "Ask for the comps.",
    "body": "Before you sell, refinance or appeal an assessment, look at recent sold homes like yours."
   },

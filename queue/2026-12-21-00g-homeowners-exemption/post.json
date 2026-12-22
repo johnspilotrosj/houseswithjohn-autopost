@@ -3,8 +3,8 @@
   {
    "kind": "cover",
    "label": "New Idaho homeowners",
-   "title": "One form lowers your taxes.",
-   "body": "Idaho's homeowner's exemption, and how to get it.",
+   "title": "The Idaho form that lowers your property tax.",
+   "body": "(Up to $125,000 off your home's taxable value.)",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
    "focus": [
     0.5,
@@ -12,32 +12,26 @@
    ]
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "It isn't automatic.",
-   "body": "Idaho reduces the taxable value of a home you own and live in. You have to apply for it."
+   "kind": "step",
+   "num": "1",
+   "title": "It's half your home's value.",
+   "body": "Idaho exempts 50% of the value of the home you own and live in, up to $125,000. Rentals and second homes don't qualify."
   },
   {
-   "kind": "guide",
-   "label": "Who",
-   "title": "It's for your primary home.",
-   "body": "You must own the home and live in it as your main residence. Rentals and second homes don't qualify."
+   "kind": "step",
+   "num": "2",
+   "title": "You have to apply.",
+   "body": "It isn't automatic. The application goes to the assessor's office in the county where the home is. Most counties post the form online."
   },
   {
-   "kind": "guide",
-   "label": "How",
-   "title": "Apply with the county assessor.",
-   "body": "The application goes to the assessor's office in the county where the home is. Most counties post the form online."
-  },
-  {
-   "kind": "guide",
-   "label": "When",
+   "kind": "step",
+   "num": "3",
    "title": "Apply after you move in.",
    "body": "Do it soon after closing so it's on record for the next tax year. Ask the assessor about timing."
   },
   {
-   "kind": "guide",
-   "label": "After",
+   "kind": "step",
+   "num": "4",
    "title": "Check your assessment notice.",
    "body": "The exemption should appear on your yearly notice. If it's missing, call the assessor."
   },
@@ -46,7 +40,7 @@
    "label": "New Idaho homeowners",
    "title": "The short version.",
    "items": [
-    "For the home you own and live in",
+    "Half your home's value, up to $125,000",
     "Apply with your county assessor",
     "Do it soon after closing",
     "Confirm it on your assessment notice"

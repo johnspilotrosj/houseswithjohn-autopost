@@ -3,8 +3,8 @@
   {
    "kind": "cover",
    "label": "Boise buyer guide",
-   "title": "Don't panic over these.",
-   "body": "Four inspection findings that are usually small.",
+   "title": "4 inspection findings that look scary and usually aren't.",
+   "body": "(Save this for the day your report shows up.)",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
@@ -12,32 +12,26 @@
    ]
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Every report looks scary.",
-   "body": "Inspectors write down everything they see, big and small. The skill is telling a to-do list from a real problem."
-  },
-  {
-   "kind": "guide",
-   "label": "Concrete",
+   "kind": "step",
+   "num": "1",
    "title": "Hairline cracks in concrete.",
    "body": "Thin cracks in a driveway or garage slab are common as concrete cures. Wide, uneven or growing cracks are the ones to ask about."
   },
   {
-   "kind": "guide",
-   "label": "Length",
+   "kind": "step",
+   "num": "2",
    "title": "A long report.",
    "body": "Forty pages doesn't mean forty problems. Most of it is photos and notes. Count the big items, not the pages."
   },
   {
-   "kind": "guide",
-   "label": "Upkeep",
+   "kind": "step",
+   "num": "3",
    "title": "Caulk, paint and filters.",
    "body": "These are maintenance, the kind every owner does. Put them on your first-month list."
   },
   {
-   "kind": "guide",
-   "label": "Wording",
+   "kind": "step",
+   "num": "4",
    "title": "“Recommend further evaluation.”",
    "body": "It means the inspector wants a specialist to look. Get that second opinion before you decide anything."
   },

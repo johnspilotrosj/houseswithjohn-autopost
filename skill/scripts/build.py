@@ -20,11 +20,12 @@ def check(slides):
     if "recap" not in kinds[-2:-1]: errs.append("the slide before the close must be the recap")
     if not 6 <= len(slides) <= 10: errs.append(f"{len(slides)} slides; use 6 to 10")
     words = len(slides[0]["title"].split())
-    if words > 6: errs.append(f"cover hook is {words} words; the limit is 6")
+    if words > 12: errs.append(f"cover hook is {words} words; the limit is 12")
     if not slides[0].get("body", "").strip(): errs.append("the cover needs its one-line promise (body)")
     for i, s in enumerate(slides[1:-1], 2):
-        if s["kind"] == "guide" and len(s.get("body", "").split()) > 25:
-            errs.append(f"slide {i} body is over 25 words; split it")
+        limit = {"guide": 25, "step": 40}.get(s["kind"])
+        if limit and len(s.get("body", "").split()) > limit:
+            errs.append(f"slide {i} body is over {limit} words; split it")
     return errs
 
 def build(folder):

@@ -3,8 +3,8 @@
   {
    "kind": "cover",
    "label": "First-time buyers",
-   "title": "The listing is telling you something.",
-   "body": "Four phrases to ask about before you tour.",
+   "title": "4 listing phrases that mean “ask more questions.”",
+   "body": "(As-is. Needs TLC. Cash only. Back on market.)",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
    "focus": [
     0.5,
@@ -12,32 +12,26 @@
    ]
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Listings are written carefully.",
-   "body": "Every word in a listing was chosen. A few short phrases tell you about condition, financing and history if you ask."
-  },
-  {
-   "kind": "guide",
-   "label": "Condition",
+   "kind": "step",
+   "num": "1",
    "title": "“Sold as-is.”",
    "body": "The seller doesn't plan to make repairs. You can still inspect, and you should. Budget for what you find."
   },
   {
-   "kind": "guide",
-   "label": "Condition",
+   "kind": "step",
+   "num": "2",
    "title": "“Needs TLC.”",
    "body": "It needs work, and the listing isn't saying how much. Bring a contractor or get bids before you offer."
   },
   {
-   "kind": "guide",
-   "label": "Financing",
+   "kind": "step",
+   "num": "3",
    "title": "“Cash only.”",
    "body": "The home may not qualify for a regular loan. Ask the listing agent why before you get attached."
   },
   {
-   "kind": "guide",
-   "label": "History",
+   "kind": "step",
+   "num": "4",
    "title": "“Back on market.”",
    "body": "An earlier deal ended. Sometimes it was the buyer's financing, sometimes the inspection. Ask which."
   },
