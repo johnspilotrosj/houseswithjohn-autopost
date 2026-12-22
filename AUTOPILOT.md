@@ -33,4 +33,16 @@ Full notes: `~/.claude/instagram/swipe.md`. Eleven real estate and money carouse
 - Same photo behind every slide (blurred) or plain text slides; light chrome.
 - Last slide: a one-line wrap and one ask.
 
-How to build it here: after the cover use `kind: step` slides (`num`, `title`, `body` of 40 words or fewer), then the `recap`, then the `close`. `step` puts light type on the post's own cover photo, blurred. The nine posts 2026-12-21-00a to 00i are built this way and wait on HOLD for John's OK on the look; until he gives it, other posts keep `guide` slides, but the cover rule above applies to every new post now. Copy formats, never another account's words or pictures.
+How to build it here: after the cover use `kind: step` slides (`num`, `title`, `body` of 40 words or fewer), then the `recap`, then the `close`. Set a top-level `"style"` in `post.json`; John, 12-22: "do different backgrounds, and different styles for each", so no two posts in a row share a style. The nine styles:
+
+- `blur`: the cover photo blurred and dark behind light type, big gold number.
+- `paper`: plain ivory post-style slide with John's face and handle on top.
+- `night`: the same on near-black.
+- `photo`: a different Idaho photo on every slide, text low on the picture.
+- `split`: a different Idaho photo on the top of each slide, the point on ivory below.
+- `card`: the cover photo, sharp and dimmed, with the point on an ivory card.
+- `bignum`: ivory with one huge pale numeral behind the text.
+- `strip`: a tall strip of the cover photo down the left, the point beside it.
+- `frame`: charcoal with a thin gold frame, everything centred.
+
+The nine posts 2026-12-21-00a to 00i use one each and wait on HOLD for John's OK on the look; until he gives it, other posts keep `guide` slides, but the cover rule above applies to every new post now. Copy formats, never another account's words or pictures.
