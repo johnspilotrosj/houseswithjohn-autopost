@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Flip your ceiling fan direction.",
+   "title": "Your fan has a winter switch.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How to set your ceiling fan for each season."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Most fans spin both ways.",
+   "body": "One direction cools the room. The other pushes warm air down from the ceiling."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Wobble",
    "title": "Fix a wobble.",
    "body": "Tighten loose screws or call a pro."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Counterclockwise in summer.",
+    "Clockwise in winter.",
+    "Dust the blades.",
+    "Fix a wobble."
+   ]
   },
   {
    "kind": "close",

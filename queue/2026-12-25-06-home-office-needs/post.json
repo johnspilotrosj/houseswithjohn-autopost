@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "Working from home? Tour for it.",
+   "title": "Tour it like a workday.",
    "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to check if you work from home."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "You'll spend your days there.",
+   "body": "A spare room isn't an office until it has a door, outlets, light and a solid connection."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Internet",
    "title": "Check the internet.",
    "body": "Ask which providers serve the address."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Find a room with a door.",
+    "Count the outlets.",
+    "Check the light.",
+    "Check the internet."
+   ]
   },
   {
    "kind": "close",

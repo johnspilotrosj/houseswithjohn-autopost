@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley homeowners",
-   "title": "Building a fence? Find the line first.",
+   "title": "Is that really your yard?",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four steps before you build a fence."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "A fence in the wrong spot moves.",
+   "body": "Old fences and lawn edges don't always follow the lot line. Confirm it before you dig post holes."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "HOA",
    "title": "Read the HOA rules.",
    "body": "Many HOAs set fence style, color and height. Get approval first."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley homeowners",
+   "title": "The short version.",
+   "items": [
+    "Find your survey.",
+    "Talk to the neighbors.",
+    "Check the rules.",
+    "Read the HOA rules."
+   ]
   },
   {
    "kind": "close",

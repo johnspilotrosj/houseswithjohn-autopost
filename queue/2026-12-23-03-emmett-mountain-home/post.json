@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Small-town Idaho buyers",
-   "title": "Moving to Emmett or Mountain Home?",
+   "title": "Small town. Big questions.",
    "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to ask before moving to Emmett or Mountain Home."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Quiet has trade-offs.",
+   "body": "The drive, the nearest hospital and the internet are different outside the city. Check them before you commit."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Growth",
    "title": "Ask about growth plans.",
    "body": "Check the city's plans for new roads, homes and businesses nearby."
+  },
+  {
+   "kind": "recap",
+   "label": "Small-town Idaho buyers",
+   "title": "The short version.",
+   "items": [
+    "Drive the commute.",
+    "Find the essentials.",
+    "Check internet options.",
+    "Ask about growth plans."
+   ]
   },
   {
    "kind": "close",

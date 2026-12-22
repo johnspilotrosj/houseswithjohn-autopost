@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise sellers",
-   "title": "Questions to ask any listing agent.",
+   "title": "Ask this before you sign.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four questions for any listing agent you interview."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The answers predict your sale.",
+   "body": "How an agent prices, markets and communicates shows up in your results. Ask before you sign the listing agreement."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Contract terms",
    "title": "What am I signing?",
    "body": "Ask about the length of the agreement and what happens if plans change."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise sellers",
+   "title": "The short version.",
+   "items": [
+    "How will you price it?",
+    "What's the marketing plan?",
+    "How often will we talk?",
+    "What am I signing?"
+   ]
   },
   {
    "kind": "close",

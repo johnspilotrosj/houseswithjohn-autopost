@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise homeowners",
-   "title": "Trees too close to the house?",
+   "title": "Beautiful until it falls.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four tree checks near your house."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Big trees need watching.",
+   "body": "Branches over the roof and roots near the foundation cause slow damage. A yearly look catches it early."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Arborist",
    "title": "Call an arborist.",
    "body": "A pro can tell you what to trim and what to leave."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise homeowners",
+   "title": "The short version.",
+   "items": [
+    "Check branches over the roof.",
+    "Think about roots.",
+    "Look for weak limbs.",
+    "Call an arborist."
+   ]
   },
   {
    "kind": "close",

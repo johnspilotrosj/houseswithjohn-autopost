@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "House with a pool or hot tub?",
+   "title": "The pool needs its own inspection.",
    "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "What to check before buying a home with a pool or hot tub."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Fun in July, work all year.",
+   "body": "A pool brings upkeep, insurance questions and fencing rules along with it. Check all three before you offer."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Safety",
    "title": "Check the fencing.",
    "body": "Gates, covers and fencing matter, especially with kids."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Inspect it separately.",
+    "Know the upkeep.",
+    "Call your insurer.",
+    "Check the fencing."
+   ]
   },
   {
    "kind": "close",

@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley sellers",
-   "title": "Offer depends on the buyer's home sale?",
+   "title": "Don't say no yet.",
    "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How to weigh an offer that depends on the buyer's home sale."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Contingent offers can still close.",
+   "body": "The offer depends on another sale closing. The details of that sale tell you how much risk you're taking."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Options",
    "title": "Ask about your options.",
    "body": "Talk with your agent about keeping your home on the market."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley sellers",
+   "title": "The short version.",
+   "items": [
+    "Know what it means.",
+    "Ask about their home.",
+    "Set a clear timeline.",
+    "Ask about your options."
+   ]
   },
   {
    "kind": "close",

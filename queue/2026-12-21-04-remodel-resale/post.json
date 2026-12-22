@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley homeowners",
-   "title": "Planning a remodel? Ask about resale first.",
+   "title": "Ask this before the demo.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four resale questions to settle before a remodel."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "You remodel for two people.",
+   "body": "You and the next buyer. A project that fits only you can be hard to get back at sale time."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Your timeline",
    "title": "Know how long you'll stay.",
    "body": "If you'll stay for years, build for you. If you may sell soon, think like a buyer."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley homeowners",
+   "title": "The short version.",
+   "items": [
+    "Pull the permits.",
+    "Fit the street.",
+    "Ask which rooms pay back.",
+    "Know how long you'll stay."
+   ]
   },
   {
    "kind": "close",

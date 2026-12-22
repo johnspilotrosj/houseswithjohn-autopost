@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley sellers",
-   "title": "Gather this paperwork before you list.",
+   "title": "Buyers will ask for this.",
    "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "The paperwork to gather before you list."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Missing papers slow a sale.",
+   "body": "Receipts, warranties and HOA documents answer buyer questions fast. Hunting for them mid-deal adds stress."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Utilities",
    "title": "Utility info.",
    "body": "List providers so the next owner can set up service."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley sellers",
+   "title": "The short version.",
+   "items": [
+    "Warranties and manuals.",
+    "Repair receipts.",
+    "HOA documents.",
+    "Utility info."
+   ]
   },
   {
    "kind": "close",

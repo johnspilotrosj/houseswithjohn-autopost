@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"kind": "cover", "label": "Winter buyer guide", "title": "What a winter showing hides.", "body": "Five things to ask about before you write the offer.", "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg", "focus": [0.5, 0.5]},
+  {"kind": "guide", "label": "Why it matters", "title": "Some things can't be tested in December.", "body": "The inspection still happens. But parts of the house are shut off or covered until spring, and you close before then."},
+  {"kind": "guide", "label": "Roof", "title": "Snow covers the roof.", "body": "If the inspector can't see the shingles, ask the seller for the roof's age and any repair receipts. Then look in the attic for stains."},
+  {"kind": "guide", "label": "Air conditioning", "title": "Nobody runs the AC.", "body": "Most inspectors won't test air conditioning in cold weather because it can damage the unit. Ask for its age and the last service date."},
+  {"kind": "guide", "label": "Sprinklers", "title": "The sprinklers are blown out.", "body": "Irrigation water in the Treasure Valley is off until spring. Ask who winterized the system and whether every zone ran last summer."},
+  {"kind": "guide", "label": "Yard", "title": "The lawn is brown either way.", "body": "Healthy or dead, a dormant lawn looks the same. Ask for summer photos and check where meltwater pools near the foundation."},
+  {"kind": "guide", "label": "Trees", "title": "The trees are bare.", "body": "That view of the neighbor's deck may vanish in June, and so may your afternoon sun. Ask where the summer shade lands."},
+  {"kind": "recap", "label": "Winter buyer guide", "title": "Ask before you offer.", "items": ["Roof: age and repair receipts", "AC: age and last service date", "Sprinklers: who winterized them, did every zone run", "Yard: summer photos", "Trees: where the summer shade lands"]},
+  {"kind": "close", "label": "Buying this winter", "title": "Touring homes this winter?", "body": "Message me “WINTER” and I will send you this list."}
+ ]
+}

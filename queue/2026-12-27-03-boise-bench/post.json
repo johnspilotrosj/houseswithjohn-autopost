@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise Bench buyer guide",
-   "title": "Looking at homes on the Boise Bench?",
+   "title": "Charm, trees and older homes.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "What to look at when touring the Boise Bench."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Older homes ask more questions.",
+   "body": "Age, updates and big trees vary house to house on the Bench. Look at each one closely."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Lots",
    "title": "Compare lot sizes.",
    "body": "Lots vary. Note the yard size and the layout."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise Bench buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Ask about the age.",
+    "Check the trees.",
+    "Look at updates.",
+    "Compare lot sizes."
+   ]
   },
   {
    "kind": "close",

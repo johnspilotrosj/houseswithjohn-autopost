@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley sellers",
-   "title": "Declutter these three rooms first.",
+   "title": "Three rooms do the selling.",
    "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Where to declutter first when the whole house feels like too much."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "You can't do it all at once.",
+   "body": "These rooms show up first in the photos and at the door. Start there and the rest gets easier."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "The rest",
    "title": "Then work room by room.",
    "body": "Box up what you won't need before moving. You'll be packing it anyway."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley sellers",
+   "title": "The short version.",
+   "items": [
+    "Clear the entry.",
+    "Clear the counters.",
+    "Calm the bedroom.",
+    "Then work room by room."
+   ]
   },
   {
    "kind": "close",

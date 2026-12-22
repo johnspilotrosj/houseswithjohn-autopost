@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Check your garage door.",
+   "title": "Your home's biggest moving part.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four garage door checks every owner should do."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "It's heavy and it moves daily.",
+   "body": "The safety features that stop it from closing on something can drift out of adjustment. Test them."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Noise",
    "title": "Listen for trouble.",
    "body": "Grinding or jerking means it's time for a tune-up."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Test auto-reverse.",
+    "Clean the sensors.",
+    "Leave springs to a pro.",
+    "Listen for trouble."
+   ]
   },
   {
    "kind": "close",

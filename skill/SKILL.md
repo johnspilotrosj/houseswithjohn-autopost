@@ -36,9 +36,10 @@ Use [scripts/render.py](scripts/render.py) and the bundled Cormorant Garamond Bo
 
 | Slide kind | Use |
 |---|---|
-| cover | Lead with one feature, buyer question or verified comparison over a scenic Idaho photo. The photo is required. |
+| cover | The hook slide. `title` is a hook of 6 words or fewer that is ambiguous enough to open a question and informative enough to pull the right reader in; `body` is the one-line promise. Always over a scenic Idaho photo. |
 | detail | Put one photo above an ivory caption panel. Describe what the viewer can actually see. |
 | guide | Use an ivory text slide for one decision, verified number, comparison or checklist step. |
+| recap | The screenshot slide: an ivory slide with a title and a numbered `items` list (2 to 6 short lines) that reads with no context. It goes right before the close. |
 | close | Use one proportionate action, centered on charcoal. Example for a listing with details ready to send: “Message me for the floor plan.” |
 
 Write a UTF-8 JSON manifest with a slides list. For the cover, set image to a scenic Idaho photo, or set scene to a file name (without extension) from assets/idaho-covers/, or omit both and set a top-level scene_index to rotate through the library. The renderer refuses a cover without an Idaho photo. See [Idaho cover photos](references/idaho-covers.md) for sourcing and licensing. Provide kind, label, title and optional body. An image path is relative to the manifest; detail requires one. Optional focus is an x/y crop anchor from 0 to 1. For listing credits use the exact attribution in a guide/detail body and caption, or adapt the layout if a source requires other placement. Keep the branded footer separate from listing attribution.
@@ -68,5 +69,6 @@ When this skill runs on a schedule with nobody present, it fills the posting que
 - Post only evergreen buyer, seller and owner education. No listings, prices, rates, market statistics or other facts that need checking.
 - Use only cover photos already in `assets/idaho-covers/` and listed in `credits.csv`. Download nothing.
 - Never repeat the previous post's cover scene. Favor the least recently used photo.
-- Render with `scripts/render.py`. A slide that fails a fit check gets shorter copy, not a smaller font.
+- Since 2026-12-22 every post follows the `/ig-carousel` shape (John: "use this skill everytime you continue to upload thru the meta app"): hook cover, stake, four ideas, recap, one-action close. AUTOPILOT.md step 3 has the rules; the renderer numbers the slides and adds the handle.
+- Build with `scripts/build.py` (it calls the renderer and exports the JPEGs). A slide that fails a fit check gets shorter copy, not a smaller font.
 - Write each post as `queue/<YYYY-MM-DD>-<NN>-<slug>/` with `slides/01.jpg` onward, `caption.txt` and `post.json`.

@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "Check internet and cell service first.",
+   "title": "Zero bars in the kitchen.",
    "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Check internet and cell service before you offer."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The listing won't mention it.",
+   "body": "Service varies street by street and room by room. You find out at the showing or after you move in."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Work",
    "title": "Think about work.",
    "body": "Working from home? Reliable internet may be a must-have."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Look up the address.",
+    "Test every room.",
+    "Ask the neighbors.",
+    "Think about work."
+   ]
   },
   {
    "kind": "close",

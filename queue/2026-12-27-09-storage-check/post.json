@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "Check the storage on every tour.",
+   "title": "Where does everything go?",
    "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Check the storage on every home tour."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Staged homes hide the problem.",
+   "body": "An empty or staged house doesn't show how little closet space there is. Open every door."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Attic",
    "title": "Look for extra space.",
    "body": "Attic, crawlspace or shed space adds up."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Open the closets.",
+    "Find the pantry.",
+    "Check the garage.",
+    "Look for extra space."
+   ]
   },
   {
    "kind": "close",

@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley homeowners",
-   "title": "Clean your dryer vent.",
+   "title": "The lint trap isn't enough.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four signs your dryer vent needs cleaning."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Lint goes past the trap.",
+   "body": "It collects in the vent line, where it slows drying and can become a fire hazard."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Pro",
    "title": "Call a pro for long runs.",
    "body": "Long or hard-to-reach vents are worth a professional cleaning."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley homeowners",
+   "title": "The short version.",
+   "items": [
+    "Clean past the trap.",
+    "Watch drying time.",
+    "Check the outside flap.",
+    "Call a pro for long runs."
+   ]
   },
   {
    "kind": "close",

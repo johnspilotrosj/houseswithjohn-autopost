@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Meridian buyer guide",
-   "title": "Compare two neighborhoods side by side.",
+   "title": "Two neighborhoods. One sheet of paper.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How to compare them side by side."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Feelings blur after a few tours.",
+   "body": "Writing down the drive, the parks, the HOA rules and the lot sizes makes the choice clearer."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Lots",
    "title": "Compare lot sizes.",
    "body": "Similar homes can sit on very different lots."
+  },
+  {
+   "kind": "recap",
+   "label": "Meridian buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Time the drive.",
+    "Find the parks.",
+    "Compare HOA rules.",
+    "Compare lot sizes."
+   ]
   },
   {
    "kind": "close",

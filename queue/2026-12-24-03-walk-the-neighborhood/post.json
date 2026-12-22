@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Meridian buyer guide",
-   "title": "Walk the neighborhood before you offer.",
+   "title": "You're buying the street too.",
    "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to do on foot before you write the offer."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The house is only part of it.",
+   "body": "You can remodel a kitchen. You can't remodel the traffic, the neighbors or the walk to the park."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Night",
    "title": "Come back after dark.",
    "body": "Check lighting, parking and how lively it gets at night."
+  },
+  {
+   "kind": "recap",
+   "label": "Meridian buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Say hello.",
+    "Walk the route.",
+    "Watch the traffic.",
+    "Come back after dark."
+   ]
   },
   {
    "kind": "close",

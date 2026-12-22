@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "First-time buyers",
-   "title": "Wish list or must-have list?",
+   "title": "No house checks every box.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How to sort a wish list from a must-have list."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Every buyer trades something.",
+   "body": "Deciding what you can't give up before you tour keeps you from deciding it in a driveway."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Share",
    "title": "Share it with your agent.",
    "body": "A clear list means fewer wasted tours and faster decisions."
+  },
+  {
+   "kind": "recap",
+   "label": "First-time buyers",
+   "title": "The short version.",
+   "items": [
+    "Make two lists.",
+    "Rank each list.",
+    "Compare with your partner.",
+    "Share it with your agent."
+   ]
   },
   {
    "kind": "close",

@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Test your smoke and CO alarms.",
+   "title": "Yours might be expired.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four quick checks for smoke and CO alarms."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Alarms wear out.",
+   "body": "Each one has a manufacture date on the back. Past its lifespan it should be replaced, even if it still beeps."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Placement",
    "title": "Cover every level.",
    "body": "Make sure each floor and sleeping area has the alarms it needs."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Test them monthly.",
+    "Change the batteries.",
+    "Check the date.",
+    "Cover every level."
+   ]
   },
   {
    "kind": "close",

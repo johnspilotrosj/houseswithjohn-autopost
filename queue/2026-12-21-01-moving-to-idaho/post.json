@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Moving to Idaho",
-   "title": "Moving to Idaho from out of state?",
+   "title": "Don't trust one visit.",
    "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four ways to make a move to Idaho easier."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "One trip shows one season.",
+   "body": "Idaho in July and Idaho in January are different places to live. See both before you pick a house."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Remote help",
    "title": "Use video tours.",
    "body": "Your agent can walk homes on video so you can narrow the list before you fly in."
+  },
+  {
+   "kind": "recap",
+   "label": "Moving to Idaho",
+   "title": "The short version.",
+   "items": [
+    "Visit in two seasons.",
+    "Test the commute.",
+    "Consider renting first.",
+    "Use video tours."
+   ]
   },
   {
    "kind": "close",

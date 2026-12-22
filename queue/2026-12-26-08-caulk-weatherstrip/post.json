@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Seal the drafts this weekend.",
+   "title": "Feel that draft?",
    "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four places to seal this weekend."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Small gaps add up.",
+   "body": "Air leaks around windows and doors make the furnace work harder. Most take a tube of caulk to fix."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Test",
    "title": "Find drafts.",
    "body": "On a windy day, hold your hand near doors and windows."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Caulk the windows.",
+    "Replace weatherstripping.",
+    "Check tubs and showers.",
+    "Find drafts."
+   ]
   },
   {
    "kind": "close",

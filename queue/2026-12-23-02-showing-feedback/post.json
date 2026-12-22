@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley sellers",
-   "title": "What to do with showing feedback.",
+   "title": "Buyers are telling you something.",
    "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How to sort useful showing feedback from noise."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "One comment is an opinion.",
+   "body": "The same comment from several buyers is information. That's the feedback worth acting on."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Adjust",
    "title": "Adjust with your agent.",
    "body": "Decide together what to change and when to review again."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley sellers",
+   "title": "The short version.",
+   "items": [
+    "Look for patterns.",
+    "Separate price from condition.",
+    "Fix the easy things.",
+    "Adjust with your agent."
+   ]
   },
   {
    "kind": "close",

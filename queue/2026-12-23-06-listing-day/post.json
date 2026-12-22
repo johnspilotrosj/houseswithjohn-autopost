@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise sellers",
-   "title": "Pick your listing day on purpose.",
+   "title": "Your listing has a launch day.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How to pick the day your home hits the market."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The first days draw the most eyes.",
+   "body": "New listings tend to get the most attention right away. Be ready before yours goes live."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Weekend",
    "title": "Make the first weekend count.",
    "body": "Keep the house ready. The first weekend often brings the most interest."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise sellers",
+   "title": "The short version.",
+   "items": [
+    "Launch on a weekday.",
+    "Photos ready first.",
+    "Plan for showings.",
+    "Make the first weekend count."
+   ]
   },
   {
    "kind": "close",

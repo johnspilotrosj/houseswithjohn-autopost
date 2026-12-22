@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Eagle buyer guide",
-   "title": "How does the floor plan flow?",
+   "title": "Walk it like a Tuesday.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to notice about a floor plan on tour."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Layout is hard to change.",
+   "body": "You can repaint and refloor. Moving the laundry or the bedrooms is a remodel. Walk your normal day through the house."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Entry",
    "title": "Walk in from the garage.",
    "body": "Where do groceries, shoes and bags land?"
+  },
+  {
+   "kind": "recap",
+   "label": "Eagle buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Check sight lines.",
+    "Note bedroom placement.",
+    "Find the laundry.",
+    "Walk in from the garage."
+   ]
   },
   {
    "kind": "close",

@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley homeowners",
-   "title": "Make a snow removal plan.",
+   "title": "Before the first snow.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to sort out for snow removal."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "A storm is a bad time to plan.",
+   "body": "Shovels and ice melt are easier to find before a storm than during one. Sort it out while the driveway is dry."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Away",
    "title": "Plan for when you travel.",
    "body": "Ask a neighbor or hire help while you're away."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley homeowners",
+   "title": "The short version.",
+   "items": [
+    "Have a shovel ready.",
+    "Choose ice melt carefully.",
+    "Clear the sidewalks.",
+    "Plan for when you travel."
+   ]
   },
   {
    "kind": "close",

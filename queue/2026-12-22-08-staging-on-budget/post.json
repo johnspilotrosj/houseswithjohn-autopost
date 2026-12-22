@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise sellers",
-   "title": "Staging on a budget.",
+   "title": "Staging can cost almost nothing.",
    "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four low-cost changes buyers notice."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "You don't need a designer.",
+   "body": "Most staging is taking things away and fixing the light. You can do it in a weekend."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Life",
    "title": "Add one plant.",
    "body": "A healthy plant or fresh flowers bring a room to life."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise sellers",
+   "title": "The short version.",
+   "items": [
+    "Take pieces out.",
+    "Swap the bulbs.",
+    "Hang fresh towels.",
+    "Add one plant."
+   ]
   },
   {
    "kind": "close",

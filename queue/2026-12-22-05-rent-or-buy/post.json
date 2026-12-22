@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "Rent or buy? Ask yourself this.",
+   "title": "It isn't about the payment.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four honest questions for deciding to rent or buy."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The math is only half.",
+   "body": "How long you'll stay, your savings and how you like to live matter as much as the monthly number."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Upkeep",
    "title": "Ready to fix things?",
    "body": "Owners handle repairs and yard work. Renters call the landlord."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley buyer guide",
+   "title": "The short version.",
+   "items": [
+    "How long will you stay?",
+    "Do you have a cushion?",
+    "How much freedom do you need?",
+    "Ready to fix things?"
+   ]
   },
   {
    "kind": "close",

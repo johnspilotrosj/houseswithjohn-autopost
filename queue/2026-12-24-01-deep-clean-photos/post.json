@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Eagle sellers",
-   "title": "Deep clean before photo day.",
+   "title": "The camera sees everything.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four spots most sellers miss before photo day."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Photos are the first showing.",
+   "body": "Buyers zoom in. Smudged windows and dusty fixtures show up in the listing long before anyone visits."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Fixtures",
    "title": "Dust the light fixtures.",
    "body": "Clean fixtures and fresh bulbs make every room brighter."
+  },
+  {
+   "kind": "recap",
+   "label": "Eagle sellers",
+   "title": "The short version.",
+   "items": [
+    "Wash the windows.",
+    "Wipe baseboards.",
+    "Scrub the grout.",
+    "Dust the light fixtures."
+   ]
   },
   {
    "kind": "close",

@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Garden City buyer guide",
-   "title": "Buying on a mixed-use street?",
+   "title": "Know what's next door.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four questions before buying on a mixed-use street in Garden City."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The street can change.",
+   "body": "Homes sit beside shops, studios and workshops here. Zoning tells you what could open next to you."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Noise",
    "title": "Visit at different times.",
    "body": "Check weekday mornings and weekend nights."
+  },
+  {
+   "kind": "recap",
+   "label": "Garden City buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Know your neighbors.",
+    "Check the zoning.",
+    "Find the paths.",
+    "Visit at different times."
+   ]
   },
   {
    "kind": "close",

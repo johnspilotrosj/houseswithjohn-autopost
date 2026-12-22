@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Review your home insurance once a year.",
+   "title": "Twenty minutes, once a year.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "What to check on your home insurance policy."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Your house changed. Did the policy?",
+   "body": "Rebuild costs, upgrades and what you own all shift over time. The policy only keeps up if you update it."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Belongings",
    "title": "List what you own.",
    "body": "Walk through with your phone and record each room. Save it off-site."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Check the rebuild amount.",
+    "Know your deductible.",
+    "Report what you changed.",
+    "List what you own."
+   ]
   },
   {
    "kind": "close",

@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley sellers",
-   "title": "Pack early. Pack smart.",
+   "title": "Pack before you list.",
    "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How packing early helps your home sell."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Emptier rooms look bigger.",
+   "body": "Every box that leaves before photo day makes the rooms read larger, and it's packing you have to do anyway."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Essentials",
    "title": "Pack a first-night box.",
    "body": "Sheets, chargers, toiletries and tools in one box."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley sellers",
+   "title": "The short version.",
+   "items": [
+    "Start with off-season items.",
+    "Label by room.",
+    "Use storage if needed.",
+    "Pack a first-night box."
+   ]
   },
   {
    "kind": "close",

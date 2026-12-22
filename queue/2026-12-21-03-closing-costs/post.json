@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "First-time buyers",
-   "title": "What is in your closing costs?",
+   "title": "The down payment isn't all.",
    "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "What goes into your closing costs, line by line."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Cash to close is the real number.",
+   "body": "Loan fees, title fees and prepaid items come on top of the down payment. Know the total before you shop."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Cash to close",
    "title": "Know your cash to close.",
    "body": "Your closing disclosure shows the final amount. Review it before closing day."
+  },
+  {
+   "kind": "recap",
+   "label": "First-time buyers",
+   "title": "The short version.",
+   "items": [
+    "Loan fees.",
+    "Title and escrow fees.",
+    "Prepaid items.",
+    "Know your cash to close."
+   ]
   },
   {
    "kind": "close",

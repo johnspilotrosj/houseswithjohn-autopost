@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "Train, freeway or flight path nearby?",
+   "title": "Quiet showing. Loud street?",
    "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four noise checks before you make an offer."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Showings happen at quiet hours.",
+   "body": "Trains, traffic and flights run on their own schedule. One midday visit won't tell you what 6 am sounds like."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Times",
    "title": "Visit at different hours.",
    "body": "Noise changes with the time of day."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Listen for traffic.",
+    "Check for rail lines.",
+    "Look up flight paths.",
+    "Visit at different hours."
+   ]
   },
   {
    "kind": "close",

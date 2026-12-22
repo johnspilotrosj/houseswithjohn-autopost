@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise homeowners",
-   "title": "Clean the gutters before winter.",
+   "title": "Winter starts at the roofline.",
    "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four gutter checks while the weather is mild."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Water has to go somewhere.",
+   "body": "When gutters clog, meltwater spills beside the foundation or backs up at the roof edge. Both are avoidable."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Drips",
    "title": "Look for drips.",
    "body": "On the next rain, walk around the house and look for leaks at seams and corners."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise homeowners",
+   "title": "The short version.",
+   "items": [
+    "Clear the leaves.",
+    "Check the slope.",
+    "Extend the downspouts.",
+    "Look for drips."
+   ]
   },
   {
    "kind": "close",

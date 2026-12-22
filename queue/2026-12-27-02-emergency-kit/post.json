@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Build a home emergency kit.",
+   "title": "When the power goes out.",
    "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things every Idaho home should have ready."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Storms don't schedule.",
+   "body": "An outage is easier with supplies already in one place. Build the kit on a calm day."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Contacts",
    "title": "A contact list.",
    "body": "Write down numbers in case your phone dies."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Flashlights.",
+    "Water and food.",
+    "First aid kit.",
+    "A contact list."
+   ]
   },
   {
    "kind": "close",

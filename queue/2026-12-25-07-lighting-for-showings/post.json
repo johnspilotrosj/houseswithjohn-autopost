@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise sellers",
-   "title": "Light it up for showings.",
+   "title": "Dark rooms look smaller.",
    "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four lighting fixes before a showing."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Light changes how big a room feels.",
+   "body": "Buyers read a bright room as bigger and cleaner. Most of the fix is bulbs and blinds."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Dark corners",
    "title": "Fix dark corners.",
    "body": "Add a lamp to any room that feels dim."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise sellers",
+   "title": "The short version.",
+   "items": [
+    "Turn on every light.",
+    "Match the bulbs.",
+    "Open the blinds.",
+    "Fix dark corners."
+   ]
   },
   {
    "kind": "close",

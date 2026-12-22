@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Star and Middleton buyers",
-   "title": "Buying in a growing area? Ask this.",
+   "title": "That empty field has plans.",
    "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four questions to ask when buying in Star or Middleton."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Growing areas keep changing.",
+   "body": "New roads, schools and stores can arrive after you do. Ask what's planned around the house."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Build-out",
    "title": "Ask what's planned.",
    "body": "Find out what's planned for the empty land nearby."
+  },
+  {
+   "kind": "recap",
+   "label": "Star and Middleton buyers",
+   "title": "The short version.",
+   "items": [
+    "Ask about new roads.",
+    "Check school plans.",
+    "Find the nearest stores.",
+    "Ask what's planned."
+   ]
   },
   {
    "kind": "close",

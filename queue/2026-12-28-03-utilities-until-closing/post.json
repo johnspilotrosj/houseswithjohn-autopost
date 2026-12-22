@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Idaho sellers",
-   "title": "Keep the utilities on until closing.",
+   "title": "Don't cancel anything yet.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Why the utilities stay on until closing."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The house still has visitors.",
+   "body": "Inspectors, appraisers and the buyer's final walk-through all need power, water and heat."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Transfer",
    "title": "Set the transfer date.",
    "body": "Schedule shutoff for the day after closing."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho sellers",
+   "title": "The short version.",
+   "items": [
+    "Inspectors need power.",
+    "Appraisers need access.",
+    "Buyers check everything.",
+    "Set the transfer date."
+   ]
   },
   {
    "kind": "close",

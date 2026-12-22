@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise homeowners",
-   "title": "Is your bathroom fan doing its job?",
+   "title": "Does your fan actually work?",
    "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four quick checks for your bathroom fan."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Noise isn't airflow.",
+   "body": "A fan can hum along and move almost no air. Moisture that stays ends up in walls and ceilings."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Test",
    "title": "Try the tissue test.",
    "body": "Hold a tissue near the fan. It should pull it up."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise homeowners",
+   "title": "The short version.",
+   "items": [
+    "Run it every shower.",
+    "Check where it vents.",
+    "Look for mold.",
+    "Try the tissue test."
+   ]
   },
   {
    "kind": "close",

@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise buyer guide",
-   "title": "Is a sewer scope worth it?",
+   "title": "The inspection skips this pipe.",
    "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "When a sewer scope is worth the extra step."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Most inspections stop at the house.",
+   "body": "The line from the house to the street usually isn't included. A camera scope is a separate job."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Timing",
    "title": "Schedule it early.",
    "body": "Book it during your inspection period so you have time to respond."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Age matters.",
+    "Big trees, big roots.",
+    "What it finds.",
+    "Schedule it early."
+   ]
   },
   {
    "kind": "close",

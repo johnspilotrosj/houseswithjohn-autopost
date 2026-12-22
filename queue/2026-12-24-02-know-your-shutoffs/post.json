@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "New Idaho homeowners",
-   "title": "Know where your shutoffs are.",
+   "title": "Find these before the flood.",
    "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Where your water, gas and power shut off."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "A leak won't wait for you.",
+   "body": "Knowing where the main valve is turns a burst pipe from a disaster into a mess. Find it this week."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Label",
    "title": "Label everything.",
    "body": "Tag each shutoff and show everyone in the house."
+  },
+  {
+   "kind": "recap",
+   "label": "New Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Find the water main.",
+    "Find the gas shutoff.",
+    "Find the panel.",
+    "Label everything."
+   ]
   },
   {
    "kind": "close",

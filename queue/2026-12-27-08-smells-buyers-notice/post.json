@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Caldwell sellers",
-   "title": "What does your home smell like?",
+   "title": "You can't smell your house.",
    "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four ways to keep it fresh for showings."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Buyers notice in seconds.",
+   "body": "You stopped noticing your home's smell long ago. A buyer notices it at the front door."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Candles",
    "title": "Go easy on scents.",
    "body": "Heavy candles can make buyers wonder what's being covered."
+  },
+  {
+   "kind": "recap",
+   "label": "Caldwell sellers",
+   "title": "The short version.",
+   "items": [
+    "Clean pet areas.",
+    "Skip strong cooking.",
+    "Open windows.",
+    "Go easy on scents."
+   ]
   },
   {
    "kind": "close",

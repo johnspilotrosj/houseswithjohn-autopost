@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "New Idaho homeowners",
-   "title": "Set up a home maintenance budget.",
+   "title": "The repair fund you'll need.",
    "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "A simple way to budget for home maintenance."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Something will wear out.",
+   "body": "Roofs, furnaces and water heaters all have a lifespan. Money set aside ahead of time turns a crisis into an errand."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Separate",
    "title": "Keep it separate.",
    "body": "A separate account makes it easier to leave alone."
+  },
+  {
+   "kind": "recap",
+   "label": "New Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Set aside money monthly.",
+    "Track what you spend.",
+    "List the big ones.",
+    "Keep it separate."
+   ]
   },
   {
    "kind": "close",

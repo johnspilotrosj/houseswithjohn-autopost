@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Idaho sellers",
-   "title": "What to leave for the next owner.",
+   "title": "The last thing buyers remember.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to leave behind for the next owner."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The hand-off is part of the sale.",
+   "body": "The buyer's first week in the house goes easier with a few things from you. None of it costs you anything."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Contacts",
    "title": "Share your service contacts.",
    "body": "The plumber, HVAC tech and lawn service you trust help the new owner start well."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho sellers",
+   "title": "The short version.",
+   "items": [
+    "Leave appliance manuals.",
+    "Write down the codes.",
+    "Label the paint.",
+    "Share your service contacts."
+   ]
   },
   {
    "kind": "close",

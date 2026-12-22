@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise sellers",
-   "title": "Keep it show-ready while you live there.",
+   "title": "Ten minutes before every showing.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "A daily routine for living in a home that's for sale."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Showings come on short notice.",
+   "body": "A routine beats a scramble. Small daily habits keep the house ready without taking over your life."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Kitchen",
    "title": "Clean as you cook.",
    "body": "A clean sink and clear counters matter most."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise sellers",
+   "title": "The short version.",
+   "items": [
+    "Do a ten-minute reset.",
+    "Use a grab bin.",
+    "Stay ahead of laundry.",
+    "Clean as you cook."
+   ]
   },
   {
    "kind": "close",

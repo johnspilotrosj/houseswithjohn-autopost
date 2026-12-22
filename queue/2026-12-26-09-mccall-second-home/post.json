@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "McCall buyer guide",
-   "title": "Buying a second home in McCall?",
+   "title": "The cabin dream has fine print.",
    "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four questions before buying a second home in McCall."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "You won't be there most days.",
+   "body": "Snow, upkeep and rental rules still apply while you're away. Plan for the weeks you're not at the cabin."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Access",
    "title": "Check winter access.",
    "body": "Make sure you can get there when you want to go."
+  },
+  {
+   "kind": "recap",
+   "label": "McCall buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Decide how you'll use it.",
+    "Check rental rules.",
+    "Plan for upkeep from afar.",
+    "Check winter access."
+   ]
   },
   {
    "kind": "close",

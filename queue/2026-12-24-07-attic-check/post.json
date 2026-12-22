@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise homeowners",
-   "title": "Look in your attic once a year.",
+   "title": "Look up once a year.",
    "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things your attic can tell you about your house."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Problems start where nobody looks.",
+   "body": "Damp insulation, blocked vents and pests show up in the attic well before they show up in a ceiling."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Pests",
    "title": "Look for visitors.",
    "body": "Droppings or nesting material mean it's time to call a pro."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise homeowners",
+   "title": "The short version.",
+   "items": [
+    "Look for gaps.",
+    "Check for frost or damp.",
+    "Keep vents clear.",
+    "Look for visitors."
+   ]
   },
   {
    "kind": "close",

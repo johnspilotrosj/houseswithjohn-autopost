@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "Which way does the house face?",
+   "title": "Which way does it face?",
    "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How a home's direction changes light, heat and the yard."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The sun doesn't move for you.",
+   "body": "The direction the windows face decides which rooms are bright, which are hot and where snow lingers."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Yard",
    "title": "Check the yard.",
    "body": "Where's the shade? Think about gardens and patios."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Note the window direction.",
+    "Think about summer heat.",
+    "Think about winter sun.",
+    "Check the yard."
+   ]
   },
   {
    "kind": "close",

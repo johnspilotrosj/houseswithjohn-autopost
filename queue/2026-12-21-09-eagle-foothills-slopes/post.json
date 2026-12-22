@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Eagle buyer guide",
-   "title": "Foothills home? Check the driveway.",
+   "title": "The view isn't the hard part.",
    "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to check on a hillside home in Eagle."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "July hides the hard days.",
+   "body": "A steep driveway, runoff and wind all show up in other seasons. Picture the house in January before you offer."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Wind",
    "title": "Ask about wind.",
    "body": "Hilltop lots can get more wind. Look at fences, trees and patio covers."
+  },
+  {
+   "kind": "recap",
+   "label": "Eagle buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Picture it in snow.",
+    "Follow the water.",
+    "Check every window.",
+    "Ask about wind."
+   ]
   },
   {
    "kind": "close",

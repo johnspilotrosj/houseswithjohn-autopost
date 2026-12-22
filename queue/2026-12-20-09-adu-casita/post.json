@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley homeowners",
-   "title": "Thinking about an ADU or casita?",
+   "title": "Your backyard has rules.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to check before you build an ADU or casita."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "The plans come last.",
+   "body": "Zoning, permits, utilities and HOA rules decide what you can build. Check them before you pay for drawings."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "HOA",
    "title": "Read your HOA rules.",
    "body": "Even if the city allows it, the HOA may not. Check the CC&Rs first."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley homeowners",
+   "title": "The short version.",
+   "items": [
+    "Check what zoning allows.",
+    "Plan for permits.",
+    "Think about utilities.",
+    "Read your HOA rules."
+   ]
   },
   {
    "kind": "close",

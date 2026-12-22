@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Caldwell buyer guide",
-   "title": "Older neighborhood or new subdivision?",
+   "title": "Big trees or new everything?",
    "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "How to compare older Caldwell neighborhoods with new subdivisions."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Same town, two ways to live.",
+   "body": "Lot size, upkeep and the feel of the street differ more than the price tags suggest. Tour both."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Character",
    "title": "Pick your style.",
    "body": "Walk both. Notice which one actually feels like home."
+  },
+  {
+   "kind": "recap",
+   "label": "Caldwell buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Compare the lots.",
+    "Mature trees or new ones?",
+    "Weigh the upkeep.",
+    "Pick your style."
+   ]
   },
   {
    "kind": "close",

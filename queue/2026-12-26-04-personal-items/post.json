@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Eagle sellers",
-   "title": "Put these away before showings.",
+   "title": "Strangers are coming over.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to put away before every showing."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Buyers open doors.",
+   "body": "They look in closets and cabinets, as they should. Put private and valuable things out of reach first."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Paperwork",
    "title": "Mail and paperwork.",
    "body": "Bills and documents have personal details. Put them away."
+  },
+  {
+   "kind": "recap",
+   "label": "Eagle sellers",
+   "title": "The short version.",
+   "items": [
+    "Family photos.",
+    "Valuables.",
+    "Medications.",
+    "Mail and paperwork."
+   ]
   },
   {
    "kind": "close",

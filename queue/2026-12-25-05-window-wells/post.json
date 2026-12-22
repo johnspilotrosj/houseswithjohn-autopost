@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise homeowners",
-   "title": "Window wells and basement moisture.",
+   "title": "Where basements let water in.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four window well checks for a dry basement."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Wells collect what falls in.",
+   "body": "Leaves, snow and runoff end up against the glass. Keeping them clear and drained protects the basement."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Inside",
    "title": "Look for signs inside.",
    "body": "Stains, musty smells or damp walls mean it's time to investigate."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise homeowners",
+   "title": "The short version.",
+   "items": [
+    "Clear the wells.",
+    "Consider covers.",
+    "Check the soil slope.",
+    "Look for signs inside."
+   ]
   },
   {
    "kind": "close",

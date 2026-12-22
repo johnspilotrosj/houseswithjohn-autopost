@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise sellers",
-   "title": "What should your listing say?",
+   "title": "Words that get the showing.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "What your listing description should highlight."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Photos get the click.",
+   "body": "The description gets the visit. It should tell buyers what the photos can't."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Location",
    "title": "Name what's nearby.",
    "body": "Parks, trails or paths buyers would love."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise sellers",
+   "title": "The short version.",
+   "items": [
+    "Highlight updates.",
+    "Describe the layout.",
+    "Mention the light.",
+    "Name what's nearby."
+   ]
   },
   {
    "kind": "close",

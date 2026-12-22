@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Nampa and Caldwell buyers",
-   "title": "Older home? Check these four things.",
+   "title": "Charm comes with homework.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to check on an older home in Nampa or Caldwell."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Old homes hide the costly parts.",
+   "body": "Wiring, sewer lines and foundations sit out of sight. Check them during your inspection period."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Windows",
    "title": "Check the windows.",
    "body": "Old windows may be drafty or hard to open. Note what's original."
+  },
+  {
+   "kind": "recap",
+   "label": "Nampa and Caldwell buyers",
+   "title": "The short version.",
+   "items": [
+    "Look at the panel.",
+    "Scope the sewer line.",
+    "Check the foundation.",
+    "Check the windows."
+   ]
   },
   {
    "kind": "close",

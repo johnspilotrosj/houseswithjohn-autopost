@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Treasure Valley homeowners",
-   "title": "Water heater basics.",
+   "title": "The tank nobody checks.",
    "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four water heater basics every owner should know."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "It works until it doesn't.",
+   "body": "A water heater gives a few warnings before it fails. You only see them if you look."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Warning signs",
    "title": "Watch for trouble.",
    "body": "Rust-colored water, rumbling or a damp floor mean it's time to call."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley homeowners",
+   "title": "The short version.",
+   "items": [
+    "Check the label.",
+    "Drain the sediment.",
+    "Find the relief valve.",
+    "Watch for trouble."
+   ]
   },
   {
    "kind": "close",

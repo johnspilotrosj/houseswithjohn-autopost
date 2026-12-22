@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Meridian sellers",
-   "title": "Get the yard ready to sell.",
+   "title": "Sold from the curb.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four yard jobs to finish before you list."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Buyers decide early.",
+   "body": "They form an opinion before they reach the front door. The yard is the first thing they see."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Entry",
    "title": "Brighten the entry.",
    "body": "A clean door, mat and pot of flowers go a long way."
+  },
+  {
+   "kind": "recap",
+   "label": "Meridian sellers",
+   "title": "The short version.",
+   "items": [
+    "Mow and edge.",
+    "Refresh the beds.",
+    "Trim back from the house.",
+    "Brighten the entry."
+   ]
   },
   {
    "kind": "close",

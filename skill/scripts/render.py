@@ -202,10 +202,35 @@ def photo(slide, base, size, path=None):
         return ImageOps.fit(ImageOps.exif_transpose(source).convert("RGB"),size,
                             method=Image.Resampling.LANCZOS,centering=focus)
 
-def render(s, base, manifest=None):
+HANDLE = "@houseswithjohn"
+
+def corner(draw, index, total):
+    """Handle and slide number, top right of a text slide: screenshots travel without the
+    profile, and a visible count ("3/8") shows the reader where the end is."""
+    face_ = font(32)
+    text = f"{HANDLE}   {index}/{total}" if index and total else HANDLE
+    draw.text((W - M, 118 + face_.getmetrics()[0]), text, font=face_, fill=DEEP, anchor="rs")
+
+def recap(draw, y, items):
+    """Numbered list for the screenshot slide: gold numeral, hanging indent, one item per row."""
+    face_, lead, gap, indent = font(50), 60, 22, 70
+    if not 2 <= len(items) <= 6:
+        raise ValueError("A recap takes 2 to 6 items")
+    for n, item in enumerate(items, 1):
+        lines = wrap(draw, item.strip(), face_, W - 2*M - indent)
+        if len(lines) > 2:
+            raise ValueError("Shorten this recap item to two lines: " + item)
+        draw.text((M, y + face_.getmetrics()[0]), f"{n}.", font=face_, fill=DEEP, anchor="ls")
+        for line in lines:
+            draw.text((M + indent, y + face_.getmetrics()[0]), line, font=face_, fill=INK, anchor="ls")
+            y += lead
+        y += gap
+    return y - gap
+
+def render(s, base, manifest=None, index=None, total=None):
     manifest=manifest or {}
     kind=s["kind"]
-    if kind not in {"cover","detail","guide","close"}:
+    if kind not in {"cover","detail","guide","recap","close"}:
         raise ValueError("Unknown slide kind: "+kind)
     title=s["title"].strip()
     if not title:
@@ -242,6 +267,15 @@ def render(s, base, manifest=None):
         d.line((M,y+34,W-M,y+34),fill=RULE,width=2)
         end=block(d,(M,y+83),body,54,W-2*M,7,INK,68)
         if end>1118:raise ValueError("Shorten this guide or split it across two slides")
+        corner(d,index,total)
+    elif kind=="recap":
+        d.line((M,213,M+95,213),fill=GOLD,width=3)
+        eyebrow(d,label,M,253,DEEP)
+        y=block(d,(M,358),title,86,W-2*M,2,INK,94)
+        d.line((M,y+34,W-M,y+34),fill=RULE,width=2)
+        end=recap(d,y+80,s.get("items") or [])
+        if end>1124:raise ValueError("Shorten the recap: fewer or shorter items")
+        corner(d,index,total)
     else:
         eyebrow(d,label,0,332,PALE,True)
         y=block(d,(M,442),title,90,W-2*M,3,IVORY,98,"center")
@@ -269,7 +303,7 @@ def main():
         dest.mkdir()
         for i,s in enumerate(slides,1):
             try:
-                render(s,args.manifest.parent,manifest).save(dest/f"{i:02}.png")
+                render(s,args.manifest.parent,manifest,i,len(slides)).save(dest/f"{i:02}.png")
             except (KeyError,TypeError,ValueError,OSError) as err:
                 parser.error(f"Slide {i}: {err}")
         dest.rename(args.output)

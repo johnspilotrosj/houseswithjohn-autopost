@@ -3,12 +3,19 @@
   {
    "kind": "cover",
    "label": "Boise homeowners",
-   "title": "Your spring walk-around.",
+   "title": "What winter did to it.",
    "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
    "focus": [
     0.5,
     0.5
-   ]
+   ],
+   "body": "Four things to check outside your house this spring."
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Winter leaves marks.",
+   "body": "Snow, ice and wind loosen things you can't see from the couch. One lap around the house finds most of it."
   },
   {
    "kind": "guide",
@@ -33,6 +40,17 @@
    "label": "Yard",
    "title": "Sprinklers and fence.",
    "body": "Look for broken heads, leaks and loose fence boards."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise homeowners",
+   "title": "The short version.",
+   "items": [
+    "Scan the roof.",
+    "Check the siding.",
+    "Check the grading.",
+    "Sprinklers and fence."
+   ]
   },
   {
    "kind": "close",
