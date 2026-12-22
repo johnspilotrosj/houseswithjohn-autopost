@@ -133,20 +133,57 @@ def cross(draw, cx, cy, r, color, width=2):
     draw.line((cx - r, cy - r, cx + r, cy + r), fill=color, width=width)
     draw.line((cx - r, cy + r, cx + r, cy - r), fill=color, width=width)
 
-def footer(im, draw, dark):
+# Footer people: (headshot file stem, name, phone). John's number is the one on spilotrosrealty.com,
+# Andrew's the one on his card. Headshots are assets/collab/headshot-<stem>.jpg (square).
+PEOPLE = [("john", "John Spilotros", "(215) 859-3267"), ("andrew", "Andrew Holt", "(208) 972-4296")]
+FACE, FACE_GAP, MARK, NAME_PX, PHONE_PX = 92, 18, 44, 37, 31
+
+def face(who, size):
+    k = 4
+    with Image.open(COLLAB / f"headshot-{who}.jpg") as src:
+        im = src.convert("RGB").resize((size, size), Image.Resampling.LANCZOS)
+    mask = Image.new("L", (size*k, size*k), 0)
+    ImageDraw.Draw(mask).ellipse((0, 0, size*k - 1, size*k - 1), fill=255)
+    return im, mask.resize((size, size), Image.Resampling.LANCZOS)
+
+def ring(im, x, y, size, color, width=2):
+    k = 4
+    layer = Image.new("L", ((size + 8)*k, (size + 8)*k), 0)
+    ImageDraw.Draw(layer).ellipse((2*k, 2*k, (size + 6)*k, (size + 6)*k), outline=255, width=width*k)
+    layer = layer.resize((size + 8, size + 8), Image.Resampling.LANCZOS)
+    im.paste(Image.new("RGB", layer.size, color), (x - 4, y - 4), layer)
+
+def person_width(draw, name, phone, mark_w):
+    return FACE + FACE_GAP + max(mark_w + 12 + draw.textlength(name, font=font(NAME_PX)),
+                                 draw.textlength(phone, font=font(PHONE_PX)))
+
+def person(im, draw, x, y, who, name, phone, dark):
+    """Round headshot, then the person's mark and name over their phone number."""
     color = IVORY if dark else INK
+    photo_, mask = face(who, FACE)
+    im.paste(photo_, (x, y), mask)
+    ring(im, x, y, FACE, GOLD)
+    tx = x + FACE + FACE_GAP
+    if who == "john":
+        logo(im, tx, y + 2, MARK, color, GOLD); mw = MARK
+    else:
+        mark = holt("mark", dark, MARK - 2); im.paste(mark, (tx, y + 3), mark); mw = mark.width
+    draw.text((tx + mw + 12, y + 6), name, font=font(NAME_PX), fill=color, anchor="lt")
+    draw.text((tx, y + 56), phone, font=font(PHONE_PX), fill=PALE if dark else DEEP, anchor="lt")
+
+def footer(im, draw, dark):
     draw.line((M,1150,W-M,1150),fill=GOLD if dark else RULE,width=2)
-    y, face = 1178, font(39)
-    logo(im, M, y, 64, color, GOLD)
-    draw.text((M+80,y+14),"John Spilotros",font=face,fill=color,anchor="lt")
-    left_end = M + 80 + draw.textlength("John Spilotros", font=face)
-    nx = W - M - draw.textlength("Andrew Holt", font=face)
-    draw.text((nx,y+14),"Andrew Holt",font=face,fill=color,anchor="lt")
-    mark = holt("mark", dark, 62)
-    mx = round(nx - 18 - mark.width)
-    im.paste(mark, (mx, y+1), mark)
-    cross(draw, (left_end + mx) / 2, y + 33, 9, GOLD)
-    eyebrow(draw, "Keller Williams Realty Boise", 0, 1268, PALE if dark else DEEP, True)
+    y = 1172
+    (w1, n1, p1), (w2, n2, p2) = PEOPLE
+    bw1 = person_width(draw, n1, p1, MARK)
+    bw2 = person_width(draw, n2, p2, holt("mark", dark, MARK - 2).width)
+    x2 = round(W - M - bw2)
+    if M + bw1 + 40 > x2:
+        raise ValueError("Footer names or numbers are too long to sit side by side")
+    person(im, draw, M, y, w1, n1, p1, dark)
+    person(im, draw, x2, y, w2, n2, p2, dark)
+    cross(draw, (M + bw1 + x2) / 2, y + FACE / 2, 9, GOLD)
+    eyebrow(draw, "Keller Williams Realty Boise", 0, 1282, PALE if dark else DEEP, True)
 
 def close_marks(im, draw):
     """Both logos as a sign-off above the closing question."""
