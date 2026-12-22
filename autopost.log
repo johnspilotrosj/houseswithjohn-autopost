@@ -170,3 +170,5 @@ Published 2026-12-20-03-buy-while-owning: https://www.instagram.com/p/DhOovkjEsk
 Collaboration invite sent to @theholtrealtygroup
 Published 2026-12-20-04-after-closing-plans: https://www.instagram.com/p/DhOvRwhGlKB/
 2026-12-21 20:34 MST is outside the 9:00-17:00 window. Nothing to do.
+2026-12-22 09:12 Next: 2026-12-20-05-smoke-days (6 slides)
+Instagram API error 400 on 17841423536374895/media: {"error":{"message":"Only photo or video can be accepted as media type.","code":9004,"type":"OAuthException","error_subcode":2207052,"is_transient":false,"error_user_msg":"The media could not be fetched from this URI: https://raw.githubusercontent.com/johnspilotrosj/houseswithjohn-autopost/main/queue/2026-12-20-05-smoke-days/slides/04.jpg.Please check the limitations section in our development document for more information: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating","error_user_title":"Media download has failed. The media URI doesn't meet our requirements.","fbtrace_id":"A_wZEOliBStoNUFMNlayN9W"}}
