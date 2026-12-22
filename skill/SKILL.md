@@ -39,7 +39,7 @@ Use [scripts/render.py](scripts/render.py) and the bundled Cormorant Garamond Bo
 | cover | The hook slide. `title` is a specific hook of 12 words or fewer (a number, who it is for, what they get; never a vague teaser); `body` is a short teaser in parentheses. Always over a scenic Idaho photo. |
 | detail | Put one photo above an ivory caption panel. Describe what the viewer can actually see. |
 | guide | Use an ivory text slide for one decision, verified number, comparison or checklist step. |
-| step | One numbered point (`num`, `title`, `body` up to 40 words) in light type over the post's own cover photo, blurred. Pending John's OK as the default inside slide. |
+| step | One numbered point (`num`, `title`, `body` up to 40 words) in light type over the post's own cover photo, blurred. Pick a `style` per post; see AUTOPILOT.md. |
 | recap | The screenshot slide: an ivory slide with a title and a numbered `items` list (2 to 6 short lines) that reads with no context. It goes right before the close. |
 | close | Use one proportionate action, centered on charcoal. Example for a listing with details ready to send: “Message me for the floor plan.” |
 

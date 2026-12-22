@@ -45,4 +45,4 @@ How to build it here: after the cover use `kind: step` slides (`num`, `title`, `
 - `strip`: a tall strip of the cover photo down the left, the point beside it.
 - `frame`: charcoal with a thin gold frame, everything centred.
 
-The nine posts 2026-12-21-00a to 00i use one each and wait on HOLD for John's OK on the look; until he gives it, other posts keep `guide` slides, but the cover rule above applies to every new post now. Copy formats, never another account's words or pictures.
+John saw all nine on 12-22 and had them put into the bank to go out on the normal schedule ("dont release all of them. put them in the bank of them and release them witht the schedule"). So new posts are never pushed to the front as a block: they are spread through the waiting posts (folder named after the post they follow, e.g. `2026-12-23-07a-<slug>`), and never next to a post with the same cover photo. New batches use `step` slides and rotate through the styles. Copy formats, never another account's words or pictures.
