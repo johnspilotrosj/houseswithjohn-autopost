@@ -3,13 +3,13 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Your fan has a winter switch.",
+   "title": "Which way your ceiling fan should spin in summer and winter.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
    "focus": [
     0.5,
     0.5
    ],
-   "body": "How to set your ceiling fan for each season."
+   "body": "(Most fans spin both ways.)"
   },
   {
    "kind": "guide",

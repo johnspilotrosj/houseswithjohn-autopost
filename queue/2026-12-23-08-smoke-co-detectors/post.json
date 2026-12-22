@@ -3,13 +3,13 @@
   {
    "kind": "cover",
    "label": "Idaho homeowners",
-   "title": "Yours might be expired.",
+   "title": "4 checks for your smoke and CO alarms.",
    "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
    "focus": [
     0.5,
     0.5
    ],
-   "body": "Four quick checks for smoke and CO alarms."
+   "body": "(Alarms wear out, so check the date.)"
   },
   {
    "kind": "guide",

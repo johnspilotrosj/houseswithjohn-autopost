@@ -3,13 +3,13 @@
   {
    "kind": "cover",
    "label": "Boise buyer guide",
-   "title": "The inspection skips this pipe.",
+   "title": "Most home inspections don't look inside the sewer line.",
    "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
    "focus": [
     0.5,
     0.5
    ],
-   "body": "When a sewer scope is worth the extra step."
+   "body": "(When a sewer scope is worth the extra step.)"
   },
   {
    "kind": "guide",

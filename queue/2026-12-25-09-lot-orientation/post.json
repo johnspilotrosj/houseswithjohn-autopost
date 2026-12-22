@@ -3,13 +3,13 @@
   {
    "kind": "cover",
    "label": "Treasure Valley buyer guide",
-   "title": "Which way does it face?",
+   "title": "Check which way a house faces before you buy it.",
    "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
    "focus": [
     0.5,
     0.5
    ],
-   "body": "How a home's direction changes light, heat and the yard."
+   "body": "(It changes the light, the heat and the yard.)"
   },
   {
    "kind": "guide",
