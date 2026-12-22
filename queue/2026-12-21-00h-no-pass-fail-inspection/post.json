@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho buyer guide",
+   "title": "Homes don't pass inspections.",
+   "body": "What an inspection report is, and what it isn't.",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "There is no grade.",
+   "body": "An inspector doesn't pass or fail a house. You get a list of what they saw, and the decision stays with you."
+  },
+  {
+   "kind": "guide",
+   "label": "Snapshot",
+   "title": "It describes one day.",
+   "body": "The report covers the house on the day of the visit. It can't promise what a roof or furnace does next year."
+  },
+  {
+   "kind": "guide",
+   "label": "Scope",
+   "title": "It doesn't cover everything.",
+   "body": "Sewer lines, wells, septic and pools are often separate inspections. Ask what's included before you book."
+  },
+  {
+   "kind": "guide",
+   "label": "Your move",
+   "title": "You choose what to ask for.",
+   "body": "Repairs, a credit, a lower price or nothing at all. The report gives you information, and your agent helps you use it."
+  },
+  {
+   "kind": "guide",
+   "label": "Timing",
+   "title": "The clock is in your contract.",
+   "body": "Your offer sets an inspection deadline. Schedule early so there's time for a second opinion."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho buyer guide",
+   "title": "The short version.",
+   "items": [
+    "No pass or fail, only findings",
+    "Some systems need their own inspection",
+    "You decide what to request",
+    "Watch your inspection deadline"
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Under contract",
+   "title": "Inspection coming up?",
+   "body": "Message me “INSPECT” and I will send questions to ask."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Meridian buyer guide",
+   "title": "Ignore the paint color.",
+   "body": "Four things that don't matter at a showing, and what does.",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "You're not buying the furniture.",
+   "body": "The things you notice first are the cheapest to change. The things that matter are the ones you can't change."
+  },
+  {
+   "kind": "guide",
+   "label": "Paint",
+   "title": "Paint is a weekend.",
+   "body": "A color you hate is one of the cheapest fixes in a house. Don't let it talk you out of a good floor plan."
+  },
+  {
+   "kind": "guide",
+   "label": "Furniture",
+   "title": "The furniture leaves.",
+   "body": "Staging makes rooms feel finished. Measure the rooms and picture your own things in them."
+  },
+  {
+   "kind": "guide",
+   "label": "Fixtures",
+   "title": "Lights and hardware swap out.",
+   "body": "Dated fixtures, knobs and faucets change in an afternoon. Note them, then move on."
+  },
+  {
+   "kind": "guide",
+   "label": "What matters",
+   "title": "Look at what stays.",
+   "body": "Layout, natural light, the lot and the street are hard or impossible to change. Spend your attention there."
+  },
+  {
+   "kind": "recap",
+   "label": "Meridian buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Paint is cheap to change",
+    "Furniture leaves with the seller",
+    "Fixtures swap out",
+    "Judge layout, light, lot and street"
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "House hunting",
+   "title": "Touring this weekend?",
+   "body": "Message me “TOUR” and I will send my showing checklist."
+  }
+ ]
+}

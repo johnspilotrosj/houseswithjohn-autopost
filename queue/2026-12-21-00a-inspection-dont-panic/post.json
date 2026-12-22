@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise buyer guide",
+   "title": "Don't panic over these.",
+   "body": "Four inspection findings that are usually small.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Every report looks scary.",
+   "body": "Inspectors write down everything they see, big and small. The skill is telling a to-do list from a real problem."
+  },
+  {
+   "kind": "guide",
+   "label": "Concrete",
+   "title": "Hairline cracks in concrete.",
+   "body": "Thin cracks in a driveway or garage slab are common as concrete cures. Wide, uneven or growing cracks are the ones to ask about."
+  },
+  {
+   "kind": "guide",
+   "label": "Length",
+   "title": "A long report.",
+   "body": "Forty pages doesn't mean forty problems. Most of it is photos and notes. Count the big items, not the pages."
+  },
+  {
+   "kind": "guide",
+   "label": "Upkeep",
+   "title": "Caulk, paint and filters.",
+   "body": "These are maintenance, the kind every owner does. Put them on your first-month list."
+  },
+  {
+   "kind": "guide",
+   "label": "Wording",
+   "title": "“Recommend further evaluation.”",
+   "body": "It means the inspector wants a specialist to look. Get that second opinion before you decide anything."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Hairline concrete cracks are common",
+    "Count big items, not pages",
+    "Caulk and paint are upkeep",
+    "“Further evaluation” means ask a specialist"
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Inspection week",
+   "title": "Got a report to read?",
+   "body": "Message me “REPORT” and I will go through it with you."
+  }
+ ]
+}

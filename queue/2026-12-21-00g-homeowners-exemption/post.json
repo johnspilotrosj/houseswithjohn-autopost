@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "New Idaho homeowners",
+   "title": "One form lowers your taxes.",
+   "body": "Idaho's homeowner's exemption, and how to get it.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "It isn't automatic.",
+   "body": "Idaho reduces the taxable value of a home you own and live in. You have to apply for it."
+  },
+  {
+   "kind": "guide",
+   "label": "Who",
+   "title": "It's for your primary home.",
+   "body": "You must own the home and live in it as your main residence. Rentals and second homes don't qualify."
+  },
+  {
+   "kind": "guide",
+   "label": "How",
+   "title": "Apply with the county assessor.",
+   "body": "The application goes to the assessor's office in the county where the home is. Most counties post the form online."
+  },
+  {
+   "kind": "guide",
+   "label": "When",
+   "title": "Apply after you move in.",
+   "body": "Do it soon after closing so it's on record for the next tax year. Ask the assessor about timing."
+  },
+  {
+   "kind": "guide",
+   "label": "After",
+   "title": "Check your assessment notice.",
+   "body": "The exemption should appear on your yearly notice. If it's missing, call the assessor."
+  },
+  {
+   "kind": "recap",
+   "label": "New Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "For the home you own and live in",
+    "Apply with your county assessor",
+    "Do it soon after closing",
+    "Confirm it on your assessment notice"
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Just closed",
+   "title": "New to your Idaho home?",
+   "body": "Message me “EXEMPT” and I will send the link for your county."
+  }
+ ]
+}

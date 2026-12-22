@@ -22,3 +22,14 @@ This runs every 3 hours, every day of the week. Whenever less than a full week (
    **Music:** Meta's API refuses music on photo carousels ("audio_configuration is not a valid parameter for the media type, CAROUSEL_V2", tested 2026-12-22; its Audio API attaches songs to Reels only). Don't bake audio into anything and don't change the post type to get music. Leave it to John.
 7. Add a line to `autopilot-log.md` with the date, the folders created and anything skipped. Do not post anything yourself: the hourly GitHub Actions workflow (`publish_next.py`) publishes the queue.
 8. Send the work to GitHub, or nothing you made will be posted: `git add -A && git commit -m "Queue: <date range>" && git push`. If the push is refused, `git pull --rebase` and push again. Also commit and push on a day that only adds a log line.
+
+## Hook shapes that are working (researched 2026-12-22)
+
+Read `~/.claude/instagram/swipe.md` when it exists. As of 12-22 four cover shapes beat their own accounts' normal numbers, so write at least half of each batch in one of them and spread the batch across all four:
+
+1. Permission list: a number of things NOT to worry about, fix or do. "Don't panic over these." "Don't fix everything."
+2. Counter the fear: name the belief, say it is wrong. "Homes don't pass inspections." "You may not need 20%."
+3. Plain money question: who pays, what it is, how it works. "The seller can pay this."
+4. Local and specific: one named Idaho place, rule or form. "Idaho keeps sale prices private."
+
+Avoid rate and Fed news, market predictions, testimonials and motivation: those ran below normal everywhere. Never copy another account's wording. Idaho facts on a cover (a law, a form, a program) must be checked on a state or county source before the post is built. Re-run the research about once a month.

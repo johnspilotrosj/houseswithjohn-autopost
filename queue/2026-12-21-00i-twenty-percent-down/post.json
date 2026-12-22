@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "First-time buyers",
+   "title": "You may not need 20%.",
+   "body": "What the down payment rule really means.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Where 20% comes from.",
+   "body": "Twenty percent is the point where most conventional loans drop mortgage insurance. It was never the minimum to buy."
+  },
+  {
+   "kind": "guide",
+   "label": "Options",
+   "title": "Many loans take less.",
+   "body": "Several loan types allow a much smaller down payment. A lender can tell you which ones you qualify for."
+  },
+  {
+   "kind": "guide",
+   "label": "Trade-off",
+   "title": "Less down costs more monthly.",
+   "body": "A smaller down payment usually means mortgage insurance and a higher payment. Compare both before you decide."
+  },
+  {
+   "kind": "guide",
+   "label": "Idaho help",
+   "title": "Idaho has assistance programs.",
+   "body": "Idaho Housing and Finance Association offers down payment help to eligible buyers. Ask a lender who works with it."
+  },
+  {
+   "kind": "guide",
+   "label": "Reserves",
+   "title": "Keep some cash back.",
+   "body": "Closing costs, moving and the first repair all come after the down payment. Don't empty the account to hit a number."
+  },
+  {
+   "kind": "recap",
+   "label": "First-time buyers",
+   "title": "The short version.",
+   "items": [
+    "Many loans allow less than 20%",
+    "Less down means a higher payment",
+    "Idaho offers down payment help",
+    "Keep cash for closing and repairs"
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Getting started",
+   "title": "Saving for a down payment?",
+   "body": "Message me “DOWN” and I will connect you with a lender."
+  }
+ ]
+}

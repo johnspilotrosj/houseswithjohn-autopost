@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "Don't fix everything.",
+   "body": "Four projects you can usually skip before you list.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "guide",
+   "label": "Why it matters",
+   "title": "Not every project pays you back.",
+   "body": "Sellers often spend the most on the things buyers notice least. Ask what a project returns before you start it."
+  },
+  {
+   "kind": "guide",
+   "label": "Kitchen",
+   "title": "Skip the full remodel.",
+   "body": "A full remodel often costs more than it adds at sale, and buyers may want their own. Clean, repair and paint instead."
+  },
+  {
+   "kind": "guide",
+   "label": "Trends",
+   "title": "Skip the trendy upgrades.",
+   "body": "Bold tile and statement fixtures fit one taste. Neutral and clean lets more buyers picture their own things there."
+  },
+  {
+   "kind": "guide",
+   "label": "Appliances",
+   "title": "Skip replacing what works.",
+   "body": "A working older appliance is fine. A broken one is a problem. Fix or replace only what fails."
+  },
+  {
+   "kind": "guide",
+   "label": "The exception",
+   "title": "Don't skip small repairs.",
+   "body": "Dripping faucets, sticky doors and burnt-out bulbs are cheap to fix and costly to ignore. Do those first."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley sellers",
+   "title": "The short version.",
+   "items": [
+    "Skip the full remodel",
+    "Skip trendy upgrades",
+    "Keep appliances that work",
+    "Do the small repairs"
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Before you list",
+   "title": "Not sure what to fix?",
+   "body": "Message me “SKIP” and I will walk the house with you."
+  }
+ ]
+}
