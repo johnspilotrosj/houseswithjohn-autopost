@@ -1,11 +1,11 @@
 # Autopilot: make the week's posts
 
-This runs every 3 hours, every day of the week. Whenever less than a full week (63) is waiting, it makes the next week (63 more) at once, so the following week is always uploaded ahead of time. Work without asking questions. The publisher posts 9 a day (one an hour, 9 am-5 pm), so a week is 63 carousels.
+John, 12-22 8:20 PM: "make sure you run a search and replenish ig carousels whenever i open claude". So this runs once a day: the first time John opens Claude that day a session-start hook (`~/.claude/hooks/ig-open-run.sh`) has Claude start this task, and the task also checks every 3 hours in case the hook did not fire. Each daily run reads Instagram, then tops the queue back up. Work without asking questions. The publisher posts 9 a day (one an hour, 9 am-5 pm).
 
 0. Run `git pull --rebase` in this folder first. Publishing happens on GitHub, so `published.json` and `autopost.log` here are only current after a pull.
-1. Count the unpublished folders in `queue/`, meaning any folder not listed in `published.json` and without a `HOLD` file. If 63 or more are waiting (a full week or more), stop without changing anything (no log line, no commit).
-1a. If the newest "Instagram carousels, read signed in" section in `~/.claude/instagram/swipe.md` is 7 or more days old, do the reading pass in "Keep reading Instagram" below before you write anything.
-2. Make 63 new carousels (the next week), taking topics from the top of `backlog.md`. Remove each topic you use from `backlog.md`. If the backlog has fewer topics than you need, first add enough new evergreen topics in the same one-line style to cover the shortfall plus 20, varied across buyers, sellers and owners and across Treasure Valley towns.
+1. Count the unpublished folders in `queue/`, meaning any folder not listed in `published.json` and without a `HOLD` file. Read `~/.claude/instagram/daily-run-stamp`. If it holds today's date (Boise time) and 63 or more are waiting, stop without changing anything (no log line, no commit): today's run is done.
+1a. Search: unless `~/.claude/instagram/swipe.md` already has an "Instagram carousels, read signed in" section dated today, do the reading pass in "Keep reading Instagram" below before you write anything.
+2. Replenish: make enough new carousels to bring the waiting count back to 81 (nine days), which in a normal day is about 9; if 81 or more are waiting, make none. Take topics from the top of `backlog.md`. Remove each topic you use from `backlog.md`. If the backlog has fewer topics than you need, first add enough new evergreen topics in the same one-line style to cover the shortfall plus 20, varied across buyers, sellers and owners and across Treasure Valley towns.
    Date the folders so each day gets 9: fill the latest day that is already in the queue up to 9, then start the next day, and so on. Never date a new folder earlier than tomorrow. Name them `queue/<YYYY-MM-DD>-<NN>-<slug>/`, numbering NN 01-09 within each day.
 3. For each topic, write the post to the `/ig-carousel` shape (John's rule since 2026-12-22: every post that goes up through the Meta app uses that skill; read `/Users/johspilo/.claude/skills/ig-carousel/SKILL.md` first and `skill/SKILL.md` for the look). Seven slides, in this order in `post.json`:
    - **Slide 1, the hook cover** (`kind: cover`). `title` is the hook, 12 words or fewer, and it is SPECIFIC: a number, who it is for and what they get ("4 inspection findings that look scary and usually aren't.", "The Idaho form that lowers your property tax."). John, 12-22: the short teaser covers ("Don't panic over these.") were "too ambiguous"; a stranger must know what the post is about from the cover alone. It has to be true: no invented stories, numbers or scares, and any Idaho fact or dollar figure is checked on a state or county source first. `body` is a short teaser in parentheses, the way the Instagram carousels with traction do it ("(Save this for the day your report shows up.)"). `label` is the place or audience. Cover photo from `skill/assets/idaho-covers/` (see the rotation rule there).
@@ -23,6 +23,7 @@ This runs every 3 hours, every day of the week. Whenever less than a full week (
    **Music:** Meta's API refuses music on photo carousels ("audio_configuration is not a valid parameter for the media type, CAROUSEL_V2", tested 2026-12-22; its Audio API attaches songs to Reels only). Don't bake audio into anything and don't change the post type to get music. Leave it to John.
 7. Add a line to `autopilot-log.md` with the date, the folders created and anything skipped. Do not post anything yourself: the hourly GitHub Actions workflow (`publish_next.py`) publishes the queue.
 8. Send the work to GitHub, or nothing you made will be posted: `git add -A && git commit -m "Queue: <date range>" && git push`. If the push is refused, `git pull --rebase` and push again. Also commit and push on a day that only adds a log line.
+9. Write today's date (Boise time, `YYYY-MM-DD`) into `~/.claude/instagram/daily-run-stamp`, so the next check today stops at step 1.
 
 ## What is getting traction on Instagram (carousels read signed in, 2026-12-22)
 
@@ -52,7 +53,7 @@ John saw all nine on 12-22 and had them put into the bank to go out on the norma
 
 John, 12-22 8 PM: "we'll continue to monitor Instagram for trending and viral carousels. Make sure to copy the format of them and change up the photos and the elements of the text and the text placement in the carousels to emulate those carousels that are viral in the best way possible. I need you to be flexible and dynamic and proactive when making these. If anything is unclear, consult me."
 
-One reading pass a week at most, before a batch is written:
+One reading pass a day at most, before the day's posts are written:
 
 1. **Where.** John's own Chrome through the Claude in Chrome tools, where he is already signed in as @houseswithjohn. Never log in, never type a password, no other browser profile, no scraping service or script. If Chrome is not connected or Instagram shows a login page, skip the pass, write one line under "Needs John" at the top of `autopilot-log.md`, and build from the last notes.
 2. **How much.** Up to 8 accounts and 15 carousels, at reading speed. Reading only: no likes, follows, comments, saves or messages.
