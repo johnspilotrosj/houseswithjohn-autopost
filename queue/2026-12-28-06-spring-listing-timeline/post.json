@@ -1,0 +1,57 @@
+{
+ "style": "bignum",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Treasure Valley sellers",
+   "title": "How to get your home ready to list this spring.",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(What to do two months, one month and one week out.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Two months out: walk it.",
+   "body": "Go room to room with a notepad and write down every repair a buyer would spot. Book the contractors now, before their spring calendars fill."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Six weeks out: clear it.",
+   "body": "Pack what you won't need before the move. Closets and garages show bigger when they are half empty."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "One month out: freshen it.",
+   "body": "Touch up paint, clean the carpets and wash the windows. Then tidy the yard as soon as the snow is gone."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "One week out: photo day.",
+   "body": "Deep clean, clear the counters, replace dead bulbs and open every blind. The photos are the first showing."
+  },
+  {
+   "kind": "recap",
+   "label": "Treasure Valley sellers",
+   "title": "The short version.",
+   "items": [
+    "Two months out: list the repairs.",
+    "Six weeks out: pack and declutter.",
+    "One month out: paint, clean, yard.",
+    "One week out: get photo ready."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Listing this spring?",
+   "title": "Want the full timeline?",
+   "body": "Message me “LISTPREP” and I will send it over."
+  }
+ ]
+}

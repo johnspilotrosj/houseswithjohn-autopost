@@ -1,0 +1,57 @@
+{
+ "style": "split",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "4 fireplace checks to do before you light the first fire.",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Most take five minutes and a flashlight.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Book the sweep first.",
+   "body": "Creosote from last winter's fires coats the flue and it burns. A yearly sweep and inspection is the standard advice for a fireplace you use."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Open and close the damper.",
+   "body": "It should move freely and seal when shut. A damper stuck open sends your heated air straight up the chimney all winter."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Look at the cap outside.",
+   "body": "From the yard, check that the cap and its screen are still on. It keeps rain, birds and squirrels out of the flue."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Clear three feet around it.",
+   "body": "Move baskets, kindling, stockings and furniture back from the opening, and use a screen every time you burn."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Book a sweep and inspection.",
+    "Test the damper.",
+    "Check the cap from the yard.",
+    "Clear three feet around the opening."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "First fire of the season?",
+   "title": "Want my fireplace checklist?",
+   "body": "Message me “CHIMNEY” and I will send it over."
+  }
+ ]
+}

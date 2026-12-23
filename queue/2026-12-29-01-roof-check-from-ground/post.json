@@ -1,0 +1,57 @@
+{
+ "style": "paper",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "You can check your roof without ever climbing a ladder.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Binoculars and ten minutes after a storm.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Scan the shingles.",
+   "body": "From the yard, use binoculars to look for shingles that are missing, curled or lifted, mostly along the edges and the ridge."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Look at the flashing.",
+   "body": "The metal around the chimney, the vents and the skylights should sit flat. Gaps and rust there are where leaks start."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Notice moss and dark streaks.",
+   "body": "Moss holds water against the shingles. It shows up first on the shaded north side and under trees."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Check the gutters.",
+   "body": "A pile of shingle grit at the downspout means the roof is wearing. Sagging gutters need a look too."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Scan for missing or curled shingles.",
+    "Check the flashing for gaps.",
+    "Look for moss on the north side.",
+    "Watch for grit at the downspouts."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Own a home here?",
+   "title": "Want my roof checklist?",
+   "body": "Message me “ROOF” and I will send it over."
+  }
+ ]
+}

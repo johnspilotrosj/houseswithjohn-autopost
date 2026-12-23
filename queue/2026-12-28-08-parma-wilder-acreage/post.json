@@ -1,0 +1,57 @@
+{
+ "style": "frame",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Parma and Wilder buyers",
+   "title": "Looking at acreage in Parma or Wilder? Check these 4 things.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Water comes first out here.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Ask about irrigation water.",
+   "body": "Find out which irrigation district or canal company serves the land, what the yearly assessment is and how the water reaches the property."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Test the well.",
+   "body": "Most homes out here are on a private well. Ask for a flow test and a water quality test during your inspection period."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Meet the neighbors' fields.",
+   "body": "Working farms mean dust, tractors at dawn and slow trucks at harvest. Visit on a weekday, not only on a quiet Sunday."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Drive your real commute.",
+   "body": "Make the trip to work, school and the grocery store at the hours you would really be on the road."
+  },
+  {
+   "kind": "recap",
+   "label": "Parma and Wilder buyers",
+   "title": "The short version.",
+   "items": [
+    "Ask who delivers the irrigation water.",
+    "Test the well for flow and quality.",
+    "Visit when the farms are working.",
+    "Drive the commute at rush hour."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Thinking small town?",
+   "title": "Want my acreage question list?",
+   "body": "Message me “FARM” and I will send it over."
+  }
+ ]
+}

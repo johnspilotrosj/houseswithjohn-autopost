@@ -1,0 +1,57 @@
+{
+ "style": "strip",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "4 things that should never go down your garbage disposal.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Number 1 hardens inside the pipe.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Grease, fat and cooking oil.",
+   "body": "It goes down as a liquid and cools into a plug farther along the pipe. Pour it into a can and put it in the trash."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Celery and other stringy scraps.",
+   "body": "Celery, corn husks and onion skins wrap around the grinding plate and jam it. They belong in the trash or the compost."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Pasta, rice and potato peels.",
+   "body": "Starch swells in water and turns into paste. A little off a plate is fine. A pot of leftovers is not."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Bones, pits and shells.",
+   "body": "A home disposal isn't built for anything that hard. If you couldn't chew it, don't send it down."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "No grease, fat or oil.",
+    "No celery, husks or onion skins.",
+    "No pots of pasta, rice or peels.",
+    "No bones, pits or shells."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "New to owning a home?",
+   "title": "Want my kitchen care list?",
+   "body": "Message me “DRAINS” and I will send it over."
+  }
+ ]
+}

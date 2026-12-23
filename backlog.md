@@ -1,13 +1,5 @@
 # Topic backlog (top = next)
 
-- Owner: "Chimney and fireplace check." Sweep, damper, cap, clearances.
-- Buyer: "Manufactured home basics." Foundation, owned vs. leased land, financing questions, inspection.
-- Seller: "A spring listing prep timeline." What to do two months, one month and one week out.
-- Owner: "Garbage disposal and drain care." What not to put down, cleaning, slow drains.
-- Buyer: "Parma and Wilder: small-town and farm-life questions." Water rights, wells, commute, neighbors.
-- Seller: "Leaving appliances or taking them?" Decide early, put it in writing, match the listing.
-- Owner: "Roof check from the ground." Binoculars, missing shingles, flashing, moss.
-- Buyer: "What a survey tells you." Boundaries, easements, encroachments.
 - Seller: "Selling a rental with tenants in place." Notice, showings, lease terms, legal advice.
 - Owner: "Pest prevention around the house." Seal gaps, trim plants, store firewood away.
 - Buyer: "A duplex for a first home?" Live in one side, landlord duties, lender questions.

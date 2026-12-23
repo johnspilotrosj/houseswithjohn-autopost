@@ -1,0 +1,57 @@
+{
+ "style": "photo",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho buyer guide",
+   "title": "What does a property survey actually tell a buyer?",
+   "image": "../../skill/assets/idaho-covers/bruneau-river-canyon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(4 things you can't see from the driveway.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Where the lines really are.",
+   "body": "A surveyor marks the corners on the ground. The fence, the hedge and the mowed edge are not always the boundary."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Who else can use the land.",
+   "body": "Easements for utilities, irrigation ditches or a neighbor's driveway show up on a survey. They limit where you can build."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "What crosses the line.",
+   "body": "A shed, a fence or a driveway that sits partly on the wrong lot is an encroachment. Better to find it before closing."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "When to order one.",
+   "body": "Think about a survey for acreage, older lots and anywhere you plan to fence or build. Ask about it early in your inspection period."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho buyer guide",
+   "title": "The short version.",
+   "items": [
+    "It marks the real boundaries.",
+    "It shows easements across the lot.",
+    "It finds anything over the line.",
+    "Ask early if you plan to build."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Buying land or a home?",
+   "title": "Want my due diligence list?",
+   "body": "Message me “SURVEY” and I will send it over."
+  }
+ ]
+}

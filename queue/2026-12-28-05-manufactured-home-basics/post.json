@@ -1,0 +1,57 @@
+{
+ "style": "card",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho buyer guide",
+   "title": "Buying a manufactured home in Idaho? Ask these 4 questions first.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Start with the land and the foundation.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Who owns the land?",
+   "body": "A home on its own lot and a home on a rented space in a park are two different purchases. Ask for the lot rent and the park rules in writing."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "What is it sitting on?",
+   "body": "Ask whether the home is on a permanent foundation and get the paperwork. Lenders ask about it early, so you should too."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Call a lender before touring.",
+   "body": "Loan options depend on the home's age, its foundation and whether the land comes with it. Find out what you qualify for first."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Hire the right inspector.",
+   "body": "Pick one who inspects manufactured homes often. They know to check the crawl space, the tie-downs, the skirting and the roof seams."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho buyer guide",
+   "title": "The short version.",
+   "items": [
+    "Find out who owns the land.",
+    "Ask about the foundation.",
+    "Talk to a lender before you tour.",
+    "Use an inspector who knows these homes."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Looking at one?",
+   "title": "Want my question list?",
+   "body": "Message me “MANUFACTURED” and I will send it over."
+  }
+ ]
+}

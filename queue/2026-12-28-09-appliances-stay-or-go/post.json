@@ -1,0 +1,57 @@
+{
+ "style": "night",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho sellers",
+   "title": "Selling? Decide which appliances stay before you list.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Put it in writing and skip the closing-week argument.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Decide before the photos.",
+   "body": "Buyers assume what they see in the pictures comes with the house. If the fridge is leaving, make that choice now."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Tell your agent, in detail.",
+   "body": "List every appliance that stays and every one that goes, so the listing says exactly the same thing."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Make the contract match.",
+   "body": "The purchase agreement decides it, not the listing. Read the included items line by line before you sign."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Leave them clean and working.",
+   "body": "Whatever stays should work at the final walkthrough. Leave the manuals and any warranty papers in a kitchen drawer."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho sellers",
+   "title": "The short version.",
+   "items": [
+    "Decide before the photos are taken.",
+    "Give your agent the full list.",
+    "Check the contract's included items.",
+    "Leave what stays clean and working."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Selling soon?",
+   "title": "Want my seller checklist?",
+   "body": "Message me “APPLIANCES” and I will send it over."
+  }
+ ]
+}
