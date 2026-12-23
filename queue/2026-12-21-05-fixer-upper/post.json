@@ -1,4 +1,5 @@
 {
+ "style": "split",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(2 repairs that are easy, 2 that aren't.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Some fixes take a weekend.",
-   "body": "Others take months and a contractor. Know which kind you're looking at before you fall for the price."
-  },
-  {
-   "kind": "guide",
-   "label": "Cosmetic",
+   "kind": "step",
+   "num": "1",
    "title": "Paint and floors are easy.",
    "body": "Dated finishes look rough in photos but are often the simplest part of a fixer."
   },
   {
-   "kind": "guide",
-   "label": "Structural",
+   "kind": "step",
+   "num": "2",
    "title": "Foundation and roof aren't.",
    "body": "Cracks, sagging lines and roof wear call for an inspector and maybe a specialist."
   },
   {
-   "kind": "guide",
-   "label": "Bids",
+   "kind": "step",
+   "num": "3",
    "title": "Get bids before you close.",
    "body": "Walk contractors through during your inspection period so the numbers are real."
   },
   {
-   "kind": "guide",
-   "label": "Patience",
+   "kind": "step",
+   "num": "4",
    "title": "Plan for time, not just money.",
    "body": "Projects take longer than expected. Decide where you'll live while the work happens."
   },

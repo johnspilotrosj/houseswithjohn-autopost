@@ -1,4 +1,5 @@
 {
+ "style": "card",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Weekday launch, photos first, a full first weekend.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The first days draw the most eyes.",
-   "body": "New listings tend to get the most attention right away. Be ready before yours goes live."
-  },
-  {
-   "kind": "guide",
-   "label": "Day",
+   "kind": "step",
+   "num": "1",
    "title": "Launch on a weekday.",
    "body": "Going live midweek gives buyers time to plan for the weekend."
   },
   {
-   "kind": "guide",
-   "label": "Photos",
+   "kind": "step",
+   "num": "2",
    "title": "Photos ready first.",
    "body": "Don't list without finished photos. First impressions happen online."
   },
   {
-   "kind": "guide",
-   "label": "Showings",
+   "kind": "step",
+   "num": "3",
    "title": "Plan for showings.",
    "body": "Know how buyers will get in and where you'll go."
   },
   {
-   "kind": "guide",
-   "label": "Weekend",
+   "kind": "step",
+   "num": "4",
    "title": "Make the first weekend count.",
    "body": "Keep the house ready. The first weekend often brings the most interest."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "night",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(None of them is the monthly payment.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The math is only half.",
-   "body": "How long you'll stay, your savings and how you like to live matter as much as the monthly number."
-  },
-  {
-   "kind": "guide",
-   "label": "Time",
+   "kind": "step",
+   "num": "1",
    "title": "How long will you stay?",
    "body": "Buying usually makes more sense the longer you plan to live there."
   },
   {
-   "kind": "guide",
-   "label": "Savings",
+   "kind": "step",
+   "num": "2",
    "title": "Do you have a cushion?",
    "body": "Think beyond the down payment: closing costs, moving and repairs."
   },
   {
-   "kind": "guide",
-   "label": "Flexibility",
+   "kind": "step",
+   "num": "3",
    "title": "How much freedom do you need?",
    "body": "Renting is easier to leave. Owning ties you to one place."
   },
   {
-   "kind": "guide",
-   "label": "Upkeep",
+   "kind": "step",
+   "num": "4",
    "title": "Ready to fix things?",
    "body": "Owners handle repairs and yard work. Renters call the landlord."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "photo",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(And the one part to leave to a pro.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "It's heavy and it moves daily.",
-   "body": "The safety features that stop it from closing on something can drift out of adjustment. Test them."
-  },
-  {
-   "kind": "guide",
-   "label": "Reverse",
+   "kind": "step",
+   "num": "1",
    "title": "Test auto-reverse.",
    "body": "Lay a board under the door and close it. It should reverse."
   },
   {
-   "kind": "guide",
-   "label": "Sensors",
+   "kind": "step",
+   "num": "2",
    "title": "Clean the sensors.",
    "body": "Wipe the eyes near the floor and make sure they line up."
   },
   {
-   "kind": "guide",
-   "label": "Springs",
+   "kind": "step",
+   "num": "3",
    "title": "Leave springs to a pro.",
    "body": "Springs are under tension. Call a technician for any spring work."
   },
   {
-   "kind": "guide",
-   "label": "Noise",
+   "kind": "step",
+   "num": "4",
    "title": "Listen for trouble.",
    "body": "Grinding or jerking means it's time for a tune-up."
   },

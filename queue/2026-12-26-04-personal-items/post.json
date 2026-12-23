@@ -1,4 +1,5 @@
 {
+ "style": "split",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Photos, valuables, medications and mail.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Buyers open doors.",
-   "body": "They look in closets and cabinets, as they should. Put private and valuable things out of reach first."
-  },
-  {
-   "kind": "guide",
-   "label": "Photos",
+   "kind": "step",
+   "num": "1",
    "title": "Family photos.",
    "body": "Buyers want to picture themselves in the home."
   },
   {
-   "kind": "guide",
-   "label": "Valuables",
+   "kind": "step",
+   "num": "2",
    "title": "Valuables.",
    "body": "Jewelry, keys and small electronics should be locked away."
   },
   {
-   "kind": "guide",
-   "label": "Medications",
+   "kind": "step",
+   "num": "3",
    "title": "Medications.",
    "body": "Put them out of sight and out of reach."
   },
   {
-   "kind": "guide",
-   "label": "Paperwork",
+   "kind": "step",
+   "num": "4",
    "title": "Mail and paperwork.",
    "body": "Bills and documents have personal details. Put them away."
   },

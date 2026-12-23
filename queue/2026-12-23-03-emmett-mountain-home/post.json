@@ -1,4 +1,5 @@
 {
+ "style": "blur",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Commute, essentials, internet and growth plans.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Quiet has trade-offs.",
-   "body": "The drive, the nearest hospital and the internet are different outside the city. Check them before you commit."
-  },
-  {
-   "kind": "guide",
-   "label": "Commute",
+   "kind": "step",
+   "num": "1",
    "title": "Drive the commute.",
    "body": "Make the drive at rush hour, not on a quiet Sunday."
   },
   {
-   "kind": "guide",
-   "label": "Services",
+   "kind": "step",
+   "num": "2",
    "title": "Find the essentials.",
    "body": "Locate groceries, doctors, schools and the nearest hospital."
   },
   {
-   "kind": "guide",
-   "label": "Internet",
+   "kind": "step",
+   "num": "3",
    "title": "Check internet options.",
    "body": "Ask which providers serve the address before you offer."
   },
   {
-   "kind": "guide",
-   "label": "Growth",
+   "kind": "step",
+   "num": "4",
    "title": "Ask about growth plans.",
    "body": "Check the city's plans for new roads, homes and businesses nearby."
   },

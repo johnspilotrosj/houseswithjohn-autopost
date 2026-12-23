@@ -1,4 +1,5 @@
 {
+ "style": "strip",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Drive time, parks, HOA rules and lot sizes.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Feelings blur after a few tours.",
-   "body": "Writing down the drive, the parks, the HOA rules and the lot sizes makes the choice clearer."
-  },
-  {
-   "kind": "guide",
-   "label": "Commute",
+   "kind": "step",
+   "num": "1",
    "title": "Time the drive.",
    "body": "Drive both to work at rush hour and note the difference."
   },
   {
-   "kind": "guide",
-   "label": "Parks",
+   "kind": "step",
+   "num": "2",
    "title": "Find the parks.",
    "body": "Look for parks, paths and places to walk the dog."
   },
   {
-   "kind": "guide",
-   "label": "HOA",
+   "kind": "step",
+   "num": "3",
    "title": "Compare HOA rules.",
    "body": "Read both sets of rules and what the dues cover."
   },
   {
-   "kind": "guide",
-   "label": "Lots",
+   "kind": "step",
+   "num": "4",
    "title": "Compare lot sizes.",
    "body": "Similar homes can sit on very different lots."
   },

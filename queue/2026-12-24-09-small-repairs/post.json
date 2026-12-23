@@ -1,4 +1,5 @@
 {
+ "style": "frame",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Drips, sticky doors, dead bulbs and cracked covers.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Buyers add things up.",
-   "body": "A dripping faucet makes a buyer wonder what else was left alone. Small fixes remove the question."
-  },
-  {
-   "kind": "guide",
-   "label": "Faucets",
+   "kind": "step",
+   "num": "1",
    "title": "Fix the drip.",
    "body": "A dripping faucet makes buyers wonder what else was ignored."
   },
   {
-   "kind": "guide",
-   "label": "Doors",
+   "kind": "step",
+   "num": "2",
    "title": "Fix sticky doors.",
    "body": "Doors that stick or don't latch feel like bigger problems."
   },
   {
-   "kind": "guide",
-   "label": "Bulbs",
+   "kind": "step",
+   "num": "3",
    "title": "Replace dead bulbs.",
    "body": "A dark fixture can look like an electrical issue."
   },
   {
-   "kind": "guide",
-   "label": "Covers",
+   "kind": "step",
+   "num": "4",
    "title": "Replace cracked covers.",
    "body": "Outlet and switch covers are cheap and easy to swap."
   },

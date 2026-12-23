@@ -1,4 +1,5 @@
 {
+ "style": "split",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Roads, schools, stores and what's planned.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Growing areas keep changing.",
-   "body": "New roads, schools and stores can arrive after you do. Ask what's planned around the house."
-  },
-  {
-   "kind": "guide",
-   "label": "Roads",
+   "kind": "step",
+   "num": "1",
    "title": "Ask about new roads.",
    "body": "Check the city's plans for roads near the home."
   },
   {
-   "kind": "guide",
-   "label": "Schools",
+   "kind": "step",
+   "num": "2",
    "title": "Check school plans.",
    "body": "Boundaries can change as areas grow. Check with the district."
   },
   {
-   "kind": "guide",
-   "label": "Services",
+   "kind": "step",
+   "num": "3",
    "title": "Find the nearest stores.",
    "body": "Know how far groceries and services are today."
   },
   {
-   "kind": "guide",
-   "label": "Build-out",
+   "kind": "step",
+   "num": "4",
    "title": "Ask what's planned.",
    "body": "Find out what's planned for the empty land nearby."
   },

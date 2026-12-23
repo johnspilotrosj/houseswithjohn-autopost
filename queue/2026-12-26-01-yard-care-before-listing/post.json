@@ -1,4 +1,5 @@
 {
+ "style": "paper",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Lawn, beds, trimming and the front entry.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Buyers decide early.",
-   "body": "They form an opinion before they reach the front door. The yard is the first thing they see."
-  },
-  {
-   "kind": "guide",
-   "label": "Mow",
+   "kind": "step",
+   "num": "1",
    "title": "Mow and edge.",
    "body": "A neat lawn makes the whole home look cared for."
   },
   {
-   "kind": "guide",
-   "label": "Mulch",
+   "kind": "step",
+   "num": "2",
    "title": "Refresh the beds.",
    "body": "Pull weeds and add fresh mulch."
   },
   {
-   "kind": "guide",
-   "label": "Trim",
+   "kind": "step",
+   "num": "3",
    "title": "Trim back from the house.",
    "body": "Cut shrubs and branches away from siding and windows."
   },
   {
-   "kind": "guide",
-   "label": "Entry",
+   "kind": "step",
+   "num": "4",
    "title": "Brighten the entry.",
    "body": "A clean door, mat and pot of flowers go a long way."
   },

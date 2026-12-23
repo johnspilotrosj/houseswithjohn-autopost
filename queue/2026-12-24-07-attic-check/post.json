@@ -1,4 +1,5 @@
 {
+ "style": "bignum",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Gaps, damp, blocked vents and visitors.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Problems start where nobody looks.",
-   "body": "Damp insulation, blocked vents and pests show up in the attic well before they show up in a ceiling."
-  },
-  {
-   "kind": "guide",
-   "label": "Insulation",
+   "kind": "step",
+   "num": "1",
    "title": "Look for gaps.",
    "body": "Thin or missing spots let heat escape in winter."
   },
   {
-   "kind": "guide",
-   "label": "Frost",
+   "kind": "step",
+   "num": "2",
    "title": "Check for frost or damp.",
    "body": "On a cold day, look for frost on nails or damp spots."
   },
   {
-   "kind": "guide",
-   "label": "Vents",
+   "kind": "step",
+   "num": "3",
    "title": "Keep vents clear.",
    "body": "Make sure insulation isn't blocking airflow at the eaves."
   },
   {
-   "kind": "guide",
-   "label": "Pests",
+   "kind": "step",
+   "num": "4",
    "title": "Look for visitors.",
    "body": "Droppings or nesting material mean it's time to call a pro."
   },

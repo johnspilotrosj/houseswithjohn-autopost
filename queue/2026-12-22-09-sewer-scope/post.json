@@ -1,4 +1,5 @@
 {
+ "style": "frame",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(When a sewer scope is worth the extra step.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Most inspections stop at the house.",
-   "body": "The line from the house to the street usually isn't included. A camera scope is a separate job."
-  },
-  {
-   "kind": "guide",
-   "label": "Older homes",
+   "kind": "step",
+   "num": "1",
    "title": "Age matters.",
    "body": "Older homes may have older sewer lines. A scope shows their condition."
   },
   {
-   "kind": "guide",
-   "label": "Trees",
+   "kind": "step",
+   "num": "2",
    "title": "Big trees, big roots.",
    "body": "Roots can find their way into lines. Mature yards are worth checking."
   },
   {
-   "kind": "guide",
-   "label": "The camera",
+   "kind": "step",
+   "num": "3",
    "title": "What it finds.",
    "body": "Cracks, roots, sags and blockages show up on video."
   },
   {
-   "kind": "guide",
-   "label": "Timing",
+   "kind": "step",
+   "num": "4",
    "title": "Schedule it early.",
    "body": "Book it during your inspection period so you have time to respond."
   },

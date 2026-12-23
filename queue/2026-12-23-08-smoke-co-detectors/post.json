@@ -1,4 +1,5 @@
 {
+ "style": "strip",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Alarms wear out, so check the date.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Alarms wear out.",
-   "body": "Each one has a manufacture date on the back. Past its lifespan it should be replaced, even if it still beeps."
-  },
-  {
-   "kind": "guide",
-   "label": "Test",
+   "kind": "step",
+   "num": "1",
    "title": "Test them monthly.",
    "body": "Press the test button on each alarm. It takes a minute."
   },
   {
-   "kind": "guide",
-   "label": "Batteries",
+   "kind": "step",
+   "num": "2",
    "title": "Change the batteries.",
    "body": "Swap batteries on a set day each year, or when they chirp."
   },
   {
-   "kind": "guide",
-   "label": "Age",
+   "kind": "step",
+   "num": "3",
    "title": "Check the date.",
    "body": "Alarms wear out. Look for the date on the back and follow the maker's guidance."
   },
   {
-   "kind": "guide",
-   "label": "Placement",
+   "kind": "step",
+   "num": "4",
    "title": "Cover every level.",
    "body": "Make sure each floor and sleeping area has the alarms it needs."
   },

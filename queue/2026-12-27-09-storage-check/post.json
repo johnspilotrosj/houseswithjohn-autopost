@@ -1,4 +1,5 @@
 {
+ "style": "frame",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Closets, pantry, garage and extra space.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Staged homes hide the problem.",
-   "body": "An empty or staged house doesn't show how little closet space there is. Open every door."
-  },
-  {
-   "kind": "guide",
-   "label": "Closets",
+   "kind": "step",
+   "num": "1",
    "title": "Open the closets.",
    "body": "Look at size, shelving and how many there are."
   },
   {
-   "kind": "guide",
-   "label": "Pantry",
+   "kind": "step",
+   "num": "2",
    "title": "Find the pantry.",
    "body": "Is there room for your kitchen gear?"
   },
   {
-   "kind": "guide",
-   "label": "Garage",
+   "kind": "step",
+   "num": "3",
    "title": "Check the garage.",
    "body": "Room for cars plus bikes, tools and bins?"
   },
   {
-   "kind": "guide",
-   "label": "Attic",
+   "kind": "step",
+   "num": "4",
    "title": "Look for extra space.",
    "body": "Attic, crawlspace or shed space adds up."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "night",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Debris, covers, soil slope and signs inside.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Wells collect what falls in.",
-   "body": "Leaves, snow and runoff end up against the glass. Keeping them clear and drained protects the basement."
-  },
-  {
-   "kind": "guide",
-   "label": "Debris",
+   "kind": "step",
+   "num": "1",
    "title": "Clear the wells.",
    "body": "Leaves and trash in window wells can trap water."
   },
   {
-   "kind": "guide",
-   "label": "Covers",
+   "kind": "step",
+   "num": "2",
    "title": "Consider covers.",
    "body": "Clear covers keep out snow and debris and let in light."
   },
   {
-   "kind": "guide",
-   "label": "Grading",
+   "kind": "step",
+   "num": "3",
    "title": "Check the soil slope.",
    "body": "Ground around the wells should slope away from the house."
   },
   {
-   "kind": "guide",
-   "label": "Inside",
+   "kind": "step",
+   "num": "4",
    "title": "Look for signs inside.",
    "body": "Stains, musty smells or damp walls mean it's time to investigate."
   },

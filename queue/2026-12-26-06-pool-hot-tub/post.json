@@ -1,4 +1,5 @@
 {
+ "style": "card",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Start with its own inspection.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Fun in July, work all year.",
-   "body": "A pool brings upkeep, insurance questions and fencing rules along with it. Check all three before you offer."
-  },
-  {
-   "kind": "guide",
-   "label": "Inspection",
+   "kind": "step",
+   "num": "1",
    "title": "Inspect it separately.",
    "body": "A specialist can check the equipment and surfaces."
   },
   {
-   "kind": "guide",
-   "label": "Upkeep",
+   "kind": "step",
+   "num": "2",
    "title": "Know the upkeep.",
    "body": "Ask what the owners do each season and who does it."
   },
   {
-   "kind": "guide",
-   "label": "Insurance",
+   "kind": "step",
+   "num": "3",
    "title": "Call your insurer.",
    "body": "Ask how a pool or hot tub affects your policy."
   },
   {
-   "kind": "guide",
-   "label": "Safety",
+   "kind": "step",
+   "num": "4",
    "title": "Check the fencing.",
    "body": "Gates, covers and fencing matter, especially with kids."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "frame",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(It changes the light, the heat and the yard.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The sun doesn't move for you.",
-   "body": "The direction the windows face decides which rooms are bright, which are hot and where snow lingers."
-  },
-  {
-   "kind": "guide",
-   "label": "Windows",
+   "kind": "step",
+   "num": "1",
    "title": "Note the window direction.",
    "body": "Bring a compass app to see which way the main rooms face."
   },
   {
-   "kind": "guide",
-   "label": "Summer",
+   "kind": "step",
+   "num": "2",
    "title": "Think about summer heat.",
    "body": "West-facing rooms can get hot in the afternoon."
   },
   {
-   "kind": "guide",
-   "label": "Winter",
+   "kind": "step",
+   "num": "3",
    "title": "Think about winter sun.",
    "body": "Sunny driveways and walks may melt sooner."
   },
   {
-   "kind": "guide",
-   "label": "Yard",
+   "kind": "step",
+   "num": "4",
    "title": "Check the yard.",
    "body": "Where's the shade? Think about gardens and patios."
   },

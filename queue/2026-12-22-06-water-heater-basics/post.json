@@ -1,4 +1,5 @@
 {
+ "style": "card",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Label, sediment, relief valve and warning signs.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "It works until it doesn't.",
-   "body": "A water heater gives a few warnings before it fails. You only see them if you look."
-  },
-  {
-   "kind": "guide",
-   "label": "Age",
+   "kind": "step",
+   "num": "1",
    "title": "Check the label.",
    "body": "The manufacture date is on the label. Note it in your home file."
   },
   {
-   "kind": "guide",
-   "label": "Flush",
+   "kind": "step",
+   "num": "2",
    "title": "Drain the sediment.",
    "body": "Flushing the tank helps it run better. Follow the maker's steps or hire a pro."
   },
   {
-   "kind": "guide",
-   "label": "Relief valve",
+   "kind": "step",
+   "num": "3",
    "title": "Find the relief valve.",
    "body": "Know where it is and have a plumber check it if it ever leaks."
   },
   {
-   "kind": "guide",
-   "label": "Warning signs",
+   "kind": "step",
+   "num": "4",
    "title": "Watch for trouble.",
    "body": "Rust-colored water, rumbling or a damp floor mean it's time to call."
   },

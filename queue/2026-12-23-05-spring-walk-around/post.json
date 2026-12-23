@@ -1,4 +1,5 @@
 {
+ "style": "night",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Roof, siding, grading and sprinklers.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Winter leaves marks.",
-   "body": "Snow, ice and wind loosen things you can't see from the couch. One lap around the house finds most of it."
-  },
-  {
-   "kind": "guide",
-   "label": "Roof",
+   "kind": "step",
+   "num": "1",
    "title": "Scan the roof.",
    "body": "From the ground, look for missing shingles or damage from winter."
   },
   {
-   "kind": "guide",
-   "label": "Siding",
+   "kind": "step",
+   "num": "2",
    "title": "Check the siding.",
    "body": "Look for cracks, gaps and peeling paint where water can get in."
   },
   {
-   "kind": "guide",
-   "label": "Grading",
+   "kind": "step",
+   "num": "3",
    "title": "Check the grading.",
    "body": "Soil should slope away from the house. Fill low spots."
   },
   {
-   "kind": "guide",
-   "label": "Yard",
+   "kind": "step",
+   "num": "4",
    "title": "Sprinklers and fence.",
    "body": "Look for broken heads, leaks and loose fence boards."
   },

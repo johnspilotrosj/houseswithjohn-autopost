@@ -1,4 +1,5 @@
 {
+ "style": "strip",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(You stop noticing your own home's smell.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Buyers notice in seconds.",
-   "body": "You stopped noticing your home's smell long ago. A buyer notices it at the front door."
-  },
-  {
-   "kind": "guide",
-   "label": "Pets",
+   "kind": "step",
+   "num": "1",
    "title": "Clean pet areas.",
    "body": "Wash beds, litter boxes and rugs before showings."
   },
   {
-   "kind": "guide",
-   "label": "Cooking",
+   "kind": "step",
+   "num": "2",
    "title": "Skip strong cooking.",
    "body": "Avoid strong cooking smells on showing days."
   },
   {
-   "kind": "guide",
-   "label": "Air",
+   "kind": "step",
+   "num": "3",
    "title": "Open windows.",
    "body": "Air out the house before buyers arrive."
   },
   {
-   "kind": "guide",
-   "label": "Candles",
+   "kind": "step",
+   "num": "4",
    "title": "Go easy on scents.",
    "body": "Heavy candles can make buyers wonder what's being covered."
   },

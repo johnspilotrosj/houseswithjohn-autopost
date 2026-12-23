@@ -1,4 +1,5 @@
 {
+ "style": "photo",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(One comment is an opinion. Look for the pattern.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "One comment is an opinion.",
-   "body": "The same comment from several buyers is information. That's the feedback worth acting on."
-  },
-  {
-   "kind": "guide",
-   "label": "Patterns",
+   "kind": "step",
+   "num": "1",
    "title": "Look for patterns.",
    "body": "One comment is an opinion. The same comment three times is a message."
   },
   {
-   "kind": "guide",
-   "label": "Price",
+   "kind": "step",
+   "num": "2",
    "title": "Separate price from condition.",
    "body": "Is the feedback about the house, or about what it costs?"
   },
   {
-   "kind": "guide",
-   "label": "Fixable",
+   "kind": "step",
+   "num": "3",
    "title": "Fix the easy things.",
    "body": "Smells, clutter and lighting are quick to change."
   },
   {
-   "kind": "guide",
-   "label": "Adjust",
+   "kind": "step",
+   "num": "4",
    "title": "Adjust with your agent.",
    "body": "Decide together what to change and when to review again."
   },

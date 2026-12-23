@@ -70,6 +70,6 @@ When this skill runs on a schedule with nobody present, it fills the posting que
 - Post only evergreen buyer, seller and owner education. No listings, prices, rates, market statistics or other facts that need checking.
 - Use only cover photos already in `assets/idaho-covers/` and listed in `credits.csv`. Download nothing.
 - Never repeat the previous post's cover scene. Favor the least recently used photo.
-- Since 2026-12-22 every post follows the `/ig-carousel` shape (John: "use this skill everytime you continue to upload thru the meta app"): hook cover, stake, four ideas, recap, one-action close. AUTOPILOT.md step 3 has the rules; the renderer numbers the slides and adds the handle.
+- Since 2026-12-22 every post follows the `/ig-carousel` shape (John: "use this skill everytime you continue to upload thru the meta app"): hook cover, four numbered points (slide 2 is point 1), recap, one-action close, in one of nine rotating styles (AUTOPILOT.md). AUTOPILOT.md step 3 has the rules; the renderer numbers the slides and adds the handle.
 - Build with `scripts/build.py` (it calls the renderer and exports the JPEGs). A slide that fails a fit check gets shorter copy, not a smaller font.
 - Write each post as `queue/<YYYY-MM-DD>-<NN>-<slug>/` with `slides/01.jpg` onward, `caption.txt` and `post.json`.

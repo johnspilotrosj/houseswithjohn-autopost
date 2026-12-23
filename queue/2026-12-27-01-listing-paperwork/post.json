@@ -1,4 +1,5 @@
 {
+ "style": "paper",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Warranties, receipts, HOA documents and utility info.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Missing papers slow a sale.",
-   "body": "Receipts, warranties and HOA documents answer buyer questions fast. Hunting for them mid-deal adds stress."
-  },
-  {
-   "kind": "guide",
-   "label": "Warranties",
+   "kind": "step",
+   "num": "1",
    "title": "Warranties and manuals.",
    "body": "Appliances, roof, HVAC. Buyers like to see them."
   },
   {
-   "kind": "guide",
-   "label": "Receipts",
+   "kind": "step",
+   "num": "2",
    "title": "Repair receipts.",
    "body": "Proof of updates helps answer buyer questions."
   },
   {
-   "kind": "guide",
-   "label": "HOA",
+   "kind": "step",
+   "num": "3",
    "title": "HOA documents.",
    "body": "Rules, contact info and dues details."
   },
   {
-   "kind": "guide",
-   "label": "Utilities",
+   "kind": "step",
+   "num": "4",
    "title": "Utility info.",
    "body": "List providers so the next owner can set up service."
   },

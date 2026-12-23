@@ -1,4 +1,5 @@
 {
+ "style": "strip",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Snow, water, windows and wind.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "July hides the hard days.",
-   "body": "A steep driveway, runoff and wind all show up in other seasons. Picture the house in January before you offer."
-  },
-  {
-   "kind": "guide",
-   "label": "Snow",
+   "kind": "step",
+   "num": "1",
    "title": "Picture it in snow.",
    "body": "A steep driveway is tricky on icy mornings. Ask how the owners handle it."
   },
   {
-   "kind": "guide",
-   "label": "Drainage",
+   "kind": "step",
+   "num": "2",
    "title": "Follow the water.",
    "body": "On a slope, look for where runoff goes and whether it heads toward the house."
   },
   {
-   "kind": "guide",
-   "label": "Views",
+   "kind": "step",
+   "num": "3",
    "title": "Check every window.",
    "body": "Note which views you'll keep and where homes could be built later."
   },
   {
-   "kind": "guide",
-   "label": "Wind",
+   "kind": "step",
+   "num": "4",
    "title": "Ask about wind.",
    "body": "Hilltop lots can get more wind. Look at fences, trees and patio covers."
   },

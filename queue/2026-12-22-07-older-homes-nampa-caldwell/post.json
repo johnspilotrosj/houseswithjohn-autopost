@@ -1,4 +1,5 @@
 {
+ "style": "bignum",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Panel, sewer line, foundation and windows.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Old homes hide the costly parts.",
-   "body": "Wiring, sewer lines and foundations sit out of sight. Check them during your inspection period."
-  },
-  {
-   "kind": "guide",
-   "label": "Electrical",
+   "kind": "step",
+   "num": "1",
    "title": "Look at the panel.",
    "body": "Ask your inspector about the panel, wiring type and any updates."
   },
   {
-   "kind": "guide",
-   "label": "Sewer",
+   "kind": "step",
+   "num": "2",
    "title": "Scope the sewer line.",
    "body": "Older lines and big trees can mean surprises. A camera shows what's there."
   },
   {
-   "kind": "guide",
-   "label": "Foundation",
+   "kind": "step",
+   "num": "3",
    "title": "Check the foundation.",
    "body": "Look for cracks, sloping floors and doors that stick."
   },
   {
-   "kind": "guide",
-   "label": "Windows",
+   "kind": "step",
+   "num": "4",
    "title": "Check the windows.",
    "body": "Old windows may be drafty or hard to open. Note what's original."
   },

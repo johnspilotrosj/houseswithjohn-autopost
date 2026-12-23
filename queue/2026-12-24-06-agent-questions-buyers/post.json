@@ -1,4 +1,5 @@
 {
+ "style": "card",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Communication, showings, offers and local knowledge.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Your agent shapes the search.",
-   "body": "How they communicate, schedule and write offers decides how the next few months feel. Ask up front."
-  },
-  {
-   "kind": "guide",
-   "label": "Communication",
+   "kind": "step",
+   "num": "1",
    "title": "How do you communicate?",
    "body": "Text, call or email? Find out how fast they respond."
   },
   {
-   "kind": "guide",
-   "label": "Availability",
+   "kind": "step",
+   "num": "2",
    "title": "When can you show homes?",
    "body": "Make sure their schedule works with yours."
   },
   {
-   "kind": "guide",
-   "label": "Approach",
+   "kind": "step",
+   "num": "3",
    "title": "How do you write offers?",
    "body": "Ask how they help you compete and protect you at the same time."
   },
   {
-   "kind": "guide",
-   "label": "Fit",
+   "kind": "step",
+   "num": "4",
    "title": "Do you know these areas?",
    "body": "Ask what they know about the towns you're looking at."
   },

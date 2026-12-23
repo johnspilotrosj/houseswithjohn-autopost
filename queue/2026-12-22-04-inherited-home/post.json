@@ -1,4 +1,5 @@
 {
+ "style": "split",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Before you decide to sell or keep it.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The order matters.",
-   "body": "Selling, renting or keeping it can wait. Securing the house, the paperwork and legal advice can't."
-  },
-  {
-   "kind": "guide",
-   "label": "Secure",
+   "kind": "step",
+   "num": "1",
    "title": "Secure the house.",
    "body": "Change locks if needed, keep utilities on and check on it regularly."
   },
   {
-   "kind": "guide",
-   "label": "Paperwork",
+   "kind": "step",
+   "num": "2",
    "title": "Gather the paperwork.",
    "body": "Find the deed, mortgage statements, tax bills and insurance policy."
   },
   {
-   "kind": "guide",
-   "label": "Advice",
+   "kind": "step",
+   "num": "3",
    "title": "Get legal advice.",
    "body": "An attorney can explain what has to happen before the home can be sold."
   },
   {
-   "kind": "guide",
-   "label": "Decide",
+   "kind": "step",
+   "num": "4",
    "title": "Then decide.",
    "body": "Keep, rent or sell. Take your time and talk it through with family."
   },

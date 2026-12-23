@@ -1,4 +1,5 @@
 {
+ "style": "blur",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Emptier rooms look bigger. 4 steps to start.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Emptier rooms look bigger.",
-   "body": "Every box that leaves before photo day makes the rooms read larger, and it's packing you have to do anyway."
-  },
-  {
-   "kind": "guide",
-   "label": "Off-season",
+   "kind": "step",
+   "num": "1",
    "title": "Start with off-season items.",
    "body": "Holiday decor and seasonal clothes can go first."
   },
   {
-   "kind": "guide",
-   "label": "Labels",
+   "kind": "step",
+   "num": "2",
    "title": "Label by room.",
    "body": "Mark each box with the room and what's inside."
   },
   {
-   "kind": "guide",
-   "label": "Storage",
+   "kind": "step",
+   "num": "3",
    "title": "Use storage if needed.",
    "body": "Boxes stacked in rooms make them look smaller."
   },
   {
-   "kind": "guide",
-   "label": "Essentials",
+   "kind": "step",
+   "num": "4",
    "title": "Pack a first-night box.",
    "body": "Sheets, chargers, toiletries and tools in one box."
   },

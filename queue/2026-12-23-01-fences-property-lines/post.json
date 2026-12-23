@@ -1,4 +1,5 @@
 {
+ "style": "paper",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Start by finding your survey.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "A fence in the wrong spot moves.",
-   "body": "Old fences and lawn edges don't always follow the lot line. Confirm it before you dig post holes."
-  },
-  {
-   "kind": "guide",
-   "label": "Survey",
+   "kind": "step",
+   "num": "1",
    "title": "Find your survey.",
    "body": "Check your closing papers. A survey shows where your lot really ends."
   },
   {
-   "kind": "guide",
-   "label": "Neighbors",
+   "kind": "step",
+   "num": "2",
    "title": "Talk to the neighbors.",
    "body": "A quick chat before you build prevents disputes later."
   },
   {
-   "kind": "guide",
-   "label": "Permits",
+   "kind": "step",
+   "num": "3",
    "title": "Check the rules.",
    "body": "Ask the city or county about permits and height limits."
   },
   {
-   "kind": "guide",
-   "label": "HOA",
+   "kind": "step",
+   "num": "4",
    "title": "Read the HOA rules.",
    "body": "Many HOAs set fence style, color and height. Get approval first."
   },

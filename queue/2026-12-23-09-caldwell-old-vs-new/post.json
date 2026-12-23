@@ -1,4 +1,5 @@
 {
+ "style": "frame",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Lots, trees, upkeep and style.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Same town, two ways to live.",
-   "body": "Lot size, upkeep and the feel of the street differ more than the price tags suggest. Tour both."
-  },
-  {
-   "kind": "guide",
-   "label": "Lot size",
+   "kind": "step",
+   "num": "1",
    "title": "Compare the lots.",
    "body": "Older areas often have bigger lots. Newer areas often have smaller ones."
   },
   {
-   "kind": "guide",
-   "label": "Trees",
+   "kind": "step",
+   "num": "2",
    "title": "Mature trees or new ones?",
    "body": "Older streets bring shade. New ones take years to grow in."
   },
   {
-   "kind": "guide",
-   "label": "Upkeep",
+   "kind": "step",
+   "num": "3",
    "title": "Weigh the upkeep.",
    "body": "Older homes may need updates. New homes need less work early on."
   },
   {
-   "kind": "guide",
-   "label": "Character",
+   "kind": "step",
+   "num": "4",
    "title": "Pick your style.",
    "body": "Walk both. Notice which one actually feels like home."
   },

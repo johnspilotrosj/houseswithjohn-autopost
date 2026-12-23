@@ -1,4 +1,5 @@
 {
+ "style": "photo",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(3 to find, then label all of them.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "A leak won't wait for you.",
-   "body": "Knowing where the main valve is turns a burst pipe from a disaster into a mess. Find it this week."
-  },
-  {
-   "kind": "guide",
-   "label": "Water",
+   "kind": "step",
+   "num": "1",
    "title": "Find the water main.",
    "body": "If a pipe bursts, you need to turn off the water fast."
   },
   {
-   "kind": "guide",
-   "label": "Gas",
+   "kind": "step",
+   "num": "2",
    "title": "Find the gas shutoff.",
    "body": "Know where it is. If you ever smell gas, leave and call for help."
   },
   {
-   "kind": "guide",
-   "label": "Electric",
+   "kind": "step",
+   "num": "3",
    "title": "Find the panel.",
    "body": "Know where it is and how to reset a tripped breaker."
   },
   {
-   "kind": "guide",
-   "label": "Label",
+   "kind": "step",
+   "num": "4",
    "title": "Label everything.",
    "body": "Tag each shutoff and show everyone in the house."
   },

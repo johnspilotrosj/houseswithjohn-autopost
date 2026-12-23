@@ -1,4 +1,5 @@
 {
+ "style": "bignum",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Dark rooms look smaller.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Light changes how big a room feels.",
-   "body": "Buyers read a bright room as bigger and cleaner. Most of the fix is bulbs and blinds."
-  },
-  {
-   "kind": "guide",
-   "label": "Lights",
+   "kind": "step",
+   "num": "1",
    "title": "Turn on every light.",
    "body": "Lamps, closets and under-cabinet lights all count."
   },
   {
-   "kind": "guide",
-   "label": "Bulbs",
+   "kind": "step",
+   "num": "2",
    "title": "Match the bulbs.",
    "body": "Mixed colors look messy. Use the same warm tone throughout."
   },
   {
-   "kind": "guide",
-   "label": "Blinds",
+   "kind": "step",
+   "num": "3",
    "title": "Open the blinds.",
    "body": "Let in as much daylight as you can."
   },
   {
-   "kind": "guide",
-   "label": "Dark corners",
+   "kind": "step",
+   "num": "4",
    "title": "Fix dark corners.",
    "body": "Add a lamp to any room that feels dim."
   },

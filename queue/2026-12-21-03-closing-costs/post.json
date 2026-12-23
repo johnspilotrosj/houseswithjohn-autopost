@@ -1,4 +1,5 @@
 {
+ "style": "paper",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(3 line items, and the one number to ask for.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Cash to close is the real number.",
-   "body": "Loan fees, title fees and prepaid items come on top of the down payment. Know the total before you shop."
-  },
-  {
-   "kind": "guide",
-   "label": "Lender fees",
+   "kind": "step",
+   "num": "1",
    "title": "Loan fees.",
    "body": "Origination, underwriting and appraisal fees come from your lender. Your loan estimate lists them."
   },
   {
-   "kind": "guide",
-   "label": "Title",
+   "kind": "step",
+   "num": "2",
    "title": "Title and escrow fees.",
    "body": "The title company charges for its work and title insurance. Ask for an estimate early."
   },
   {
-   "kind": "guide",
-   "label": "Prepaids",
+   "kind": "step",
+   "num": "3",
    "title": "Prepaid items.",
    "body": "Homeowner's insurance, property taxes and interest may be paid up front at closing."
   },
   {
-   "kind": "guide",
-   "label": "Cash to close",
+   "kind": "step",
+   "num": "4",
    "title": "Know your cash to close.",
    "body": "Your closing disclosure shows the final amount. Review it before closing day."
   },

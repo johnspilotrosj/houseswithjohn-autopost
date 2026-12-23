@@ -1,4 +1,5 @@
 {
+ "style": "paper",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Windows, baseboards, grout and light fixtures.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Photos are the first showing.",
-   "body": "Buyers zoom in. Smudged windows and dusty fixtures show up in the listing long before anyone visits."
-  },
-  {
-   "kind": "guide",
-   "label": "Windows",
+   "kind": "step",
+   "num": "1",
    "title": "Wash the windows.",
    "body": "Clean glass lets in more light and looks better in photos."
   },
   {
-   "kind": "guide",
-   "label": "Baseboards",
+   "kind": "step",
+   "num": "2",
    "title": "Wipe baseboards.",
    "body": "Buyers notice dusty trim, especially in bright rooms."
   },
   {
-   "kind": "guide",
-   "label": "Grout",
+   "kind": "step",
+   "num": "3",
    "title": "Scrub the grout.",
    "body": "Clean grout makes kitchens and baths look newer."
   },
   {
-   "kind": "guide",
-   "label": "Fixtures",
+   "kind": "step",
+   "num": "4",
    "title": "Dust the light fixtures.",
    "body": "Clean fixtures and fresh bulbs make every room brighter."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "strip",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Bulbs, towels, one plant and less furniture.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "You don't need a designer.",
-   "body": "Most staging is taking things away and fixing the light. You can do it in a weekend."
-  },
-  {
-   "kind": "guide",
-   "label": "Furniture",
+   "kind": "step",
+   "num": "1",
    "title": "Take pieces out.",
    "body": "Fewer pieces make rooms look bigger. Store the extras."
   },
   {
-   "kind": "guide",
-   "label": "Light",
+   "kind": "step",
+   "num": "2",
    "title": "Swap the bulbs.",
    "body": "Bright, matching bulbs make every room feel cleaner."
   },
   {
-   "kind": "guide",
-   "label": "Bath",
+   "kind": "step",
+   "num": "3",
    "title": "Hang fresh towels.",
    "body": "Clean white towels and a clear counter make a bathroom feel new."
   },
   {
-   "kind": "guide",
-   "label": "Life",
+   "kind": "step",
+   "num": "4",
    "title": "Add one plant.",
    "body": "A healthy plant or fresh flowers bring a room to life."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "blur",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Start with the permits.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "You remodel for two people.",
-   "body": "You and the next buyer. A project that fits only you can be hard to get back at sale time."
-  },
-  {
-   "kind": "guide",
-   "label": "Permits",
+   "kind": "step",
+   "num": "1",
    "title": "Pull the permits.",
    "body": "Permitted work is easier to explain when you sell. Keep the final sign-off in your home file."
   },
   {
-   "kind": "guide",
-   "label": "Neighborhood",
+   "kind": "step",
+   "num": "2",
    "title": "Fit the street.",
    "body": "Look at nearby homes. A remodel far above the neighborhood can be hard to get back."
   },
   {
-   "kind": "guide",
-   "label": "Kitchens and baths",
+   "kind": "step",
+   "num": "3",
    "title": "Ask which rooms pay back.",
    "body": "Ask an agent which updates buyers in your area notice most before you pick a project."
   },
   {
-   "kind": "guide",
-   "label": "Your timeline",
+   "kind": "step",
+   "num": "4",
    "title": "Know how long you'll stay.",
    "body": "If you'll stay for years, build for you. If you may sell soon, think like a buyer."
   },

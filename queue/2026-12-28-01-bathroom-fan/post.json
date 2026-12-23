@@ -1,4 +1,5 @@
 {
+ "style": "paper",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(One of them uses a square of tissue.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Noise isn't airflow.",
-   "body": "A fan can hum along and move almost no air. Moisture that stays ends up in walls and ceilings."
-  },
-  {
-   "kind": "guide",
-   "label": "Run it",
+   "kind": "step",
+   "num": "1",
    "title": "Run it every shower.",
    "body": "Keep it on during and after showers."
   },
   {
-   "kind": "guide",
-   "label": "Vent",
+   "kind": "step",
+   "num": "2",
    "title": "Check where it vents.",
    "body": "It should vent outside, not into the attic."
   },
   {
-   "kind": "guide",
-   "label": "Mold",
+   "kind": "step",
+   "num": "3",
    "title": "Look for mold.",
    "body": "Spots on ceilings or grout mean moisture is building up."
   },
   {
-   "kind": "guide",
-   "label": "Test",
+   "kind": "step",
+   "num": "4",
    "title": "Try the tissue test.",
    "body": "Hold a tissue near the fan. It should pull it up."
   },

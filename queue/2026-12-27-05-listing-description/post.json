@@ -1,4 +1,5 @@
 {
+ "style": "night",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Updates, layout, light and what's nearby.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Photos get the click.",
-   "body": "The description gets the visit. It should tell buyers what the photos can't."
-  },
-  {
-   "kind": "guide",
-   "label": "Updates",
+   "kind": "step",
+   "num": "1",
    "title": "Highlight updates.",
    "body": "New roof? Fresh paint? Say so clearly."
   },
   {
-   "kind": "guide",
-   "label": "Layout",
+   "kind": "step",
+   "num": "2",
    "title": "Describe the layout.",
    "body": "Help buyers picture how the home flows."
   },
   {
-   "kind": "guide",
-   "label": "Light",
+   "kind": "step",
+   "num": "3",
    "title": "Mention the light.",
    "body": "Bright rooms and views are worth a line."
   },
   {
-   "kind": "guide",
-   "label": "Location",
+   "kind": "step",
+   "num": "4",
    "title": "Name what's nearby.",
    "body": "Parks, trails or paths buyers would love."
   },

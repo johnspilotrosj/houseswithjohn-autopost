@@ -1,4 +1,5 @@
 {
+ "style": "bignum",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Parking, fences, rentals and paint.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "They were written before you came.",
-   "body": "Parking, fences, rentals and paint colors may already be decided. Read the HOA documents before you're committed."
-  },
-  {
-   "kind": "guide",
-   "label": "Parking",
+   "kind": "step",
+   "num": "1",
    "title": "Check parking rules.",
    "body": "Some HOAs limit RVs, trailers or cars on the street."
   },
   {
-   "kind": "guide",
-   "label": "Fences",
+   "kind": "step",
+   "num": "2",
    "title": "Check fence rules.",
    "body": "Style, height and color may already be decided for you."
   },
   {
-   "kind": "guide",
-   "label": "Rentals",
+   "kind": "step",
+   "num": "3",
    "title": "Check rental rules.",
    "body": "Planning to rent it out later? Some HOAs limit that."
   },
   {
-   "kind": "guide",
-   "label": "Exterior",
+   "kind": "step",
+   "num": "4",
    "title": "Check paint and landscaping.",
    "body": "Changes to the outside may need approval first."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "bignum",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Leaves, slope, downspouts and drips.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Water has to go somewhere.",
-   "body": "When gutters clog, meltwater spills beside the foundation or backs up at the roof edge. Both are avoidable."
-  },
-  {
-   "kind": "guide",
-   "label": "Clean",
+   "kind": "step",
+   "num": "1",
    "title": "Clear the leaves.",
    "body": "Scoop out leaves and debris once the trees drop, and flush with a hose."
   },
   {
-   "kind": "guide",
-   "label": "Slope",
+   "kind": "step",
+   "num": "2",
    "title": "Check the slope.",
    "body": "Watch the water. It should run to the downspouts, not pool in the middle."
   },
   {
-   "kind": "guide",
-   "label": "Downspouts",
+   "kind": "step",
+   "num": "3",
    "title": "Extend the downspouts.",
    "body": "Send water several feet away from the foundation with extensions or splash blocks."
   },
   {
-   "kind": "guide",
-   "label": "Drips",
+   "kind": "step",
+   "num": "4",
    "title": "Look for drips.",
    "body": "On the next rain, walk around the house and look for leaks at seams and corners."
   },

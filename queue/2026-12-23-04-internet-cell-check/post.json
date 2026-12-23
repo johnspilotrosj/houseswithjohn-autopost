@@ -1,4 +1,5 @@
 {
+ "style": "split",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(The listing won't mention it.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The listing won't mention it.",
-   "body": "Service varies street by street and room by room. You find out at the showing or after you move in."
-  },
-  {
-   "kind": "guide",
-   "label": "Providers",
+   "kind": "step",
+   "num": "1",
    "title": "Look up the address.",
    "body": "Check which internet providers serve that exact address, not just the area."
   },
   {
-   "kind": "guide",
-   "label": "Signal",
+   "kind": "step",
+   "num": "2",
    "title": "Test every room.",
    "body": "Make a call and load a video in each room during your showing."
   },
   {
-   "kind": "guide",
-   "label": "Neighbors",
+   "kind": "step",
+   "num": "3",
    "title": "Ask the neighbors.",
    "body": "They'll tell you which service works and which doesn't."
   },
   {
-   "kind": "guide",
-   "label": "Work",
+   "kind": "step",
+   "num": "4",
    "title": "Think about work.",
    "body": "Working from home? Reliable internet may be a must-have."
   },

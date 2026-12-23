@@ -1,4 +1,5 @@
 {
+ "style": "bignum",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Most fans spin both ways.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Most fans spin both ways.",
-   "body": "One direction cools the room. The other pushes warm air down from the ceiling."
-  },
-  {
-   "kind": "guide",
-   "label": "Summer",
+   "kind": "step",
+   "num": "1",
    "title": "Counterclockwise in summer.",
    "body": "It pushes air down and helps rooms feel cooler."
   },
   {
-   "kind": "guide",
-   "label": "Winter",
+   "kind": "step",
+   "num": "2",
    "title": "Clockwise in winter.",
    "body": "On low, it pulls air up and moves warm air around."
   },
   {
-   "kind": "guide",
-   "label": "Dust",
+   "kind": "step",
+   "num": "3",
    "title": "Dust the blades.",
    "body": "Wipe blades before you switch to avoid a dust shower."
   },
   {
-   "kind": "guide",
-   "label": "Wobble",
+   "kind": "step",
+   "num": "4",
    "title": "Fix a wobble.",
    "body": "Tighten loose screws or call a pro."
   },

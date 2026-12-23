@@ -1,4 +1,5 @@
 {
+ "style": "photo",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Flashlights, water and food, first aid, a contact list.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Storms don't schedule.",
-   "body": "An outage is easier with supplies already in one place. Build the kit on a calm day."
-  },
-  {
-   "kind": "guide",
-   "label": "Light",
+   "kind": "step",
+   "num": "1",
    "title": "Flashlights.",
    "body": "Keep one on each level and extra batteries nearby."
   },
   {
-   "kind": "guide",
-   "label": "Water",
+   "kind": "step",
+   "num": "2",
    "title": "Water and food.",
    "body": "Store water and easy food for a few days."
   },
   {
-   "kind": "guide",
-   "label": "First aid",
+   "kind": "step",
+   "num": "3",
    "title": "First aid kit.",
    "body": "Check it once a year and restock."
   },
   {
-   "kind": "guide",
-   "label": "Contacts",
+   "kind": "step",
+   "num": "4",
    "title": "A contact list.",
    "body": "Write down numbers in case your phone dies."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "frame",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Use, rental rules, upkeep and winter access.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "You won't be there most days.",
-   "body": "Snow, upkeep and rental rules still apply while you're away. Plan for the weeks you're not at the cabin."
-  },
-  {
-   "kind": "guide",
-   "label": "Use",
+   "kind": "step",
+   "num": "1",
    "title": "Decide how you'll use it.",
    "body": "Weekends, summers or rentals? It changes what you look for."
   },
   {
-   "kind": "guide",
-   "label": "Rentals",
+   "kind": "step",
+   "num": "2",
    "title": "Check rental rules.",
    "body": "Rules for short-term rentals vary. Check with the city or HOA."
   },
   {
-   "kind": "guide",
-   "label": "Upkeep",
+   "kind": "step",
+   "num": "3",
    "title": "Plan for upkeep from afar.",
    "body": "Who checks the house, shovels snow and handles repairs?"
   },
   {
-   "kind": "guide",
-   "label": "Access",
+   "kind": "step",
+   "num": "4",
    "title": "Check winter access.",
    "body": "Make sure you can get there when you want to go."
   },

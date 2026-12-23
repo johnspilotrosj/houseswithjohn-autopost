@@ -1,4 +1,5 @@
 {
+ "style": "strip",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(4 steps, starting with a monthly amount.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Something will wear out.",
-   "body": "Roofs, furnaces and water heaters all have a lifespan. Money set aside ahead of time turns a crisis into an errand."
-  },
-  {
-   "kind": "guide",
-   "label": "Monthly",
+   "kind": "step",
+   "num": "1",
    "title": "Set aside money monthly.",
    "body": "A little each month keeps repairs from becoming emergencies."
   },
   {
-   "kind": "guide",
-   "label": "Track",
+   "kind": "step",
+   "num": "2",
    "title": "Track what you spend.",
    "body": "Keep receipts in your home file. They help you plan."
   },
   {
-   "kind": "guide",
-   "label": "Big items",
+   "kind": "step",
+   "num": "3",
    "title": "List the big ones.",
    "body": "Roof, HVAC, water heater. Note their ages and plan ahead."
   },
   {
-   "kind": "guide",
-   "label": "Separate",
+   "kind": "step",
+   "num": "4",
    "title": "Keep it separate.",
    "body": "A separate account makes it easier to leave alone."
   },

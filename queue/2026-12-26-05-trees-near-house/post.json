@@ -1,4 +1,5 @@
 {
+ "style": "night",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Branches, roots, weak limbs and when to call an arborist.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Big trees need watching.",
-   "body": "Branches over the roof and roots near the foundation cause slow damage. A yearly look catches it early."
-  },
-  {
-   "kind": "guide",
-   "label": "Roof",
+   "kind": "step",
+   "num": "1",
    "title": "Check branches over the roof.",
    "body": "Branches can scrape shingles and drop debris in gutters."
   },
   {
-   "kind": "guide",
-   "label": "Roots",
+   "kind": "step",
+   "num": "2",
    "title": "Think about roots.",
    "body": "Large trees near sewer lines can cause trouble underground."
   },
   {
-   "kind": "guide",
-   "label": "Storms",
+   "kind": "step",
+   "num": "3",
    "title": "Look for weak limbs.",
    "body": "Dead or cracked limbs can fall in wind or snow."
   },
   {
-   "kind": "guide",
-   "label": "Arborist",
+   "kind": "step",
+   "num": "4",
    "title": "Call an arborist.",
    "body": "A pro can tell you what to trim and what to leave."
   },

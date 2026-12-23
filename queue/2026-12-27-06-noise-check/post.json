@@ -1,4 +1,5 @@
 {
+ "style": "card",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Traffic, rail lines, flight paths and time of day.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Showings happen at quiet hours.",
-   "body": "Trains, traffic and flights run on their own schedule. One midday visit won't tell you what 6 am sounds like."
-  },
-  {
-   "kind": "guide",
-   "label": "Roads",
+   "kind": "step",
+   "num": "1",
    "title": "Listen for traffic.",
    "body": "Stand in the yard and listen. Busy roads carry sound."
   },
   {
-   "kind": "guide",
-   "label": "Trains",
+   "kind": "step",
+   "num": "2",
    "title": "Check for rail lines.",
    "body": "Look at a map for tracks nearby."
   },
   {
-   "kind": "guide",
-   "label": "Planes",
+   "kind": "step",
+   "num": "3",
    "title": "Look up flight paths.",
    "body": "Homes near airports may hear planes."
   },
   {
-   "kind": "guide",
-   "label": "Times",
+   "kind": "step",
+   "num": "4",
    "title": "Visit at different hours.",
    "body": "Noise changes with the time of day."
   },

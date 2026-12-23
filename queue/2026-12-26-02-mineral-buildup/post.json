@@ -1,4 +1,5 @@
 {
+ "style": "photo",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(It's mineral buildup, and it's in the pipes too.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "It's in the pipes too.",
-   "body": "What you see on the faucet also collects inside the water heater and appliances, where it's harder to spot."
-  },
-  {
-   "kind": "guide",
-   "label": "Faucets",
+   "kind": "step",
+   "num": "1",
    "title": "Clean the fixtures.",
    "body": "Soak aerators and showerheads to clear mineral buildup."
   },
   {
-   "kind": "guide",
-   "label": "Water heater",
+   "kind": "step",
+   "num": "2",
    "title": "Flush the tank.",
    "body": "Minerals settle in the tank. Flushing helps it last."
   },
   {
-   "kind": "guide",
-   "label": "Filters",
+   "kind": "step",
+   "num": "3",
    "title": "Change the filters.",
    "body": "Fridge and faucet filters need changing on schedule."
   },
   {
-   "kind": "guide",
-   "label": "Softener",
+   "kind": "step",
+   "num": "4",
    "title": "Ask about a softener.",
    "body": "A water pro can test your water and tell you if it would help."
   },

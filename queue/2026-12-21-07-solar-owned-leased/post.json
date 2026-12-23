@@ -1,4 +1,5 @@
 {
+ "style": "card",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Owned and leased panels are very different deals.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The answer changes the deal.",
-   "body": "Owned panels come with the house. A lease or loan may have to be transferred to you or paid off at closing."
-  },
-  {
-   "kind": "guide",
-   "label": "Ownership",
+   "kind": "step",
+   "num": "1",
    "title": "Ask who owns them.",
    "body": "Owned panels usually convey with the house. Leased or financed panels come with a contract."
   },
   {
-   "kind": "guide",
-   "label": "Paperwork",
+   "kind": "step",
+   "num": "2",
    "title": "Get the agreement early.",
    "body": "Ask for the lease or loan papers during your inspection period and read the transfer terms."
   },
   {
-   "kind": "guide",
-   "label": "Transfer",
+   "kind": "step",
+   "num": "3",
    "title": "Plan the hand-off.",
    "body": "A lease may need the company's approval to move to you. Start that step early."
   },
   {
-   "kind": "guide",
-   "label": "Roof",
+   "kind": "step",
+   "num": "4",
    "title": "Check the roof under them.",
    "body": "Ask the roof's age. Panels may need to come off for a roof replacement later."
   },

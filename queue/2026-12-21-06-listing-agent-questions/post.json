@@ -1,4 +1,5 @@
 {
+ "style": "night",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Pricing, marketing, updates and the contract.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The answers predict your sale.",
-   "body": "How an agent prices, markets and communicates shows up in your results. Ask before you sign the listing agreement."
-  },
-  {
-   "kind": "guide",
-   "label": "Pricing",
+   "kind": "step",
+   "num": "1",
    "title": "How will you price it?",
    "body": "Ask them to walk you through the homes they compared and why."
   },
   {
-   "kind": "guide",
-   "label": "Marketing",
+   "kind": "step",
+   "num": "2",
    "title": "What's the marketing plan?",
    "body": "Photos, description, showings and online reach. Ask to see a past example."
   },
   {
-   "kind": "guide",
-   "label": "Communication",
+   "kind": "step",
+   "num": "3",
    "title": "How often will we talk?",
    "body": "Agree on how you'll get updates, feedback and offers, and how fast."
   },
   {
-   "kind": "guide",
-   "label": "Contract terms",
+   "kind": "step",
+   "num": "4",
    "title": "What am I signing?",
    "body": "Ask about the length of the agreement and what happens if plans change."
   },

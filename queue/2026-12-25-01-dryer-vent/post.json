@@ -1,4 +1,5 @@
 {
+ "style": "paper",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Clothes taking longer to dry is one sign.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Lint goes past the trap.",
-   "body": "It collects in the vent line, where it slows drying and can become a fire hazard."
-  },
-  {
-   "kind": "guide",
-   "label": "Lint",
+   "kind": "step",
+   "num": "1",
    "title": "Clean past the trap.",
    "body": "Lint collects in the vent hose too, not just the screen."
   },
   {
-   "kind": "guide",
-   "label": "Drying time",
+   "kind": "step",
+   "num": "2",
    "title": "Watch drying time.",
    "body": "If loads take longer than they used to, the vent may be clogged."
   },
   {
-   "kind": "guide",
-   "label": "Outside",
+   "kind": "step",
+   "num": "3",
    "title": "Check the outside flap.",
    "body": "It should open when the dryer runs and close when it stops."
   },
   {
-   "kind": "guide",
-   "label": "Pro",
+   "kind": "step",
+   "num": "4",
    "title": "Call a pro for long runs.",
    "body": "Long or hard-to-reach vents are worth a professional cleaning."
   },

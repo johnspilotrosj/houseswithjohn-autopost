@@ -1,4 +1,5 @@
 {
+ "style": "night",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Snacks, a job, their room and notes after.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "They'll live there too.",
-   "body": "Kids notice things adults miss, and a bored kid ends a tour early. A little planning fixes both."
-  },
-  {
-   "kind": "guide",
-   "label": "Snacks",
+   "kind": "step",
+   "num": "1",
    "title": "Pack snacks.",
    "body": "Hungry kids make for quick tours. Bring water and something easy."
   },
   {
-   "kind": "guide",
-   "label": "Jobs",
+   "kind": "step",
+   "num": "2",
    "title": "Give them a job.",
    "body": "Let them rate each house or count bedrooms. It keeps them engaged."
   },
   {
-   "kind": "guide",
-   "label": "Bedrooms",
+   "kind": "step",
+   "num": "3",
    "title": "Let them see their room.",
    "body": "Kids who weigh in feel better about the move."
   },
   {
-   "kind": "guide",
-   "label": "Notes",
+   "kind": "step",
+   "num": "4",
    "title": "Take notes after each one.",
    "body": "With kids along, homes blur together. Snap photos and jot notes."
   },

@@ -1,4 +1,5 @@
 {
+ "style": "blur",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Inspectors, appraisers and buyers all need them.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The house still has visitors.",
-   "body": "Inspectors, appraisers and the buyer's final walk-through all need power, water and heat."
-  },
-  {
-   "kind": "guide",
-   "label": "Inspection",
+   "kind": "step",
+   "num": "1",
    "title": "Inspectors need power.",
    "body": "They test heat, water and appliances."
   },
   {
-   "kind": "guide",
-   "label": "Appraisal",
+   "kind": "step",
+   "num": "2",
    "title": "Appraisers need access.",
    "body": "Lights and heat help them do their job."
   },
   {
-   "kind": "guide",
-   "label": "Walkthrough",
+   "kind": "step",
+   "num": "3",
    "title": "Buyers check everything.",
    "body": "The final walkthrough needs working utilities."
   },
   {
-   "kind": "guide",
-   "label": "Transfer",
+   "kind": "step",
+   "num": "4",
    "title": "Set the transfer date.",
    "body": "Schedule shutoff for the day after closing."
   },

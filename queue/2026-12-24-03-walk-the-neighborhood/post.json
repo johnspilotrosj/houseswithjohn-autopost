@@ -1,4 +1,5 @@
 {
+ "style": "blur",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Number 4: come back after dark.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The house is only part of it.",
-   "body": "You can remodel a kitchen. You can't remodel the traffic, the neighbors or the walk to the park."
-  },
-  {
-   "kind": "guide",
-   "label": "Neighbors",
+   "kind": "step",
+   "num": "1",
    "title": "Say hello.",
    "body": "Neighbors will tell you what the street is really like."
   },
   {
-   "kind": "guide",
-   "label": "Sidewalks",
+   "kind": "step",
+   "num": "2",
    "title": "Walk the route.",
    "body": "Try the walk to the park, the bus stop or the school."
   },
   {
-   "kind": "guide",
-   "label": "Traffic",
+   "kind": "step",
+   "num": "3",
    "title": "Watch the traffic.",
    "body": "Is the street a shortcut? Visit at a busy time of day."
   },
   {
-   "kind": "guide",
-   "label": "Night",
+   "kind": "step",
+   "num": "4",
    "title": "Come back after dark.",
    "body": "Check lighting, parking and how lively it gets at night."
   },

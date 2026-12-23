@@ -1,4 +1,5 @@
 {
+ "style": "blur",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Age, trees, updates and lot sizes.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Older homes ask more questions.",
-   "body": "Age, updates and big trees vary house to house on the Bench. Look at each one closely."
-  },
-  {
-   "kind": "guide",
-   "label": "Age",
+   "kind": "step",
+   "num": "1",
    "title": "Ask about the age.",
    "body": "Many Bench homes are older. Ask what's been updated."
   },
   {
-   "kind": "guide",
-   "label": "Trees",
+   "kind": "step",
+   "num": "2",
    "title": "Check the trees.",
    "body": "Mature trees bring shade. Check roots near lines and foundations."
   },
   {
-   "kind": "guide",
-   "label": "Updates",
+   "kind": "step",
+   "num": "3",
    "title": "Look at updates.",
    "body": "Ask about electrical, plumbing and windows."
   },
   {
-   "kind": "guide",
-   "label": "Lots",
+   "kind": "step",
+   "num": "4",
    "title": "Compare lot sizes.",
    "body": "Lots vary. Note the yard size and the layout."
   },

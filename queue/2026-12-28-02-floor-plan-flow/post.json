@@ -1,4 +1,5 @@
 {
+ "style": "photo",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Sight lines, bedrooms, laundry and the garage entry.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "Layout is hard to change.",
-   "body": "You can repaint and refloor. Moving the laundry or the bedrooms is a remodel. Walk your normal day through the house."
-  },
-  {
-   "kind": "guide",
-   "label": "Kitchen",
+   "kind": "step",
+   "num": "1",
    "title": "Check sight lines.",
    "body": "Can you see the living area from the kitchen?"
   },
   {
-   "kind": "guide",
-   "label": "Bedrooms",
+   "kind": "step",
+   "num": "2",
    "title": "Note bedroom placement.",
    "body": "Are bedrooms together or split?"
   },
   {
-   "kind": "guide",
-   "label": "Laundry",
+   "kind": "step",
+   "num": "3",
    "title": "Find the laundry.",
    "body": "Near the bedrooms or by the garage?"
   },
   {
-   "kind": "guide",
-   "label": "Entry",
+   "kind": "step",
+   "num": "4",
    "title": "Walk in from the garage.",
    "body": "Where do groceries, shoes and bags land?"
   },

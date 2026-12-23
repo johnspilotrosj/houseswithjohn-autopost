@@ -1,4 +1,5 @@
 {
+ "style": "blur",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Neighbors, zoning, paths and time of day.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "The street can change.",
-   "body": "Homes sit beside shops, studios and workshops here. Zoning tells you what could open next to you."
-  },
-  {
-   "kind": "guide",
-   "label": "Neighbors",
+   "kind": "step",
+   "num": "1",
    "title": "Know your neighbors.",
    "body": "Homes, shops and workspaces may share the block."
   },
   {
-   "kind": "guide",
-   "label": "Zoning",
+   "kind": "step",
+   "num": "2",
    "title": "Check the zoning.",
    "body": "Ask the city what can be built on nearby lots."
   },
   {
-   "kind": "guide",
-   "label": "Greenbelt",
+   "kind": "step",
+   "num": "3",
    "title": "Find the paths.",
    "body": "Note how close you are to the river and the trails."
   },
   {
-   "kind": "guide",
-   "label": "Noise",
+   "kind": "step",
+   "num": "4",
    "title": "Visit at different times.",
    "body": "Check weekday mornings and weekend nights."
   },

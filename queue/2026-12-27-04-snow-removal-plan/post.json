@@ -1,4 +1,5 @@
 {
+ "style": "split",
  "slides": [
   {
    "kind": "cover",
@@ -12,32 +13,26 @@
    "body": "(Shovel, ice melt, sidewalks and a travel plan.)"
   },
   {
-   "kind": "guide",
-   "label": "Why it matters",
-   "title": "A storm is a bad time to plan.",
-   "body": "Shovels and ice melt are easier to find before a storm than during one. Sort it out while the driveway is dry."
-  },
-  {
-   "kind": "guide",
-   "label": "Tools",
+   "kind": "step",
+   "num": "1",
    "title": "Have a shovel ready.",
    "body": "Keep it where you can reach it, not behind summer gear."
   },
   {
-   "kind": "guide",
-   "label": "Ice melt",
+   "kind": "step",
+   "num": "2",
    "title": "Choose ice melt carefully.",
    "body": "Some products are hard on concrete and pets. Read the label."
   },
   {
-   "kind": "guide",
-   "label": "Sidewalks",
+   "kind": "step",
+   "num": "3",
    "title": "Clear the sidewalks.",
    "body": "Check your city's rules for clearing walks."
   },
   {
-   "kind": "guide",
-   "label": "Away",
+   "kind": "step",
+   "num": "4",
    "title": "Plan for when you travel.",
    "body": "Ask a neighbor or hire help while you're away."
   },
