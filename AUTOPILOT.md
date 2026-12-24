@@ -34,6 +34,7 @@ Full notes: `~/.claude/instagram/swipe.md`. Eleven real estate and money carouse
 - One numbered point per slide: a short bold line, then one to three plain sentences, with one concrete detail.
 - Same photo behind every slide (blurred) or plain text slides; light chrome.
 - Last slide: a one-line wrap and one ask.
+- 12-24 reading (9 carousels, 8 accounts, seller searches): nothing reached 3x, so the points above stand. Seller covers that did best sort the list for the reader ("what to tackle this winter (and what to skip)", "things I'd actually spend money on"); plain "5 myths" covers were lowest again. Buyer "what to ask" posts put the question itself as the headline over a different photo per slide (`photo`).
 
 How to build it here: after the cover use `kind: step` slides (`num`, `title`, `body` of 40 words or fewer), then the `recap`, then the `close`. Set a top-level `"style"` in `post.json`; John, 12-22: "do different backgrounds, and different styles for each", so no two posts in a row share a style. The nine styles:
 
