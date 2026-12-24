@@ -1,0 +1,57 @@
+{
+ "style": "photo",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Boise North End",
+   "title": "Touring an older home in Boise's North End? Ask these 4.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-city.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(The charm is free. These are not.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "What is the foundation doing?",
+   "body": "Look for stair-step cracks, doors that stick and floors that slope. Some settling is normal in an old house. Have an inspector judge the rest."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "How old is the wiring?",
+   "body": "Ask whether any original wiring is still in use and look at the panel. Some insurers ask about it before they write a policy."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Has the sewer been scoped?",
+   "body": "Old lines and big street trees are a common mix. A camera inspection during your inspection period shows roots or breaks before you own them."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Were the remodels permitted?",
+   "body": "Finished basements and added bathrooms should have permits on file. Ask the seller for records and check with the City of Boise."
+  },
+  {
+   "kind": "recap",
+   "label": "Boise North End",
+   "title": "The short version.",
+   "items": [
+    "Foundation: cracks, slopes, sticking doors.",
+    "Wiring: is any of it original?",
+    "Sewer line: get a camera scope.",
+    "Remodels: ask for the permits."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Love the North End?",
+   "title": "Want my older home checklist?",
+   "body": "Message me “NORTHEND” and I will send it over."
+  }
+ ]
+}

@@ -2,10 +2,12 @@
 """Publish the next queued carousel to Instagram through the official API.
 
 Run it every hour (GitHub Actions does, see .github/workflows/publish.yml).
-It posts at most one carousel per clock hour, only between POST_START_HOUR and
-POST_END_HOUR local time (default 9 am to 5 pm, America/Boise), oldest queue
-folder first. Counting by clock hour, not by a fixed gap, keeps a run that
-GitHub starts late from costing the next hour its post.
+It posts 4 carousels a day (John, 2026-12-24: "only 4 posts a day on carousels"):
+one for each hour in POST_HOURS local time (default 9 am, 12 pm, 3 pm, 5 pm,
+America/Boise), oldest queue folder first. A slot is filled by the first run at
+or after its hour, so a run GitHub starts late (or an hour it skips) still gets
+that slot's post out, and a slot never posts twice. Nothing posts outside
+POST_START_HOUR to POST_END_HOUR (9 am to 5 pm).
 
 Queue layout:  queue/<YYYY-MM-DD>-<slug>/slides/01.jpg ... + caption.txt
   * A folder dated in the future waits until that day.
@@ -20,6 +22,9 @@ Environment:
                    IG) on graph.instagram.com. On a Mac it is read from the
                    Keychain item "houseswithjohn-instagram" (account "token").
   IG_USER_ID       Instagram account ID. Defaults to @houseswithjohn's.
+  POST_HOURS       Comma-separated local hours that each get one post. The
+                   number of hours is the number of posts a day. Default
+                   9,12,15,17.
   COLLABORATORS    Comma-separated Instagram usernames invited as collaborators on
                    every post (max 3). Defaults to theholtrealtygroup (Andrew
                    Holt). Set it to an empty string to turn collaboration off.
@@ -47,6 +52,7 @@ STATE = ROOT / "published.json"
 TZ = ZoneInfo(os.environ.get("POST_TIMEZONE", "America/Boise"))
 START = int(os.environ.get("POST_START_HOUR", "9"))
 END = int(os.environ.get("POST_END_HOUR", "17"))
+HOURS = sorted({int(h) for h in os.environ.get("POST_HOURS", "9,12,15,17").split(",") if h.strip()})
 VERSION = os.environ.get("GRAPH_VERSION", "v21.0").strip("/")
 HOUSESWITHJOHN_IG_ID = "17841423536374895"
 MIN_GAP = dt.timedelta(minutes=10)  # stops two runs that start close together from both posting
@@ -240,6 +246,24 @@ def next_post(state, today):
     return None
 
 
+def slot_due(now, last):
+    """Return the start of the slot this run should fill, or None if nothing is due.
+
+    The slot is the latest POST_HOURS hour that has started today. It is due when no
+    post has gone out since it started, so each slot posts once and a missed slot is
+    made up by the next run inside the window (never two posts for one slot).
+    """
+    if not (START <= now.hour <= END):
+        return None
+    started = [h for h in HOURS if h <= now.hour]
+    if not started:
+        return None
+    slot = now.replace(hour=started[-1], minute=0, second=0, microsecond=0)
+    if last and (last >= slot or now - last < MIN_GAP):
+        return None
+    return slot
+
+
 def check():
     """Test the token and the image hosting without posting anything.
 
@@ -282,8 +306,11 @@ def main():
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     times = [dt.datetime.fromisoformat(v["published_at"]).astimezone(TZ) for v in state.values()]
     last = max(times) if times else None
-    if last and not force and ((last.date(), last.hour) == (now.date(), now.hour) or now - last < MIN_GAP):
-        log(f"{now:%Y-%m-%d %H:%M} Last post went out at {last:%H:%M}. Waiting for the next hour.")
+    if not force and not slot_due(now, last):
+        nxt = next((h for h in HOURS if h > now.hour), None)
+        when = f"{nxt}:00" if nxt is not None else "tomorrow"
+        did = f"Last post went out at {last:%H:%M}. " if last and last.date() == now.date() else ""
+        log(f"{now:%Y-%m-%d %H:%M} {did}Next slot: {when} ({len(HOURS)} posts a day).")
         return
     found = next_post(state, now.date())
     if not found:

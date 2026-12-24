@@ -1,0 +1,57 @@
+{
+ "style": "strip",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "4 ways to keep summer heat out through your windows.",
+   "image": "../../skill/assets/idaho-covers/snake-river-birds-of-prey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Start with the west side.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Start with west windows.",
+   "body": "Afternoon sun hits west-facing glass hardest. If you only cover one side of the house this year, make it that one."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Stop the sun outside.",
+   "body": "Awnings, exterior shades and shade trees block heat before it reaches the glass. That works better than anything hung inside."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Pick light-backed shades.",
+   "body": "Indoors, cellular shades or curtains with a white backing reflect more heat than dark fabric. Close them before the sun reaches the window."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Ask before adding film.",
+   "body": "Window film cuts glare and heat, but some window makers void the warranty if you apply it. Check your paperwork first."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Cover west windows first.",
+    "Block sun outside when you can.",
+    "Use shades with a light backing.",
+    "Check the warranty before film."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Hot upstairs every July?",
+   "title": "Want my summer home checklist?",
+   "body": "Message me “SHADE” and I will send it over."
+  }
+ ]
+}

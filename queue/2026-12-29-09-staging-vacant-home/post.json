@@ -1,0 +1,57 @@
+{
+ "style": "night",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho sellers",
+   "title": "Selling an empty house? Stage these rooms and skip the rest.",
+   "image": "../../skill/assets/idaho-covers/celebration-park-snake-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(You don't need to furnish all of it.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Stage three rooms only.",
+   "body": "The living room, the kitchen eating area and the main bedroom do most of the work in photos. Spare bedrooms can stay empty."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Use furniture that fits.",
+   "body": "Pieces that are too small make a room look odd, and pieces that are too big make it look tight. Leave clear walking paths."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Add a rug and lamps.",
+   "body": "A rug anchors the furniture and softens the echo. Lamps warm up corners the ceiling light misses, which matters most in winter photos."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Keep the house looked after.",
+   "body": "Empty homes go stale fast. Keep the heat on, sweep the porch and check in weekly so every showing feels cared for."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho sellers",
+   "title": "The short version.",
+   "items": [
+    "Stage living, eating and main bedroom.",
+    "Match furniture to the room size.",
+    "Add a rug and two lamps.",
+    "Check on the house every week."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Listing a vacant home?",
+   "title": "Want my staging checklist?",
+   "body": "Message me “STAGING” and I will send it over."
+  }
+ ]
+}

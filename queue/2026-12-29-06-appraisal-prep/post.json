@@ -1,0 +1,57 @@
+{
+ "style": "bignum",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho sellers",
+   "title": "How to get your home ready for the appraiser's visit.",
+   "image": "../../skill/assets/idaho-covers/sawtooth-rangeland.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(4 small things sellers skip.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Make every room reachable.",
+   "body": "Unlock the garage, the shed and the crawl space hatch. An appraiser can only report on what they are able to see."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "List your updates.",
+   "body": "Write one page: new roof, furnace, windows and remodels, with the year for each and permits if you have them. Leave it on the counter."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Clean and tidy up.",
+   "body": "Condition is part of the report. Mow, clear the counters and replace burnt-out bulbs so nothing reads as neglected."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Finish the small repairs.",
+   "body": "A leaking faucet, peeling paint or a missing handrail can be flagged, especially on some loan types. Fix them before the visit."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho sellers",
+   "title": "The short version.",
+   "items": [
+    "Unlock every space.",
+    "Leave a one-page list of updates.",
+    "Clean, mow and change the bulbs.",
+    "Fix leaks, paint and handrails."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Under contract?",
+   "title": "Want my appraisal prep list?",
+   "body": "Message me “APPRAISAL” and I will send it over."
+  }
+ ]
+}

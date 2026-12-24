@@ -65,7 +65,7 @@ For a Reel cover, place the finished 4:5 cover in the vertical center of a 1080 
 
 ## Autopilot (unattended runs)
 
-When this skill runs on a schedule with nobody present, it fills the posting queue on its own. It never publishes: `publish_next.py` does that, one carousel an hour from 9 am to 5 pm Boise time. Follow [AUTOPILOT.md](../AUTOPILOT.md) step by step and do not ask questions. Anything that would need John's approval is skipped and noted in `autopilot-log.md` instead:
+When this skill runs on a schedule with nobody present, it fills the posting queue on its own. It never publishes: `publish_next.py` does that, 4 carousels a day at 9 am, 12 pm, 3 pm and 5 pm Boise time. Follow [AUTOPILOT.md](../AUTOPILOT.md) step by step and do not ask questions. Anything that would need John's approval is skipped and noted in `autopilot-log.md` instead:
 
 - Post only evergreen buyer, seller and owner education. No listings, prices, rates, market statistics or other facts that need checking.
 - Use only cover photos already in `assets/idaho-covers/` and listed in `credits.csv`. Download nothing.

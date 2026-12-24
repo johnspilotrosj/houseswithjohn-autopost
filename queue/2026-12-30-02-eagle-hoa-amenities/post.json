@@ -1,0 +1,57 @@
+{
+ "style": "frame",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Eagle, Idaho",
+   "title": "Buying in an Eagle HOA? Check which amenities you'd really use.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(You pay for all of them either way.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "List what you'd use weekly.",
+   "body": "Pool, paths, clubhouse, pond, gym. Be honest about which ones fit your life now, not the life in the brochure."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Read what the dues cover.",
+   "body": "Ask for the budget and the fee schedule. Some dues cover only common areas. Others include irrigation water or front yard care."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Walk there from the house.",
+   "body": "A path system matters more when it starts near your door. Time the walk to the pool or park from the home you're touring."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Ask about the reserves.",
+   "body": "Pools and clubhouses wear out. Ask how the HOA saves for big repairs and whether any special assessment is planned."
+  },
+  {
+   "kind": "recap",
+   "label": "Eagle, Idaho",
+   "title": "The short version.",
+   "items": [
+    "Count the amenities you'd use.",
+    "Read what the dues pay for.",
+    "Time the walk from the front door.",
+    "Ask about reserves and assessments."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Looking in Eagle?",
+   "title": "Want my HOA question list?",
+   "body": "Message me “HOA” and I will send it over."
+  }
+ ]
+}

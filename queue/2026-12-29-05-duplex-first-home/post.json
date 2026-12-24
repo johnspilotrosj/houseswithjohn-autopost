@@ -1,0 +1,57 @@
+{
+ "style": "card",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho buyer guide",
+   "title": "Buying a duplex as your first home? 4 things to know.",
+   "image": "../../skill/assets/idaho-covers/deer-flat-fall-crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(You live in one side. The other side is a job.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "You become a landlord.",
+   "body": "Repairs, late-night calls and finding tenants are yours unless you hire a manager. Be honest about whether you want that work next door to you."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Ask the lender early.",
+   "body": "Loan rules for a two-unit home differ from a single house, including the down payment and whether rent can count as income. Ask before you shop."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Read the current lease.",
+   "body": "If a tenant is in place, read the lease, the rent amount and the deposit before you offer. You may be inheriting all three."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Inspect both sides.",
+   "body": "Two kitchens, two water heaters and often two furnaces mean double the systems to check. Ask for access to both units during your inspection."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho buyer guide",
+   "title": "The short version.",
+   "items": [
+    "You'll be the landlord next door.",
+    "Loan rules differ for two units.",
+    "A tenant's lease may come with it.",
+    "Inspect both units, not one."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Thinking about a duplex?",
+   "title": "Want my duplex question list?",
+   "body": "Message me “DUPLEX” and I will send it over."
+  }
+ ]
+}

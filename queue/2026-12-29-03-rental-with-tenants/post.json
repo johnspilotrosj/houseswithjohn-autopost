@@ -1,0 +1,57 @@
+{
+ "style": "blur",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho sellers",
+   "title": "Selling a rental with tenants in it? Do these 4 things first.",
+   "image": "../../skill/assets/idaho-covers/owyhee-north-fork-overlook.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Before the sign goes in the yard.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Read the lease first.",
+   "body": "A fixed-term lease usually stays with the property after a sale. Know the end date, the deposit held and any renewal terms before you price the home."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Talk to your tenants early.",
+   "body": "Tell them your plan before a sign shows up. Tenants who hear it from you first are far more likely to keep the place tidy and allow showings."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Put showing rules in writing.",
+   "body": "Agree on notice, days and time windows, and group showings into blocks. Check your lease and ask an Idaho attorney what notice you owe."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Decide who your buyer is.",
+   "body": "An investor may want the tenant and the lease. An owner-occupant needs the home empty at closing. That choice sets your timing."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho sellers",
+   "title": "The short version.",
+   "items": [
+    "Know what the lease says.",
+    "Tell the tenants before you list.",
+    "Put showing rules in writing.",
+    "Pick investor or owner-occupant."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Selling a rental?",
+   "title": "Want my rental sale checklist?",
+   "body": "Message me “RENTAL” and I will send it over."
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "style": "paper",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "4 things every homeowner should know about their electrical panel.",
+   "image": "../../skill/assets/idaho-covers/lake-lowell-dawn-reeds.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(Find it before the lights go out.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Label every breaker.",
+   "body": "Flip one breaker at a time and write down what goes dark. Ten minutes now saves guessing in an emergency."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Reset a trip properly.",
+   "body": "Push the tripped breaker fully to off, then back to on. If it trips again right away, stop and leave it off."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Notice heat, smell or buzzing.",
+   "body": "A warm panel cover, a burning smell or a buzzing sound is not normal. Don't open it up. Call a licensed electrician."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Keep the space clear.",
+   "body": "Don't stack boxes or shelves in front of the panel. You should be able to reach it fast, with room to stand."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Label what each breaker runs.",
+    "Reset: fully off, then on.",
+    "Heat, smell or buzzing: call a pro.",
+    "Keep the front of the panel clear."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "New to the house?",
+   "title": "Want my new homeowner list?",
+   "body": "Message me “PANEL” and I will send it over."
+  }
+ ]
+}

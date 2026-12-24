@@ -1,0 +1,57 @@
+{
+ "style": "split",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "Idaho homeowners",
+   "title": "4 ways to keep pests out of your house this year.",
+   "image": "../../skill/assets/idaho-covers/boise-from-table-rock-foothills.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "body": "(None of them is a spray.)"
+  },
+  {
+   "kind": "step",
+   "num": "1",
+   "title": "Seal the small gaps.",
+   "body": "Mice need only a very small opening. Check where pipes, cables and the dryer vent pass through the wall, and fill gaps with steel wool and caulk."
+  },
+  {
+   "kind": "step",
+   "num": "2",
+   "title": "Trim plants off the siding.",
+   "body": "Shrubs and branches touching the house are a bridge for ants and spiders. Keep about a foot of open space between plants and the wall."
+  },
+  {
+   "kind": "step",
+   "num": "3",
+   "title": "Move the firewood.",
+   "body": "Stack firewood away from the house and off the ground, not against the siding. Bring in only what you will burn that day."
+  },
+  {
+   "kind": "step",
+   "num": "4",
+   "title": "Fix what holds water.",
+   "body": "Dripping hose bibs, clogged gutters and a damp crawl space draw insects. Dry those up and many pest problems never start."
+  },
+  {
+   "kind": "recap",
+   "label": "Idaho homeowners",
+   "title": "The short version.",
+   "items": [
+    "Seal gaps around pipes and vents.",
+    "Keep plants a foot off the siding.",
+    "Stack firewood away from the house.",
+    "Dry up leaks and damp spots."
+   ]
+  },
+  {
+   "kind": "close",
+   "label": "Own a home in Idaho?",
+   "title": "Want my home maintenance list?",
+   "body": "Message me “PESTS” and I will send it over."
+  }
+ ]
+}
