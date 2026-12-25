@@ -35,6 +35,7 @@ Full notes: `~/.claude/instagram/swipe.md`. Eleven real estate and money carouse
 - Same photo behind every slide (blurred) or plain text slides; light chrome.
 - Last slide: a one-line wrap and one ask.
 - 12-24 reading (9 carousels, 8 accounts, seller searches): nothing reached 3x, so the points above stand. Seller covers that did best sort the list for the reader ("what to tackle this winter (and what to skip)", "things I'd actually spend money on"); plain "5 myths" covers were lowest again. Buyer "what to ask" posts put the question itself as the headline over a different photo per slide (`photo`).
+- 12-25 reading (8 carousels, 6 accounts): the one clear signal was a lookup chart, 7x its account (169K): a plain cover with the money question and a two-word parenthesis, then a two-column table on slide 2 (home price beside the figure, seven rows), then one or two sentences a slide. The same account's plain "7 things" list got 0.8x that week. An owner post did the same with a five-row "item -> years" list on a post-style slide. The renderer has no table slide yet; when the queue next needs posts, add one as a new slide kind, check every figure, and show John first (two posts on HOLD and a sheet).
 
 How to build it here: after the cover use `kind: step` slides (`num`, `title`, `body` of 40 words or fewer), then the `recap`, then the `close`. Set a top-level `"style"` in `post.json`; John, 12-22: "do different backgrounds, and different styles for each", so no two posts in a row share a style. The nine styles:
 
