@@ -3,8 +3,8 @@ name: Publish next Instagram post
 on:
   schedule:
     # Every hour from 15:00 to 00:00 UTC, which covers 9 am-5 pm Boise time in both
-    # winter (MST) and summer (MDT). The script posts 4 a day (POST_HOURS in
-    # publish_next.py: 9 am, 12 pm, 3 pm, 5 pm Boise time), one per slot; every other
+    # winter (MST) and summer (MDT). The script posts 2 a day (POST_HOURS in
+    # publish_next.py: 12 pm and 5 pm Boise time), one per slot; every other
     # run does nothing. Three tries an hour (minutes 7, 27, 47; never 0, GitHub's busiest
     # minute). GitHub delays or drops scheduled runs when it's busy, so a later try, or
     # the next hour's, fills a slot the first one missed.

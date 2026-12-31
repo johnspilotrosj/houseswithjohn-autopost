@@ -2,8 +2,9 @@
 """Publish the next queued carousel to Instagram through the official API.
 
 Run it every hour (GitHub Actions does, see .github/workflows/publish.yml).
-It posts 4 carousels a day (John, 2026-12-24: "only 4 posts a day on carousels"):
-one for each hour in POST_HOURS local time (default 9 am, 12 pm, 3 pm, 5 pm,
+It posts 2 carousels a day (John, 2026-12-30: "only 2 posts on hwj a day from now
+on"; it was 4 a day from 2026-12-24):
+one for each hour in POST_HOURS local time (default 12 pm and 5 pm,
 America/Boise), oldest queue folder first. A slot is filled by the first run at
 or after its hour, so a run GitHub starts late (or an hour it skips) still gets
 that slot's post out, and a slot never posts twice. Nothing posts outside
@@ -24,7 +25,7 @@ Environment:
   IG_USER_ID       Instagram account ID. Defaults to @houseswithjohn's.
   POST_HOURS       Comma-separated local hours that each get one post. The
                    number of hours is the number of posts a day. Default
-                   9,12,15,17.
+                   12,17.
   COLLABORATORS    Comma-separated Instagram usernames invited as collaborators on
                    every post (max 3). Defaults to theholtrealtygroup (Andrew
                    Holt). Set it to an empty string to turn collaboration off.
@@ -52,7 +53,7 @@ STATE = ROOT / "published.json"
 TZ = ZoneInfo(os.environ.get("POST_TIMEZONE", "America/Boise"))
 START = int(os.environ.get("POST_START_HOUR", "9"))
 END = int(os.environ.get("POST_END_HOUR", "17"))
-HOURS = sorted({int(h) for h in os.environ.get("POST_HOURS", "9,12,15,17").split(",") if h.strip()})
+HOURS = sorted({int(h) for h in os.environ.get("POST_HOURS", "12,17").split(",") if h.strip()})
 VERSION = os.environ.get("GRAPH_VERSION", "v21.0").strip("/")
 HOUSESWITHJOHN_IG_ID = "17841423536374895"
 MIN_GAP = dt.timedelta(minutes=10)  # stops two runs that start close together from both posting
